@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:54:47.747Z",
+  "generatedAt": "2026-11-29T09:59:14.597Z",
   "sources": [
     {
       "id": "bills-official",
@@ -176,6 +176,39 @@
   ],
   "stories": [
     {
+      "id": "espn-sabres::50630750",
+      "team": "sabres",
+      "title": "Hurricanes take win streak into matchup against the Rangers",
+      "summary": "Carolina Hurricanes (20-3-3, in the Metropolitan Division) vs. New York Rangers (14-11-1, in the Metropolitan Division)",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-29T09:11:36Z",
+      "link": "http://www.espn.com/nhl/preview?gameId=401892826"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267580-statistical-analysis-for-deferring/",
+      "team": "bills",
+      "title": "Statistical Analysis for Deferring",
+      "summary": "Since there seems to be so much confusion around what the data show in regards to taking the ball first to start a game versus kicking off to the other team to start a game, I decided to create my own analysis. In short, it confirmed existing analyses already done on the topic over the years by experts and confirms the validity of the vast majority of teams choosing to defer rather than to take the ball first. They do it for a reason. It isn't just a popular trend. There is real data behind it. Is it a significant difference? Absolutely not. There are many factors that are far more important to an outcome of a game, but the going thought seems to be that you take any advantage that you can, no matter how small it is. It is a game of inches, after all. Coaches and players watch film all week trying to find small tells or tendencies that they can exploit to gain just a small edge.\n\t\n\tThis analysis was done using Claude. It is AI, but it appears to be sound and I used guardrails and detailed instructions along the way. I work as an economist for my job, so I'm pretty used to working with data, doing analyses, and reading the data studies of others.\n\t\n\tThe summary and key takeaways first (for those who don't want to get too far into the data):\n\t\n\t1.  Deferring is slightly better, and the difference isn't significant. The team that kicks off first wins 51.2% of regular-season games. After adjusting for team strength, the gap between kicker and receiver is 1.2 points of win percentage (p = 0.28), and 1.4 points since deferring began in 2008 (p = 0.28). The playoffs show no edge. The direction is the same in every era since 2000 (I broke it out into 8-year chunks for comparison).\n\t\n\t2.  The toss reorders possessions without adding any. Both teams average 11.45 drives. The receiver gets about half a drive more in the 1st half (mostly in Q1), and the kicker about half a drive more in the 2nd (mostly in Q3). Q2 and Q4 drives are split evenly.\n\t\n\t3.  Receiving first wins the 1st half. Receivers score first 58% of the time (65% since 2024), lead at halftime more often, and score 0.7 more 1st-half points. That edge disappears by the final whistle (and is overtaken by the advantage by receiving first in the 2nd half).\n\t\n\t4.  Kicking first wins the 2nd half. The kicker scores 0.9 more 2nd-half points, owns about 98% of double dips, and more often has the last possession of regulation (51.3%). Together these give it the small overall edge.\n\t\n\t5.  The double dip is valuable, but it isn't magic. It happens in about 14% of games, adds about 19 points of WP (win probability), and the team that does it wins 73% of the time. TD + TD (79% win) is worth about three times FG + FG (68%). It's no more or less valuable than back-to-back scores at other points in a game, once long scoring runs are counted once. There's no special halftime momentum. Its real edge is that it's easier to get than other forms of successive scoring. A late 1st-half score by the 2nd-half receiver becomes a double dip 32% of the time, vs 25% for back-to-back scores elsewhere, because the opponent seldom gets a real chance to answer (it scores in between only 15% of the time, vs 34%). In other words, back-to-back scoring is about equally as valuable no matter when it happens, but the double dip is the easiest form to achieve, because the opposing team is restricted in their ability to answer between your scoring drives.\n\n\n\n\t\n\t6.  Information and \"cold offense\" effects don't show up. The 2nd-half receiver doesn't score more per drive after halftime. Opponents respond to a double dip about as well as they respond to any two scores in a row. So, the double dip does not appear to impact the momentum of one team and the impact of the opposing offence being off the field for so long (end of the 1st half and start of the 2nd half) does not appear to amount to much, if anything. Having more information is good, but the other team also has more information, so it is a wash.\n\n\n\n\t\n\t7.  Opening-drive stops (defensive stands to start a half) are worth a little more in the 2nd half (+4.1 WP in the 1st half, +4.9 in the 2nd). Neither team's defense benefits greatly from starting a particular half, but stopping the opposing offense to begin the 2nd half is just very slightly more impactful, likely because there is less time to overcome drops in win percentage in the 2nd half.\n\n\n\n\t\n\t8.  Good teams (playoff teams) defer more, double dip more, and recover from double dips performed on them more. Playoff teams win 42% of games in which they're double-dipped against, versus non-playoff teams at 19%. The kicking off to start the game edge is the same for strong and weak teams. Elite team bias was accounted for.\n\n\n\n\t\n\t9.  Conditions matter a little. With near-complete weather data, no condition shifts the edge significantly. It leans toward kicking off to start the game in rain or snow (+9.1, p = 0.06) and late-season outdoor games (+3.0), and toward the receiving in domes (−1.2) and extreme cold (−17.2 at 20°F or colder, 75 games). Receivers gain most early where scoring is easy (domes, turf) and least where it's hard (rain, wind). But the differences are small and could be due to smaller sample sizes for those games.\n\t\n\t10.  Choice doesn't matter, position does. The kicking off to start the game edge was the same when the kicking team was the toss loser (2000–07, +0.7) as when it was mostly a deferring toss winner (2016–26, +2.0; p = 0.62). Kicking off to start the game was better in both cases.\n\t\n\t11.  Coaches don't manage the end of the 1st half around the 2nd-half kickoff. Kneel rates, timeout use, scoring, and last-possession shares are nearly identical for both sides. League-wide aggressiveness late in the half (kneel-downs down from 6% to 2.5% since 2018) is what's driving more double dips. This means coaches aren't being more aggressive to try to achieve the double dip. They coach the same regardless of the opportunity.\n\t\n\t12.  Bills 2026: Joe Brady takes the ball when he wins the toss, and opponents defer, so Buffalo receives every week. By historical standards that costs roughly 1 point of win percentage plus all of their double-dip chances. A strong team overcomes that easily: they're 10–1, 27 points above expectations, and 4–0 when double-dipped. Their \"slow starts\" are average 1st quarters followed by dominant 2nd quarters. In other words, taking the ball does not give them an advantage and loses them the small advantage of deferring, but is easily overcome by more important aspects of the game.\n\t\n\t13.  No data show that taking the ball first gives a game-wide advantage. The advantage you gain in the first half is erased in the second half, and then some. By the end, a deferring team achieved a 1% win probability advantage over the 1st half receiving team. It is decidedly less good. No data support taking the ball first, except in domes and very cold games (which may not even be the case because of the sample size bias).\n\t\n\tNow the for the data. Definitions first:\n\t\n\t• Source: nflverse play-by-play (nflfastR) for 2000 through 2026 Week 12, 7,183 games (6,885 regular season, 298 playoff). Spreads and playoff qualifiers come from nflverse games.csv.\n\t• Receiver vs kicker: the data records who received the opening kickoff, not who won the toss. \"Receiver\" means the team took the ball first. \"Kicker\" means the team kicked off first and gets the ball to start the 2nd half. Since the 2008 rule change most toss winners defer, so after 2008 the kicker is usually the toss winner. Before 2008 it was usually the toss loser.\n\t• Expected win: the probability implied by the closing spread (normal, SD 13.45). Win over expected = actual minus expected, which controls for the better team.\n\t• Double dip: a team scores in the last 2:00 of the 1st half and on the very first possession of the 2nd half, with no opponent score in between. A team that doesn't receive the 2nd-half kickoff can't double dip.\n\t• Win-probability (WP) swing: nflfastR WP at the start of the first scoring drive vs WP at the start of the drive after the second score.\n\t• Exclusions: overtime plays are dropped from points, drives and scoring. Wins use the final result, and ties count as half a win. Drive counts include end-of-half kneel-downs.\n\t• Eras: three equal 8-season blocks, cut at rule changes, plus the current kickoff era. 2000–07: no deferring allowed. 2008–15: deferring allowed and rising to over 80% of toss winners by 2015. 2016–23: deferring is the norm, and touchbacks move to the 25. 2024–26: the dynamic kickoff era, which is shorter only because it's recent (2.6 seasons through 2026 Week 12).\n\t \n\n\n\n\t\n\n\n\n\tNote: Receiving teams occasionally get the ball to start the 2nd half due to muffs and onside kicks. That's why there is a very slight chance of a double dip when receiving the first half kickoff.\n\t\n\t\n\n\n\n\t \n\n\n\n\t•    Win probability: the raw regular-season gap (2.3 points, p = 0.055) is about half explained by better teams being the kicker more often. What's left is +1.2 points (the kicker 0.6 above expectation, the receiver 0.6 below), with p = 0.28. Every era leans the same way, but no single era is statistically significant.\n\t•    Since deferring was introduced (2008–26): the totals barely move. In the regular season (4,855 games) the kicker still wins 51.2%, a raw gap of 2.4 points (p = 0.095). The spread-adjusted gap is +1.4 ± 2.6 (p = 0.28), compared with +1.2 for 2000–26. The half-by-half split widens slightly: the receiver gains 0.8 1st-half points (vs 0.7) and the kicker gains 1.0 in the 2nd half (vs 0.9). Double dips occur in 14.9% of games, with the double-dipping team winning 73.1%. In the playoffs (210 games) the adjusted gap is 1.5 points the receiver's way, which is far from significant.\n\t•    Points: total points don't differ much (kicker +0.22 per game, p = 0.22). Points move with possessions: the receiver gains +0.67 in the 1st half and the kicker gains +0.91 in the 2nd (both p < 0.001).\n\t•    Drives: the half-drive shift (±0.5) is the whole story. Total drives per game are equal (difference 0.003, p = 0.82).\n\t•    Playoffs differ: receivers score on the opening drive more often (39.9% vs 35.2%) and build bigger 1st-half leads (+1.6 points, p = 0.02). They give it back after halftime (−1.5, p = 0.015). Wins come out even. With 298 games, none of the win figures are meaningful.\n\t•    Opening drives: in the regular season, receiving first doesn't produce more opening-drive points. The kicker's first possession scores more often (37.5% vs 34.3%), probably because it often starts after a defensive stop with better field position. The real cost of receiving is the 2nd-half possession it gives up.\n\n\n\n\t \n\n\n\n\tChange over time\n\t\n\n\n\n\t•    The edge has been stable. The small kicker edge appears in every era and is largest in 2016–23 (+2.2 points). It also appears before 2008, when kicking first was rarely a choice. That suggests the advantage comes from the 2nd-half possession itself, not from smarter teams choosing to defer.\n\t•    The end of the 1st half matters more now. Late 1st-half scoring is up about 55% since the 2000s, and games with a double dip are up 60% (11.0% to 17.6%). Coaches have become more aggressive with 2-minute drives, and the halftime possession swing is worth more.\n\t\n\tContinued in next post (because I exceeded the file size allotment)...",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-29T09:08:22.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267580-statistical-analysis-for-deferring/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/buffalo-bandits-recap-home-opener-swarm/",
+      "team": "bandits",
+      "title": "‘We can’t beat ourselves’ | Penalties stunt Bandits in home opener loss to Swarm",
+      "summary": "The Buffalo Bandits’ 50 shots on goal and Zach Higgins’ 34 saves weren’t enough as the Bandits fell, 10-6, to the Georgia Swarm at KeyBank Center on Saturday. In their first home opener loss since Dec. 3, 2022, the Bandits managed only two second-half goals, while the 2025-26 NLL Cup Semifinalists – and the team […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-29T04:36:11.000Z",
+      "link": "https://bandits.com/buffalo-bandits-recap-home-opener-swarm/"
+    },
+    {
       "id": "bandits-official::https://bandits.com/game-photos-bandits-vs-swarm/",
       "team": "bandits",
       "title": "GAME PHOTOS | Bandits vs. Swarm",
@@ -183,7 +216,7 @@
       "source": "Bandits.com",
       "sourceType": "team",
       "sourceCount": 1,
-      "publishedAt": "2026-11-29T01:50:11.000Z",
+      "publishedAt": "2026-11-29T04:35:11.000Z",
       "link": "https://bandits.com/game-photos-bandits-vs-swarm/"
     },
     {
@@ -194,7 +227,7 @@
       "source": "Bandits.com",
       "sourceType": "team",
       "sourceCount": 1,
-      "publishedAt": "2026-11-29T01:49:11.000Z",
+      "publishedAt": "2026-11-29T04:34:11.000Z",
       "link": "https://bandits.com/bandits-vs-swarm-how-to-watch-lineup-notes-and-storylines-2/"
     },
     {
@@ -205,7 +238,7 @@
       "source": "Bandits.com",
       "sourceType": "team",
       "sourceCount": 1,
-      "publishedAt": "2026-11-29T01:48:11.000Z",
+      "publishedAt": "2026-11-29T04:33:11.000Z",
       "link": "https://bandits.com/gurts-fast-break-bandits-prepare-for-home-opener/"
     },
     {
@@ -216,7 +249,7 @@
       "source": "Bandits.com",
       "sourceType": "team",
       "sourceCount": 1,
-      "publishedAt": "2026-11-29T01:47:11.000Z",
+      "publishedAt": "2026-11-29T04:32:11.000Z",
       "link": "https://bandits.com/season-preview-were-still-here-new-look-bandits-eager-to-prove-themselves/"
     },
     {
@@ -227,7 +260,7 @@
       "source": "Bandits.com",
       "sourceType": "team",
       "sourceCount": 1,
-      "publishedAt": "2026-11-29T01:46:11.000Z",
+      "publishedAt": "2026-11-29T04:31:11.000Z",
       "link": "https://bandits.com/bandits-announce-2026-27-roster/"
     },
     {
@@ -238,8 +271,52 @@
       "source": "Bandits.com",
       "sourceType": "team",
       "sourceCount": 1,
-      "publishedAt": "2026-11-29T01:44:11.000Z",
+      "publishedAt": "2026-11-29T04:29:11.000Z",
       "link": "https://bandits.com/gurts-fast-break-talent-runs-deep-at-training-camp/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/bandits-to-play-preseason-game-in-st-catharines-on-nov-14/",
+      "team": "bandits",
+      "title": "Bandits to play preseason game in St. Catharines on Nov. 14",
+      "summary": "The City of St. Catharines, in partnership with the St. Catharines Junior Athletics Club, and the Las Vegas Desert Dogs and Buffalo Bandits of the National Lacrosse League (NLL), are excited to bring professional lacrosse back to the Meridian Centre after a successful first game back in 2024. On Saturday, November 14, at 7:00 p.m., […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-29T04:28:11.000Z",
+      "link": "https://bandits.com/bandits-to-play-preseason-game-in-st-catharines-on-nov-14/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/gurts-fast-break-new-season-approaches/",
+      "team": "bandits",
+      "title": "Gurts Fast Break: New Season Approaches",
+      "summary": "Run Forest! National Lacrosse League teams are fully entrenched as training camps enter the third week. This is the time of the season when every group looks great and will contend, as rosters are chock full of veterans, free agents, dispersal players, and draft picks. Social media groups around the loop have been busy sharing […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-29T04:27:11.000Z",
+      "link": "https://bandits.com/gurts-fast-break-new-season-approaches/"
+    },
+    {
+      "id": "espn-sabres::50628666",
+      "team": "sabres",
+      "title": "Aho's early goal sparks Hurricanes past Senators 3-2",
+      "summary": "— Sebastian Aho opened the scoring with a goal on the first shift and the Carolina Hurricanes held on to beat the Ottawa Senators 3-2 to win their fourth game in a row on Saturday night.",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-29T02:54:33Z",
+      "link": "http://www.espn.com/nhl/recap?gameId=401892816"
+    },
+    {
+      "id": "espn-sabres::50628643",
+      "team": "sabres",
+      "title": "Ottawa Senators vs. Carolina Hurricanes: Game Highlights",
+      "summary": "Ottawa Senators vs. Carolina Hurricanes: Game Highlights",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-29T02:51:38Z",
+      "link": "https://www.espn.com/video/clip/_/id/50628643/game-highlights"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267578-everyone-knows-when-a-quarterback-should-slideexcept-one/",
@@ -251,39 +328,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-29T01:43:37.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267578-everyone-knows-when-a-quarterback-should-slideexcept-one/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/bandits-to-play-preseason-game-in-st-catharines-on-nov-14/",
-      "team": "bandits",
-      "title": "Bandits to play preseason game in St. Catharines on Nov. 14",
-      "summary": "The City of St. Catharines, in partnership with the St. Catharines Junior Athletics Club, and the Las Vegas Desert Dogs and Buffalo Bandits of the National Lacrosse League (NLL), are excited to bring professional lacrosse back to the Meridian Centre after a successful first game back in 2024. On Saturday, November 14, at 7:00 p.m., […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-29T01:43:11.000Z",
-      "link": "https://bandits.com/bandits-to-play-preseason-game-in-st-catharines-on-nov-14/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/gurts-fast-break-new-season-approaches/",
-      "team": "bandits",
-      "title": "Gurts Fast Break: New Season Approaches",
-      "summary": "Run Forest! National Lacrosse League teams are fully entrenched as training camps enter the third week. This is the time of the season when every group looks great and will contend, as rosters are chock full of veterans, free agents, dispersal players, and draft picks. Social media groups around the loop have been busy sharing […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-29T01:42:11.000Z",
-      "link": "https://bandits.com/gurts-fast-break-new-season-approaches/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/gurts-fast-break-a-perfect-start/",
-      "team": "bandits",
-      "title": "Gurts Fast Break: A Perfect Start",
-      "summary": "A Perfect Start Things couldn’t have been better this past weekend here in the Buffalo area; it was practically perfect in every way. The weather was superb; the Sabres finished their three-game western road swing with three straight victories; the Bills won, improving to 6-1; and the Bandits opened training camp ’26, crushing two days […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-29T01:41:11.000Z",
-      "link": "https://bandits.com/gurts-fast-break-a-perfect-start/"
     },
     {
       "id": "espn-bills::50577887",
@@ -605,17 +649,6 @@
       "link": "https://www.buffalohockeybeat.com/sabres-recall-forward-from-rochester-2/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267556-clock-snafu-at-the-end-of-the-game/",
-      "team": "bills",
-      "title": "Clock snafu at the end of the game",
-      "summary": "By all means, I am not complaining. It was so sweet to see calls going our way that wouldn't have in the past. Some home town clock operator cooking or????\n\n\n\n\t \n\n\n\n\thttps://x.com/SharpFootball/status/2126335474553790919?a=_jmpxPyMI28NEXYt8iA&s=19",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T21:06:12.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267556-clock-snafu-at-the-end-of-the-game/"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267555-the-rockpile-review-regular-season-dominance-over-chiefs-continues/",
       "team": "bills",
       "title": "THE ROCKPILE REVIEW - Regular Season Dominance over Chiefs Continues",
@@ -660,17 +693,6 @@
       "link": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267553-the-josh-factor/",
-      "team": "bills",
-      "title": "The Josh factor",
-      "summary": "We have the best record in the league at 10-1, and that’s despite #17 playing far from elite. His completion percentage is way too low, and his interceptions are way too high.\n\n\n\n\tThis is a negative right now, sure… but looking ahead, it’s actually pretty encouraging: if he gets back to playing at the #17 level we all know, I truly believe this could be our year.\n\n\n\n\tOtherwise, it could become a major issue down the road.\n\n\n\n\tWhat do you guys think?",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T18:48:56.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267553-the-josh-factor/"
-    },
-    {
       "id": "espn-bills::50612922",
       "team": "bills",
       "title": "Bills beat Chiefs with clutch Thanksgiving FG",
@@ -691,17 +713,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-27T18:22:25.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146552/takeaways-from-bills-win-over-chiefs"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267552-would-you-sell-your-soul-for-a-super-bowl/",
-      "team": "bills",
-      "title": "Would You Sell Your Soul For A Super Bowl.....",
-      "summary": "",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T17:45:40.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267552-would-you-sell-your-soul-for-a-super-bowl/"
     },
     {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-lose-zach-benson-noah-ostlund-to-injuries-buffalo-could-make-recall/",
@@ -869,6 +880,17 @@
       "link": "https://www.starsandstripesfc.com/usmnt-news/47249/uswnt-vs-el-salvador-2026-concacaf-w-championship-quarterfinals-time-tv-schedule-streaming-and-match-thread"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267521-bass-comeback-player-of-the-year/",
+      "team": "bills",
+      "title": "Bass: Comeback player of the Year?",
+      "summary": "Guy missed an entire season and has been nearly a sure thing every week this year. \n\t \n\n\n\n\twhether a Kicker could win that award is not something I’m sure of.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-27T04:29:55.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267521-bass-comeback-player-of-the-year/"
+    },
+    {
       "id": "bills-official::https://www.buffalobills.com/news/buffalo-bills-vs-kansas-city-chiefs-where-to-watch-stream-and-listen-nfl-thanksgiving-2026",
       "team": "bills",
       "title": "Buffalo Bills vs. Kansas City Chiefs | Where to watch, stream and listen | NFL Thanksgiving 2026",
@@ -935,17 +957,6 @@
       "link": "https://www.cbssports.com/soccer/news/2026-concacaf-w-championship-preview-uswnt/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267517-gameday-112626-week-12-bills-vs-chiefs-8pm-thanksgiving-post-game-thread/",
-      "team": "bills",
-      "title": "GAMEDAY 11/26/26 Week 12 Bills vs. Chiefs 8pm Thanksgiving post game THREAD",
-      "summary": "Go Bills!!!\n\n\n\n\t \n\n\n\n\tBills 13 Chiefs 10\n\n\n\n\t \n\n\n\n\tEnjoy turkey leftovers!!!!",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-26T11:13:23.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267517-gameday-112626-week-12-bills-vs-chiefs-8pm-thanksgiving-post-game-thread/"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-jack-quinn-on-tear-developing-into-star-rasmus-dahlin-scores-early-in-win-over-rangers/",
       "team": "sabres",
       "title": "Sabres’ Jack Quinn on tear, developing into star; Rasmus Dahlin scores early in win over Rangers",
@@ -966,28 +977,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-26T05:39:20.000Z",
       "link": "https://www.buffalohockeybeat.com/sabres-josh-doan-no-longer-cheating-for-offense-says-game-in-a-good-spot/"
-    },
-    {
-      "id": "espn-sabres::50600707",
-      "team": "sabres",
-      "title": "Eric Robinson and Jaccob Slavin score in 3rd period to help Hurricanes rally past Lightning 3-1",
-      "summary": "— Eric Robinson and Jaccob Slavin scored third-period goals 1:37 apart, Brandon Bussi stopped 32 shots and the Carolina Hurricanes rallied to beat the Tampa Bay Lightning 3-1 on Wednesday night.",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-26T02:56:33Z",
-      "link": "http://www.espn.com/nhl/recap?gameId=401892783"
-    },
-    {
-      "id": "espn-sabres::50600705",
-      "team": "sabres",
-      "title": "Carolina Hurricanes vs. Tampa Bay Lightning: Game Highlights",
-      "summary": "Carolina Hurricanes vs. Tampa Bay Lightning: Game Highlights",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-26T02:56:32Z",
-      "link": "https://www.espn.com/video/clip/_/id/50600705/game-highlights"
     },
     {
       "id": "die-by-the-blade::https://www.diebytheblade.com/sabres-5-1-rangers-recap-homecoming-thanksgiving-night-of-five/",
@@ -1056,6 +1045,17 @@
       "link": "https://www.diebytheblade.com/game-25-preview-open-thread-buffalo-sabres-vs-new-york-rangers/"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267504-around-the-league-week-12-no-bills-stuff-in-this-thread-please/",
+      "team": "bills",
+      "title": "Around the League - Week 12 (no Bills stuff in this thread please)",
+      "summary": "3 really good games to start the week \n\n\n\n\tGB vs LAR 👍🏻\n\n\n\n\tCHI vs DET 👍🏻\n\n\n\n\tKC vs BUF 👍🏻\n\n\n\n\t \n\n\n\n\t…and one dog, PHI vs DAL 🤮",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-25T18:23:25.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267504-around-the-league-week-12-no-bills-stuff-in-this-thread-please/"
+    },
+    {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47236/2026-concacaf-w-championship-matchday-2-thread-and-discussion",
       "team": "usmnt",
       "title": "2026 CONCACAF W Championship – Matchday 2 thread and discussion",
@@ -1087,17 +1087,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-25T14:30:33.000Z",
       "link": "https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/"
-    },
-    {
-      "id": "espn-sabres::50587368",
-      "team": "sabres",
-      "title": "NHL Thanksgiving Panic Index: Which teams should be most worried?",
-      "summary": "Teams in playoff position on the holiday tend to stay there (77.1% since 2013-14). Who is in the best and worst shape?",
-      "source": "ESPN · Greg Wyshynski",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-25T14:02:12Z",
-      "link": "https://www.espn.com/nhl/story/_/id/50587368/nhl-2026-27-playoffs-standings-all-32-thanksgiving-panic-index-rankings-tiers"
     },
     {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/after-early-struggles-sabres-jiri-kulich-becoming-force-at-center-on-line-with-zach-benson-and-tage-thompson/",
@@ -1254,15 +1243,26 @@
       "link": "https://www.cbssports.com/soccer/news/usmnt-haiti-christian-pulisic-mauricio-pochettino/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266377-aj-brown-expected-to-miss-four-weeks-update-pg-5-placed-on-ir-again/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266728-how-is-maxwell-hairston-doing/",
       "team": "bills",
-      "title": "AJ Brown - expected to miss four weeks (UPDATE pg. 5 - placed on IR again)",
-      "summary": "Update: was placed on IR. Will miss the first game against us in Buffalo.",
+      "title": "How is Maxwell Hairston doing?",
+      "summary": "Allowing the 2nd lowest completion % in the NFL.",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-09-11T00:53:25.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/266377-aj-brown-expected-to-miss-four-weeks-update-pg-5-placed-on-ir-again/"
+      "publishedAt": "2026-10-02T16:13:17.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/266728-how-is-maxwell-hairston-doing/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/262361-in-this-weeks-acid-influenced-bills-social-media-post/",
+      "team": "bills",
+      "title": "In this week's acid influenced Bills social media post...",
+      "summary": "Grape Davis returns.\n\n\n\n\tIntroducing: Crow Brady, Fax Hariston and Wax Hariston \n\n\n\n\t \n\n\n\n\tI lol'd quite a bit at this one.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2025-11-04T00:14:28.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/262361-in-this-weeks-acid-influenced-bills-social-media-post/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/249137-random-talking-head-says-something-about-the-bills/",
