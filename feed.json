@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:27:08.923Z",
+  "generatedAt": "2026-12-03T11:57:35.534Z",
   "sources": [
     {
       "id": "bills-official",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 2,
+      "itemCount": 0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "id": "cbs-soccer-usmnt",
       "label": "CBS Sports",
       "team": "usmnt",
-      "itemCount": 7,
+      "itemCount": 10,
       "error": null
     },
     {
@@ -176,6 +176,303 @@
   ],
   "stories": [
     {
+      "id": "espn-bills::50664398",
+      "team": "bills",
+      "title": "Ranking the best NFL free agent signings from the 2026 offseason through Week 12",
+      "summary": "Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals.",
+      "source": "ESPN · Bill Barnwell",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T11:20:03Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/just-let-it-ride-how-tyler-bass-rewarded-the-bills-unwavering-belief-in-him",
+      "team": "bills",
+      "title": "'Just let it ride' | How Tyler Bass rewarded the Bills' unwavering belief in him",
+      "summary": "A look inside Tyler Bass's career-best season so far and why the Bills never lost their faith in him.",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T01:02:31.000Z",
+      "link": "https://www.buffalobills.com/news/just-let-it-ride-how-tyler-bass-rewarded-the-bills-unwavering-belief-in-him"
+    },
+    {
+      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/mauricio-pochettino-winless-manchester-united-deeper-into-relegation-trouble/",
+      "team": "usmnt",
+      "title": "Mauricio Pochettino remains winless as Manchester United sink deeper into relegation trouble",
+      "summary": "Pochettino's fascination with players like Amad Diallo isn't helping the Red Devils climb out of the relegation battle",
+      "source": "CBS Sports",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T00:50:38.000Z",
+      "link": "https://www.cbssports.com/soccer/news/mauricio-pochettino-winless-manchester-united-deeper-into-relegation-trouble/"
+    },
+    {
+      "id": "espn-bills::50669003",
+      "team": "bills",
+      "title": "Bills draw inspiration from Tiger Woods",
+      "summary": "Nick Suss reports on Joe Brady and the Bills being inspired by Tiger Woods.",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-03T00:05:14Z",
+      "link": "https://www.espn.com/video/clip/_/id/50669003/bills-draw-inspiration-tiger-woods"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/146833/did-viable-backup-to-james-cook-just-become-available-for-buffalo-bills",
+      "team": "bills",
+      "title": "Did viable backup to James Cook just become available for Buffalo Bills?",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T23:22:08.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-news/146833/did-viable-backup-to-james-cook-just-become-available-for-buffalo-bills"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/146830/buffalo-bills-week-13-injury-report-all-53-players-practice",
+      "team": "bills",
+      "title": "Buffalo Bills Week 13 injury report: All 53 players practice",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T22:44:14.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-injuries/146830/buffalo-bills-week-13-injury-report-all-53-players-practice"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/146789/listing-the-ways-buffalo-bills-can-still-improve",
+      "team": "bills",
+      "title": "Listing the ways Buffalo Bills can still improve",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T22:19:15.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146789/listing-the-ways-buffalo-bills-can-still-improve"
+    },
+    {
+      "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47333/now-what-uswnt-fall-to-jamaica-in-concacaf-w-championship-semifinal",
+      "team": "usmnt",
+      "title": "Now what: USWNT fall to Jamaica in CONCACAF W Championship Semifinal",
+      "summary": "",
+      "source": "Stars and Stripes FC",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T20:24:29.000Z",
+      "link": "https://www.starsandstripesfc.com/uswnt-news/47333/now-what-uswnt-fall-to-jamaica-in-concacaf-w-championship-semifinal"
+    },
+    {
+      "id": "espn-bills::50664841",
+      "team": "bills",
+      "title": "NFL survivor power rankings: Why this is the week to use the Broncos or Bills",
+      "summary": "ESPN NFL survivor pool strategy, predictions and ranking the top seven options for Week 13.",
+      "source": "ESPN · Mackenzie Kraemer",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T19:58:42Z",
+      "link": "https://www.espn.com/fantasy/football/story/_/id/50664841/nfl-survivor-week-13-survivor-pool-strategy-advice-picks"
+    },
+    {
+      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/uswnt-emma-hayes-sacrificed-chemistry-for-experimentation-jamaica-concacaf-w-championship/",
+      "team": "usmnt",
+      "title": "Has USWNT's Emma Hayes sacrificed chemistry for experimentation?",
+      "summary": "The USWNT lost 1-0 to Jamaica in the Concacaf W Championship semifinals on Tuesday, registering the most notable loss in Hayes' tenure as the head coach",
+      "source": "CBS Sports",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T19:53:45.000Z",
+      "link": "https://www.cbssports.com/soccer/news/uswnt-emma-hayes-sacrificed-chemistry-for-experimentation-jamaica-concacaf-w-championship/"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/top-storylines-for-bills-vs-patriots-week-13",
+      "team": "bills",
+      "title": "Top Storylines for Bills vs. Patriots | Week 13",
+      "summary": "Bills insider Chris Brown highlights the key factors in the upcoming AFC East rivalry matchup",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T17:35:10.000Z",
+      "link": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-patriots-week-13"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/146810/tyler-bass-wins-special-teams-player-of-the-week",
+      "team": "bills",
+      "title": "Tyler Bass wins Special Teams Player of the Week",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 2,
+      "publishedAt": "2026-12-02T17:31:50.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-news/146810/tyler-bass-wins-special-teams-player-of-the-week"
+    },
+    {
+      "id": "espn-sabres::50655653",
+      "team": "sabres",
+      "title": "NHL Tonight: Keys to Lightning-Canadiens, Penguins-Blues, Jets-Mammoth",
+      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "source": "ESPN · ESPN staff",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T16:44:17Z",
+      "link": "https://www.espn.com/nhl/story/_/id/50655653/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/bills-chiefs-sets-nfl-primetime-viewership-record",
+      "team": "bills",
+      "title": "Bills-Chiefs sets NFL primetime viewership record",
+      "summary": "TV ratings are in for Bills-Chiefs, and they are record-setting",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T16:40:20.000Z",
+      "link": "https://www.buffalobills.com/news/bills-chiefs-sets-nfl-primetime-viewership-record"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/gurts-fast-break-bandits-finding-their-stride/",
+      "team": "bandits",
+      "title": "Gurts Fast Break: Bandits Finding Their Stride",
+      "summary": "And Away We Go Deep into the second quarter of Saturday night’s Bandits game, you could sense a rumble of enthusiasm throughout the building, not to compete with the 5.5 shaker in LA earlier that day, but the crowd and players egged each other on to get the action going. From the crowd slapping hands […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T14:09:57.000Z",
+      "link": "https://bandits.com/gurts-fast-break-bandits-finding-their-stride/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/buffalo-bandits-recap-home-opener-swarm/",
+      "team": "bandits",
+      "title": "‘We can’t beat ourselves’ | Penalties stunt Bandits in home opener loss to Swarm",
+      "summary": "The Buffalo Bandits’ 50 shots on goal and Zach Higgins’ 34 saves weren’t enough as the Bandits fell, 10-6, to the Georgia Swarm at KeyBank Center on Saturday. In their first home opener loss since Dec. 3, 2022, the Bandits managed only two second-half goals, while the 2025-26 NLL Cup Semifinalists – and the team […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T14:08:57.000Z",
+      "link": "https://bandits.com/buffalo-bandits-recap-home-opener-swarm/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/game-photos-bandits-vs-swarm/",
+      "team": "bandits",
+      "title": "GAME PHOTOS | Bandits vs. Swarm",
+      "summary": "",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T14:07:57.000Z",
+      "link": "https://bandits.com/game-photos-bandits-vs-swarm/"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/146650/a-smarter-skarekrow-would-have-wrote-about-this-before-chiefs-at-buffalo-bills",
+      "team": "bills",
+      "title": "A smarter Skarekrow would have wrote about this before Chiefs at Buffalo Bills",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T14:06:59.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146650/a-smarter-skarekrow-would-have-wrote-about-this-before-chiefs-at-buffalo-bills"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/bandits-vs-swarm-how-to-watch-lineup-notes-and-storylines-2/",
+      "team": "bandits",
+      "title": "Bandits vs. Swarm | How to watch, lineup notes, and storylines",
+      "summary": "Seven months since having their season ended in the first round of the NLL Playoffs by the Georgia Swarm, the Buffalo Bandits will take on that very same team to christen the 2026-27 season on Saturday. Buffalo’s home opener comes after one of the most competitive training camps coach John Tavares has experienced, and will […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T14:06:57.000Z",
+      "link": "https://bandits.com/bandits-vs-swarm-how-to-watch-lineup-notes-and-storylines-2/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/gurts-fast-break-bandits-prepare-for-home-opener/",
+      "team": "bandits",
+      "title": "Gurts Fast Break: Bandits Prepare for Home Opener",
+      "summary": "Whew! Well, That Went Well Writing about the Bandits ‘26 training camp, where the group avoided major injuries and left with the usual bumps and bruises and a perfect 3-0 preseason record. “Training camp went as well as it could have; we won all three games and gave all the players trying out an opportunity […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T14:05:57.000Z",
+      "link": "https://bandits.com/gurts-fast-break-bandits-prepare-for-home-opener/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/season-preview-were-still-here-new-look-bandits-eager-to-prove-themselves/",
+      "team": "bandits",
+      "title": "Season preview | ‘We’re still here’: New-look Bandits eager to prove themselves",
+      "summary": "It’s been a busy summer for the Buffalo Bandits, though not in the way they’re accustomed to. Summers 2023, 2024 and 2025 were filled with festivities as players celebrated World Championships – parading the NLL Cup around their respective hometowns, packing as much into as short a summer you can get. Summer 2026, too, has […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T14:04:57.000Z",
+      "link": "https://bandits.com/season-preview-were-still-here-new-look-bandits-eager-to-prove-themselves/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/bandits-announce-2026-27-roster/",
+      "team": "bandits",
+      "title": "Bandits announce 2026-27 roster",
+      "summary": "The Buffalo Bandits have announced their roster for the 2026-27 season. NLL teams were required to submit their 21-man rosters on Monday. The Bandits additionally announced two players who are on injured reserve and one player on the PUP List. Buffalo opens the season at home this Saturday, Nov. 28, against the Georgia Swarm – […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T14:03:57.000Z",
+      "link": "https://bandits.com/bandits-announce-2026-27-roster/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/gurts-fast-break-talent-runs-deep-at-training-camp/",
+      "team": "bandits",
+      "title": "Gurts Fast Break: Talent Runs Deep at Training Camp",
+      "summary": "Unfold the Camp Map Three weeks have passed since the start of the Bandits ’26 training camp, featuring intense practices and two preseason games, in which the club has posted a 2-0 record. “It’s been really good. It’s definitely been very competitive. We have a lot of young guys who are really good and pretty […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T14:01:57.000Z",
+      "link": "https://bandits.com/gurts-fast-break-talent-runs-deep-at-training-camp/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/bandits-to-play-preseason-game-in-st-catharines-on-nov-14/",
+      "team": "bandits",
+      "title": "Bandits to play preseason game in St. Catharines on Nov. 14",
+      "summary": "The City of St. Catharines, in partnership with the St. Catharines Junior Athletics Club, and the Las Vegas Desert Dogs and Buffalo Bandits of the National Lacrosse League (NLL), are excited to bring professional lacrosse back to the Meridian Centre after a successful first game back in 2024. On Saturday, November 14, at 7:00 p.m., […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T14:00:57.000Z",
+      "link": "https://bandits.com/bandits-to-play-preseason-game-in-st-catharines-on-nov-14/"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-history/146738/these-buffalo-bills-are-chasing-history-in-new-england",
+      "team": "bills",
+      "title": "These Buffalo Bills are chasing history in New England",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T12:27:43.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-history/146738/these-buffalo-bills-are-chasing-history-in-new-england"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/buffalo-bills-recognize-rochester-chapter-as-high-school-football-officiating-crew-of-the-month-nov-2026",
+      "team": "bills",
+      "title": "Buffalo Bills Recognize Rochester Chapter as High School Football Officiating Crew of the Month | Nov. 2026",
+      "summary": "The crew is recognized for its dedication to football, service to its communities, and support of scholastic sports.",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T12:00:03.000Z",
+      "link": "https://www.buffalobills.com/news/buffalo-bills-recognize-rochester-chapter-as-high-school-football-officiating-crew-of-the-month-nov-2026"
+    },
+    {
+      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/uswnt-lose-concacaf-w-championship-semifinal-whats-next-lessons/",
+      "team": "usmnt",
+      "title": "USWNT shock loss to Jamaica: How many times will Emma Hayes' side have to learn the same lessons?",
+      "summary": "Jamaica's historic upset marks the Americans' first Concacaf defeat since 2010 and raises fresh concerns over Emma Hayes' ability to solve recurring issues before the 2027 World Cup",
+      "source": "CBS Sports",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T11:53:17.000Z",
+      "link": "https://www.cbssports.com/soccer/news/uswnt-lose-concacaf-w-championship-semifinal-whats-next-lessons/"
+    },
+    {
       "id": "espn-sabres::50661906",
       "team": "sabres",
       "title": "Blue Jackets play the Hurricanes after Del Bel Belluz's 2-goal showing",
@@ -187,32 +484,10 @@
       "link": "http://www.espn.com/nhl/preview?gameId=401892848"
     },
     {
-      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/article/all-the-potential-devon-levi-continues-to-make-his-case-for-oilers/",
-      "team": "sabres",
-      "title": "‘All the potential’: Devon Levi continues to make his case for Oilers",
-      "summary": "What if Stan Bowman stumbled upon a goalie in Levi who can be a legit No. 1?",
-      "source": "Sportsnet",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T05:36:27.000Z",
-      "link": "https://www.sportsnet.ca/nhl/article/all-the-potential-devon-levi-continues-to-make-his-case-for-oilers/"
-    },
-    {
-      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/levi-continues-to-impress-as-oilers-top-goalie-in-revenge-game/",
-      "team": "sabres",
-      "title": "Levi continues to impress as Oilers’ top goalie in revenge game",
-      "summary": "Gene Principe and Mark Spector discuss Devon Levi’s strong outing against his former team, how he’s settling as Edmonton’s number one goalie, and how the Oilers responded to Mike Babcock splitting Connor McDavid and Leon Draisaitl.",
-      "source": "Sportsnet",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T05:04:17.000Z",
-      "link": "https://www.sportsnet.ca/nhl/video/levi-continues-to-impress-as-oilers-top-goalie-in-revenge-game/"
-    },
-    {
       "id": "die-by-the-blade::https://www.diebytheblade.com/sabres-fall-to-levi-oilers-in-shootout-3-2/",
       "team": "sabres",
       "title": "Sabres fall to Levi, Oilers in shootout, 3-2",
-      "summary": "Score: Buffalo Sabres 2, Edmonton Oilers 3\n\n\n\nShots: Buffalo 31, Edmonton 22\n\n\n\nBuffalo Sabres Goals: Doan (5) (McLeod, Zucker); Norris (7) (Zellweger, Helenius)\n\n\n\nEdmonton Oilers Goals: Draisaitl (26) (McDavid, Bouchard); McDavid (17) (Nugent-Hopkins, Ekholm)\n\n\n\nThe Buffalo Sabres (11-11-5) fell in a shootout to the Edmonton Oilers (19-7-4) by a score of 3-2 in Edmonton on Tuesday night. Colten Ellis stopped 20 of 22 shots for the Sabres, while former ally Devon Levi kept 29 of 31 shots out of the net for Edmonton, leading them to a victory. Connor McDavid continued his completely absurd start to the season, recording two more points to bring his point total to 66 in just 30 games played. \n\n\n\nFirst Period: Contained and controlled\n\n\n\nThe opening minutes of the first period were sloppy. The Sabres looked like a team playing in a different time zone with multiple games of rest, and the Oilers didn’t look much better. For over five minutes of the game, the shot totals sat at one aside. \n\n\n\nThe pace picked up marginally in the ensuing minutes, as both sides generated a couple solid looks. Sabres goalie Colten Ellis, who found himself in net for the first time since his relief appearance against the Tampa Bay Lightning on November 11, had to make a stop on Leon Draisatil from in tight, hugging the post to keep the puck out. Meanwhile, old friend of the Sabres Devon Levi found himself stopping a shot in the high slot, serving as one of the Sabres’ better chances of the first period.\n\n\n\nOne of the standout plays in the period was a defensive play by the Sabres second leading goal scorer Jack Quinn, who hustled back to break up a 2-on-1 rush, preventing even a shot on goal. The Sabres had another chance in the high slot right after, as the puck found Tage Thompson out high, which Levi turned away. \n\n\n\nLater on, the Sabres had a glorious chance off the rush as Rasmus Dahlin dangled through a defense and fed Thompson for a shot off the rush Levi was able to stop. In the dying minutes of the period, though, the Sabres would break through.\n\n\n\nArguably the three most disappointing Sabres on the season combined for a goal, as Jason Zucker brought the puck over the line and took it behind the net. Zucker then passed it out in front, where it hit Ryan McLeod’s skate. McLeod tried to settle it, hitting it in front to Josh Doan, whose first shot was stopped by Levi, but Doan stayed with it, knocking it out of the air and into the net, giving the Sabres a 1-0 lead with under five minutes to go in the period. It was a much needed contribution from all three of those players.\n\n\n\nThe Sabres took that lead all the way into the intermission, leading 1-0 at the end of one. The Sabres also held the edge in shots 11-6 and on the xG chart, 0.8-0.2, although almost all of that did come on Doan’s goal. \n\n\n\n\nJosh Doan gets to the net and puts his own rebound by Levi, 1-0 #LetsGoBuffalo #LetsGoOilers pic.twitter.com/xOuseetgc6&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nSecond Period: Holding Steady\n\n\n\nIt was once again a sleepy start to the period, with te Sabres appearing focused on a concerted defensive effort. One play Sabres fans will be happy to see though came from Doan once again, who saw Ryan Nugent-Hopkins entering the offensive zone and made his patented play to strip Nugent-Hopkins of the puck from behind, starting a rush the other way. It’s those plays that have been absent from Doan’s game this season, but it part of what endeared him to Sabres fans last year. It was nice to see one happen again, as Doan has seemed to find his game a bit.\n\n\n\nThe Sabres didn’t just sit on their one goal lead, though, as with just under five minutes gone in the period, Josh Norris came down the wing on a rush and ripped a shot past Levi that no one noticed went in right away. But delay aside, it wasn’t a great goal for Levi to give up, though it was an excellent shot by Norris, who now has goals in three straight games, another thing the Sabres will be ecstatic to see continue. \n\n\n\n\nNorris beats Levi with a really nice shot under the bar, 2-0 #LetsGoBuffalo #LetsGoOilers pic.twitter.com/A2t6Ciupmh&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nAfter going up 2-0, the Sabres started to get hemmed a bit. Connor Timmins failed to clear a puck, leading to extended zone pressure for Edmonton, though they wouldn’t let up a lead. With seven minutes to go in the period, they actually had a glorious chance to extend the lead further, as Norris found Helenius all alone in front of Levi, but Levi stood tall to make the save and keep the deficit at two. Minutes later, Levi was tested again and stood tall, this time stopping McLeod all alone in front on a quick one timer. \n\n\n\nUnfortunately for the Sabres, the two goal lead would not hold up heading into the second intermission, as a late Oilers power play saw them able to convert. Despite a great rush off a 2-on-1 with Doan and Krebs, Edmonton took the puck back down, and while an initial pass from McDavid to Draisaitl was deflected by Samuelsson, the puck bounced right back to McDavid, who did not make a mistake on his second opportunity, sliding it right to Draisatil who was able to bury it past Ellis to cut the deficit to 2-1 with under a minute left in the period. \n\n\n\n\nDraisaitl, 2-1 PPG #LetsGoBuffalo #LetsGoOilers pic.twitter.com/et4Pz2ubn7&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nOverall though, the Sabres played yet another solid period, dominating 5v5 minutes, and holding both the shot advantage 20-14 and the xG edge, 1.7 to 1.5. \n\n\n\nThird Period: White Knuckling\n\n\n\nContinuing the trend of the end of the second, this time it was the Sabres lead that would not last long. Just 37-seconds into the period, a shot from the point was stopped by Ellis, but the rebound came to the worst possible person it could come to, finding the stick of Connor McDavid with a wide open net, who of course made no mistake knotting the game at two aside. \n\n\n\n\nMcDavid, 2-2 #LetsGoBuffalo #LetsGoOilers pic.twitter.com/zzNzVopmSR&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nJust three minutes later, it appeared McDavid had given the Oilers the lead, as he stripped Connor Timmins of the puck, creating a breakaway where he came in close, slid the puck past Ellis, but it went off the post, off Ellis’s pad, and Timmins recovered just in time to clear the puck out of the crease to keep the game tied. \n\n\n\n\nTimmins just got abused by McDavid. Luckily, McDavid didnt score #LetsGoBuffalo #LetsGoOilers pic.twitter.com/1tIbciZ4VQ&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nA Sabres power play passed without any real consequence,as the best chance was a Dahlin one-timer that deflected wide, as the game stayed tied at two approaching the halfway mark of the period. \n\n\n\nThe feeling out process continued for both teams for several minutes in the third, with both teams being a bit more cautious, a perspective that makes sense for the Sabres especially given the dodged bullet from the chamber of McDavid. \n\n\n\nThe Sabres dodged another bullet from McDavid, as Timmins couldn’t clear the puck, and the puck found McDavid again, who beat Ellis yet again, but clanked iron as the puck stayed out and the game stayed tied. Of all players to give repeated chances to end you, McDavid is the suboptimal choice. \n\n\n\nThat wouldn’t stop them from giving McDavid an additional chance however. With the clock winding down in the third, the Oilers found themselves with extended zone possession that saw McDavid with way more open space than he normally needs, and a pass across that would have been a sure go-ahead goal in the dying seconds was deflected away by a Sabres defender. Krebs with his normal hustle was able to clear the puck, and the Sabres were able to at least get the game to overtime. \n\n\n\nOvertime\n\n\n\nAgainst Draisaitl, McDavid, and Bouchard, Lindy Ruff opted to start with Dahlin, Power, and McLeod, which worked to the Sabres advantage. McLeod was able to win the draw, giving the Sabres the first possession of overtime, which led to Dahlin getting tripped up by Draisaitl. This would give the Sabres the ultra-pivotal overtime power play. \n\n\n\nDespite a few good chances, the Oilers were able to kill the penalty off, however there would be coinciding minors just seconds after the penalty expired. Norris was able to clear the puck and skate by Bouchard, but Bouchard held Norris on the way to find himself in the box. Somehow, Norris ended up in the box for embellishment on the play, in what felt like a game management call. \n\n\n\nWith 1:30 left in overtime, McDavid cut to the net and while he once again couldn’t score, he was hooked by Power on the way by, giving the Oilers a power play. \n\n\n\nSomehow, yet again, the Sabres survived, killing the final 90 seconds to get the game to a shootout, only the second one the Sabres have found themselves in this season. \n\n\n\nShootout \n\n\n\nThe Sabres could not survive McDavid in the shootout, as he put Ellis in a stick handling blender, pulling it back to beat Ellis over the right shoulder to give the Oilers the 1-0 shootout lead. Tage Thompson shot for the Sabres, and was denied on a poke check from Levi as Thompson tried to dangle. \n\n\n\n\nMcDavid  nasty shootout goal #LetsGoBuffalo #LetsGoOilers pic.twitter.com/O3VrovhtUx&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nEllis was able to rebound on Edmonton’s second opportunity, as Draisaitl tried to dangle by him and sneak it through the pad, but Ellis kept the pad down and kept the deficit 1-0. Unfortunately for the Sabres, Jack Quinn was also denied by Levi, as Quinn tried to go glove side, with Levi taking it away. \n\n\n\nThe game would end on the next shot, as Ryan Nugent-Hopkins skated right wing side, cut back to the middle, and beat Ellis clean, giving the Oilers the 2-0 shootout win, and the 3-2 game win. \n\n\n\n\nNugent-Hopkins shootout goal#LetsGoBuffalo #LetsGoOilers pic.twitter.com/z7lm98m50Y&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nWrap Up\n\n\n\nThere are multiple reasons the Sabres were not able to come away with a victory, with the predominant reason following a similar script to many games over the past few years: The power play. Although they only had two opportunities, getting a man advantage in overtime should almost always lead to a game win, and the Sabres just could not beat Levi, and worse yet, did not attack a four-on-three situation like a lot of teams would. They kept everything outside, forcing one-timers to Thompson from the circle and Quinn from the point. There wasn’t much traffic in front and Levi was able to see every shot clean. \n\n\n\nThere were, however, some positives for the Sabres, which came in the form of the middle six group. Norris stayed hot, scoring a goal in three straight games, and the Sabres best line by far was the third line of Zucker-McLeod-Doan, who each had an xG share over 80%, and carrying an xG share of 94.3% as a line at 5v5. While all three of those players have struggled this season, they played a really nice game together, and can hopefully continue that going forward. \n\n\n\nWhat’s next?\n\n\n\nThe Sabres continue their west coast trip, as they will take on the Calgary Flames (12-15-2) on Thursday, Dec 3 at 8 pm. \n\n\n\n\nNHL Game Score Impact Card for Buffalo Sabres on 2026-12-01: pic.twitter.com/hMuzI65IFx&mdash; HockeyStatCards (@hockeystatcards) December 2, 2026",
+      "summary": "Score: Buffalo Sabres 2, Edmonton Oilers 3\n\n\n\nShots: Buffalo 31, Edmonton 22\n\n\n\nBuffalo Sabres Goals: Doan (5) (McLeod, Zucker); Norris (7) (Zellweger, Helenius)\n\n\n\nEdmonton Oilers Goals: Draisaitl (26) (McDavid, Bouchard); McDavid (17) (Nugent-Hopkins, Ekholm)\n\n\n\nThe Buffalo Sabres (11-11-5) fell in a shootout to the Edmonton Oilers (19-7-4) by a score of 3-2 in Edmonton on Tuesday night. Colten Ellis stopped 20 of 22 shots for the Sabres, while former ally Devon Levi kept 29 of 31 shots out of the net for Edmonton, leading them to a victory. Connor McDavid continued his completely absurd start to the season, recording two more points to bring his point total to 66 in just 30 games played. \n\n\n\nFirst Period: Contained and controlled\n\n\n\nThe opening minutes of the first period were sloppy. The Sabres looked like a team playing in a different time zone with multiple games of rest, and the Oilers didn’t look much better. For over five minutes of the game, the shot totals sat at one aside. \n\n\n\nThe pace picked up marginally in the ensuing minutes, as both sides generated a couple solid looks. Sabres goalie Colten Ellis, who found himself in net for the first time since his relief appearance against the Tampa Bay Lightning on November 11, had to make a stop on Leon Draisatil from in tight, hugging the post to keep the puck out. Meanwhile, old friend of the Sabres Devon Levi found himself stopping a shot in the high slot, serving as one of the Sabres’ better chances of the first period.\n\n\n\nOne of the standout plays in the period was a defensive play by the Sabres second leading goal scorer Jack Quinn, who hustled back to break up a 2-on-1 rush, preventing even a shot on goal. The Sabres had another chance in the high slot right after, as the puck found Tage Thompson out high, which Levi turned away. \n\n\n\nLater on, the Sabres had a glorious chance off the rush as Rasmus Dahlin dangled through a defense and fed Thompson for a shot off the rush Levi was able to stop. In the dying minutes of the period, though, the Sabres would break through.\n\n\n\nThe three players most fans would say the team has needed more from this season stepped up for the Sabres, as Jason Zucker brought the puck over the line and took it behind the net. Zucker then passed it out in front, where it hit Ryan McLeod’s skate. McLeod tried to settle it, hitting it in front to Josh Doan, whose first shot was stopped by Levi, but Doan stayed with it, knocking it out of the air and into the net, giving the Sabres a 1-0 lead with under five minutes to go in the period. It was a much needed contribution from all three of those players.\n\n\n\nThe Sabres took that lead all the way into the intermission, leading 1-0 at the end of one. The Sabres also held the edge in shots 11-6 and on the xG chart, 0.8-0.2, although almost all of that did come on Doan’s goal. \n\n\n\n\nJosh Doan gets to the net and puts his own rebound by Levi, 1-0 #LetsGoBuffalo #LetsGoOilers pic.twitter.com/xOuseetgc6&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nSecond Period: Holding Steady\n\n\n\nIt was once again a sleepy start to the period, with te Sabres appearing focused on a concerted defensive effort. One play Sabres fans will be happy to see though came from Doan once again, who saw Ryan Nugent-Hopkins entering the offensive zone and made his patented play to strip Nugent-Hopkins of the puck from behind, starting a rush the other way. It’s those plays that have been absent from Doan’s game this season, but it part of what endeared him to Sabres fans last year. It was nice to see one happen again, as Doan has seemed to find his game a bit.\n\n\n\nThe Sabres didn’t just sit on their one goal lead, though, as with just under five minutes gone in the period, Josh Norris came down the wing on a rush and ripped a shot past Levi that no one noticed went in right away. But delay aside, it wasn’t a great goal for Levi to give up, though it was an excellent shot by Norris, who now has goals in three straight games, another thing the Sabres will be ecstatic to see continue. \n\n\n\n\nNorris beats Levi with a really nice shot under the bar, 2-0 #LetsGoBuffalo #LetsGoOilers pic.twitter.com/A2t6Ciupmh&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nAfter going up 2-0, the Sabres started to get hemmed a bit. Connor Timmins failed to clear a puck, leading to extended zone pressure for Edmonton, though they wouldn’t let up a lead. With seven minutes to go in the period, they actually had a glorious chance to extend the lead further, as Norris found Helenius all alone in front of Levi, but Levi stood tall to make the save and keep the deficit at two. Minutes later, Levi was tested again and stood tall, this time stopping McLeod all alone in front on a quick one timer. \n\n\n\nUnfortunately for the Sabres, the two goal lead would not hold up heading into the second intermission, as a late Oilers power play saw them able to convert. Despite a great rush off a 2-on-1 with Doan and Krebs, Edmonton took the puck back down, and while an initial pass from McDavid to Draisaitl was deflected by Samuelsson, the puck bounced right back to McDavid, who did not make a mistake on his second opportunity, sliding it right to Draisatil who was able to bury it past Ellis to cut the deficit to 2-1 with under a minute left in the period. \n\n\n\n\nDraisaitl, 2-1 PPG #LetsGoBuffalo #LetsGoOilers pic.twitter.com/et4Pz2ubn7&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nOverall though, the Sabres played yet another solid period, dominating 5v5 minutes, and holding both the shot advantage 20-14 and the xG edge, 1.7 to 1.5. \n\n\n\nThird Period: White Knuckling\n\n\n\nContinuing the trend of the end of the second, this time it was the Sabres lead that would not last long. Just 37-seconds into the period, a shot from the point was stopped by Ellis, but the rebound came to the worst possible person it could come to, finding the stick of Connor McDavid with a wide open net, who of course made no mistake knotting the game at two aside. \n\n\n\n\nMcDavid, 2-2 #LetsGoBuffalo #LetsGoOilers pic.twitter.com/zzNzVopmSR&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nJust three minutes later, it appeared McDavid had given the Oilers the lead, as he stripped Connor Timmins of the puck, creating a breakaway where he came in close, slid the puck past Ellis, but it went off the post, off Ellis’s pad, and Timmins recovered just in time to clear the puck out of the crease to keep the game tied. \n\n\n\n\nTimmins just got abused by McDavid. Luckily, McDavid didnt score #LetsGoBuffalo #LetsGoOilers pic.twitter.com/1tIbciZ4VQ&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nA Sabres power play passed without any real consequence,as the best chance was a Dahlin one-timer that deflected wide, as the game stayed tied at two approaching the halfway mark of the period. \n\n\n\nThe feeling out process continued for both teams for several minutes in the third, with both teams being a bit more cautious, a perspective that makes sense for the Sabres especially given the dodged bullet from the chamber of McDavid. \n\n\n\nThe Sabres dodged another bullet from McDavid, as Timmins couldn’t clear the puck, and the puck found McDavid again, who beat Ellis yet again, but clanked iron as the puck stayed out and the game stayed tied. Of all players to give repeated chances to end you, McDavid is the suboptimal choice. \n\n\n\nThat wouldn’t stop them from giving McDavid an additional chance however. With the clock winding down in the third, the Oilers found themselves with extended zone possession that saw McDavid with way more open space than he normally needs, and a pass across that would have been a sure go-ahead goal in the dying seconds was deflected away by a Sabres defender. Krebs with his normal hustle was able to clear the puck, and the Sabres were able to at least get the game to overtime. \n\n\n\nOvertime\n\n\n\nAgainst Draisaitl, McDavid, and Bouchard, Lindy Ruff opted to start with Dahlin, Power, and McLeod, which worked to the Sabres advantage. McLeod was able to win the draw, giving the Sabres the first possession of overtime, which led to Dahlin getting tripped up by Draisaitl. This would give the Sabres the ultra-pivotal overtime power play. \n\n\n\nDespite a few good chances, the Oilers were able to kill the penalty off, however there would be coinciding minors just seconds after the penalty expired. Norris was able to clear the puck and skate by Bouchard, but Bouchard held Norris on the way to find himself in the box. Somehow, Norris ended up in the box for embellishment on the play, in what felt like a game management call. \n\n\n\nWith 1:30 left in overtime, McDavid cut to the net and while he once again couldn’t score, he was hooked by Power on the way by, giving the Oilers a power play. \n\n\n\nSomehow, yet again, the Sabres survived, killing the final 90 seconds to get the game to a shootout, only the second one the Sabres have found themselves in this season. \n\n\n\nShootout \n\n\n\nThe Sabres could not survive McDavid in the shootout, as he put Ellis in a stick handling blender, pulling it back to beat Ellis over the right shoulder to give the Oilers the 1-0 shootout lead. Tage Thompson shot for the Sabres, and was denied on a poke check from Levi as Thompson tried to dangle. \n\n\n\n\nMcDavid  nasty shootout goal #LetsGoBuffalo #LetsGoOilers pic.twitter.com/O3VrovhtUx&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nEllis was able to rebound on Edmonton’s second opportunity, as Draisaitl tried to dangle by him and sneak it through the pad, but Ellis kept the pad down and kept the deficit 1-0. Unfortunately for the Sabres, Jack Quinn was also denied by Levi, as Quinn tried to go glove side, with Levi taking it away. \n\n\n\nThe game would end on the next shot, as Ryan Nugent-Hopkins skated right wing side, cut back to the middle, and beat Ellis clean, giving the Oilers the 2-0 shootout win, and the 3-2 game win. \n\n\n\n\nNugent-Hopkins shootout goal#LetsGoBuffalo #LetsGoOilers pic.twitter.com/z7lm98m50Y&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nWrap Up\n\n\n\nThere are multiple reasons the Sabres were not able to come away with a victory, with the predominant reason following a similar script to many games over the past few years: The power play. Although they only had two opportunities, getting a man advantage in overtime should almost always lead to a game win, and the Sabres just could not beat Levi, and did not attack a four-on-three situation like a lot of teams would. They kept everything outside, forcing one-timers to Thompson from the circle and Quinn from the point. There wasn’t much traffic in front and Levi was able to see every shot clean. \n\n\n\nThere were, however, some positives for the Sabres, which came in the form of the middle six group. Norris stayed hot, scoring a goal in three straight games, and the Sabres best line by far was the third line of Zucker-McLeod-Doan, who each had an xG share over 80%, and carrying an xG share of 94.3% as a line at 5v5. While all three of those players have struggled this season, they played a really nice game together, and can hopefully continue that going forward. \n\n\n\nWhat’s next?\n\n\n\nThe Sabres continue their west coast trip, as they will take on the Calgary Flames (12-15-2) on Thursday, Dec 3 at 8 pm. \n\n\n\n\nNHL Game Score Impact Card for Buffalo Sabres on 2026-12-01: pic.twitter.com/hMuzI65IFx&mdash; HockeyStatCards (@hockeystatcards) December 2, 2026",
       "source": "Die By The Blade",
       "sourceType": "blog",
       "sourceCount": 1,
@@ -251,105 +526,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-01T22:03:20.000Z",
       "link": "https://www.diebytheblade.com/game-27-preview-open-thread-sabres-at-oilers/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/gurts-fast-break-bandits-finding-their-stride/",
-      "team": "bandits",
-      "title": "Gurts Fast Break: Bandits Finding Their Stride",
-      "summary": "And Away We Go Deep into the second quarter of Saturday night’s Bandits game, you could sense a rumble of enthusiasm throughout the building, not to compete with the 5.5 shaker in LA earlier that day, but the crowd and players egged each other on to get the action going. From the crowd slapping hands […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T21:57:30.000Z",
-      "link": "https://bandits.com/gurts-fast-break-bandits-finding-their-stride/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/buffalo-bandits-recap-home-opener-swarm/",
-      "team": "bandits",
-      "title": "‘We can’t beat ourselves’ | Penalties stunt Bandits in home opener loss to Swarm",
-      "summary": "The Buffalo Bandits’ 50 shots on goal and Zach Higgins’ 34 saves weren’t enough as the Bandits fell, 10-6, to the Georgia Swarm at KeyBank Center on Saturday. In their first home opener loss since Dec. 3, 2022, the Bandits managed only two second-half goals, while the 2025-26 NLL Cup Semifinalists – and the team […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T21:56:30.000Z",
-      "link": "https://bandits.com/buffalo-bandits-recap-home-opener-swarm/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/game-photos-bandits-vs-swarm/",
-      "team": "bandits",
-      "title": "GAME PHOTOS | Bandits vs. Swarm",
-      "summary": "",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T21:55:30.000Z",
-      "link": "https://bandits.com/game-photos-bandits-vs-swarm/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/bandits-vs-swarm-how-to-watch-lineup-notes-and-storylines-2/",
-      "team": "bandits",
-      "title": "Bandits vs. Swarm | How to watch, lineup notes, and storylines",
-      "summary": "Seven months since having their season ended in the first round of the NLL Playoffs by the Georgia Swarm, the Buffalo Bandits will take on that very same team to christen the 2026-27 season on Saturday. Buffalo’s home opener comes after one of the most competitive training camps coach John Tavares has experienced, and will […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T21:54:30.000Z",
-      "link": "https://bandits.com/bandits-vs-swarm-how-to-watch-lineup-notes-and-storylines-2/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/gurts-fast-break-bandits-prepare-for-home-opener/",
-      "team": "bandits",
-      "title": "Gurts Fast Break: Bandits Prepare for Home Opener",
-      "summary": "Whew! Well, That Went Well Writing about the Bandits ‘26 training camp, where the group avoided major injuries and left with the usual bumps and bruises and a perfect 3-0 preseason record. “Training camp went as well as it could have; we won all three games and gave all the players trying out an opportunity […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T21:53:30.000Z",
-      "link": "https://bandits.com/gurts-fast-break-bandits-prepare-for-home-opener/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/season-preview-were-still-here-new-look-bandits-eager-to-prove-themselves/",
-      "team": "bandits",
-      "title": "Season preview | ‘We’re still here’: New-look Bandits eager to prove themselves",
-      "summary": "It’s been a busy summer for the Buffalo Bandits, though not in the way they’re accustomed to. Summers 2023, 2024 and 2025 were filled with festivities as players celebrated World Championships – parading the NLL Cup around their respective hometowns, packing as much into as short a summer you can get. Summer 2026, too, has […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T21:52:30.000Z",
-      "link": "https://bandits.com/season-preview-were-still-here-new-look-bandits-eager-to-prove-themselves/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/bandits-announce-2026-27-roster/",
-      "team": "bandits",
-      "title": "Bandits announce 2026-27 roster",
-      "summary": "The Buffalo Bandits have announced their roster for the 2026-27 season. NLL teams were required to submit their 21-man rosters on Monday. The Bandits additionally announced two players who are on injured reserve and one player on the PUP List. Buffalo opens the season at home this Saturday, Nov. 28, against the Georgia Swarm – […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T21:51:30.000Z",
-      "link": "https://bandits.com/bandits-announce-2026-27-roster/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/gurts-fast-break-talent-runs-deep-at-training-camp/",
-      "team": "bandits",
-      "title": "Gurts Fast Break: Talent Runs Deep at Training Camp",
-      "summary": "Unfold the Camp Map Three weeks have passed since the start of the Bandits ’26 training camp, featuring intense practices and two preseason games, in which the club has posted a 2-0 record. “It’s been really good. It’s definitely been very competitive. We have a lot of young guys who are really good and pretty […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T21:49:30.000Z",
-      "link": "https://bandits.com/gurts-fast-break-talent-runs-deep-at-training-camp/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/bandits-to-play-preseason-game-in-st-catharines-on-nov-14/",
-      "team": "bandits",
-      "title": "Bandits to play preseason game in St. Catharines on Nov. 14",
-      "summary": "The City of St. Catharines, in partnership with the St. Catharines Junior Athletics Club, and the Las Vegas Desert Dogs and Buffalo Bandits of the National Lacrosse League (NLL), are excited to bring professional lacrosse back to the Meridian Centre after a successful first game back in 2024. On Saturday, November 14, at 7:00 p.m., […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T21:48:30.000Z",
-      "link": "https://bandits.com/bandits-to-play-preseason-game-in-st-catharines-on-nov-14/"
     },
     {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/zach-benson-passes-testing-ready-to-join-sabres-after-injury/",
@@ -407,17 +583,6 @@
       "link": "https://www.buffalobills.com/news/the-advanced-stats-behind-the-bills-week-12-victory-and-recent-defensive-dominance"
     },
     {
-      "id": "espn-bills::49794361",
-      "team": "bills",
-      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
-      "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
-      "source": "ESPN · ESPN staff",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T19:23:17Z",
-      "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/uswnt-vs-jamaica-preview-concacaf-w-championship-semifinal-will-be-strong-test-for-american-defenders/",
       "team": "usmnt",
       "title": "USWNT vs Jamaica preview: Concacaf W Championship semifinal will be strong test for American defenders",
@@ -427,6 +592,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-01T17:14:33.000Z",
       "link": "https://www.cbssports.com/soccer/news/uswnt-vs-jamaica-preview-concacaf-w-championship-semifinal-will-be-strong-test-for-american-defenders/"
+    },
+    {
+      "id": "stars-and-stripes::https://www.starsandstripesfc.com/soccer/47323/2026-concacaf-w-championship-matchday-4-thread-and-discussion",
+      "team": "usmnt",
+      "title": "2026 Concacaf W Championship – Matchday 4 thread and discussion",
+      "summary": "",
+      "source": "Stars and Stripes FC",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-01T16:32:15.000Z",
+      "link": "https://www.starsandstripesfc.com/soccer/47323/2026-concacaf-w-championship-matchday-4-thread-and-discussion"
     },
     {
       "id": "bills-official::https://www.buffalobills.com/news/bud-light-encourages-buffalo-bills-fans-to-become-a-part-of-team-history-with-the-great-shovel-swap",
@@ -462,6 +638,17 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146767/buffalo-bills-tight-ends-need-to-contribute-more-to-pass-game"
     },
     {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-history/146741/can-joe-brady-get-it-right-the-second-time-around-for-buffalo-bills-vs-patriots",
+      "team": "bills",
+      "title": "Can Joe Brady get it right the second time around for Buffalo Bills vs. Patriots?",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-01T11:53:18.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-history/146741/can-joe-brady-get-it-right-the-second-time-around-for-buffalo-bills-vs-patriots"
+    },
+    {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-history/146746/the-last-time-buffalo-bills-were-10-1-they-went-to-new-england",
       "team": "bills",
       "title": "The last time Buffalo Bills were 10-1, they went to New England",
@@ -471,17 +658,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-01T11:49:27.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-history/146746/the-last-time-buffalo-bills-were-10-1-they-went-to-new-england"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/146728/did-pride-goeth-before-the-kansas-city-chiefs-fall-against-buffalo-bills",
-      "team": "bills",
-      "title": "Did pride goeth before the Kansas City Chiefs fall against Buffalo Bills?",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T11:39:01.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146728/did-pride-goeth-before-the-kansas-city-chiefs-fall-against-buffalo-bills"
     },
     {
       "id": "espn-sabres::50649900",
@@ -506,50 +682,6 @@
       "link": "http://www.espn.com/nhl/recap?gameId=401892826"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-odds/146618/bills-vs-patriots-odds-week-13-opening-lines-point-spread-total",
-      "team": "bills",
-      "title": "Bills vs. Patriots odds: Opening lines for Week 13 matchup",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T02:35:27.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-odds/146618/bills-vs-patriots-odds-week-13-opening-lines-point-spread-total"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-discussion/146713/tampa-bay-buccaneers-vs-carolina-panthers-week-12-mnf-fan-discussion",
-      "team": "bills",
-      "title": "Tampa Bay Buccaneers vs. Carolina Panthers, Week 12 ‘MNF’ fan discussion",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T01:50:53.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-discussion/146713/tampa-bay-buccaneers-vs-carolina-panthers-week-12-mnf-fan-discussion"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/146690/greg-dortch-can-be-x-factor-who-provides-spark-for-buffalo-bills-pass-game",
-      "team": "bills",
-      "title": "Greg Dortch can be X-factor who provides spark for Buffalo Bills pass game",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T01:34:05.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146690/greg-dortch-can-be-x-factor-who-provides-spark-for-buffalo-bills-pass-game"
-    },
-    {
-      "id": "espn-bills::50588078",
-      "team": "bills",
-      "title": "NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "source": "ESPN · ESPN Staff",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T00:56:04Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals"
-    },
-    {
       "id": "bills-official::https://www.buffalobills.com/news/bills-coaching-staff-takeaways-following-week-12-solving-the-blitz-and-greg-rousseau-s-hidden-impact",
       "team": "bills",
       "title": "Bills coaching staff takeaways following Week 12: Solving the blitz and Greg Rousseau's hidden impact",
@@ -559,39 +691,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-30T23:26:24.000Z",
       "link": "https://www.buffalobills.com/news/bills-coaching-staff-takeaways-following-week-12-solving-the-blitz-and-greg-rousseau-s-hidden-impact"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/146681/james-cook-trending-towards-huge-final-workload-in-2026-for-bills",
-      "team": "bills",
-      "title": "James Cook trending towards huge final workload in 2026 for Bills",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T23:17:24.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146681/james-cook-trending-towards-huge-final-workload-in-2026-for-bills"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/146128/joe-burrow-brock-purdy-qb-mvp-favorites-stew-leaders-as-josh-allen-slumps",
-      "team": "bills",
-      "title": "Joe Burrow, Brock Purdy QB MVP favorites, STEW leaders as Josh Allen slumps",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T23:13:06.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146128/joe-burrow-brock-purdy-qb-mvp-favorites-stew-leaders-as-josh-allen-slumps"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/146695/should-buffalo-bills-kick-the-tires-on-either-of-these-veteran-offensive-players",
-      "team": "bills",
-      "title": "Should Buffalo Bills kick the tires on either of these veteran offensive players?",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T23:06:36.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146695/should-buffalo-bills-kick-the-tires-on-either-of-these-veteran-offensive-players"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/mauricio-pochettino-discipline-manchester-united-red-cards/",
@@ -638,17 +737,6 @@
       "link": "https://www.buffalohockeybeat.com/injury-updates-on-sabres-zach-benson-and-konsta-helenius/"
     },
     {
-      "id": "espn-bills::50647281",
-      "team": "bills",
-      "title": "Why has Josh Allen been struggling lately?",
-      "summary": "Nick Suss reports on Josh Allen's struggles and what the Bills need to do for him to turn it around.",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T21:07:08Z",
-      "link": "https://www.espn.com/video/clip/_/id/50647281/why-josh-allen-struggling-lately"
-    },
-    {
       "id": "bills-official::https://www.buffalobills.com/news/bills-sign-qb-clayton-tune-to-the-practice-squad",
       "team": "bills",
       "title": "Bills sign QB Clayton Tune to the practice squad",
@@ -680,17 +768,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-30T19:29:35.000Z",
       "link": "https://www.cbssports.com/soccer/news/mauricio-pochettinos-spiraling-manchester-united-need-help-avoid-relegation-premier-league/"
-    },
-    {
-      "id": "bills-official::https://www.buffalobills.com/news/qb-josh-allen-earns-third-consecutive-nomination-for-nfl-s-art-rooney-sportsmanship-award",
-      "team": "bills",
-      "title": "QB Josh Allen earns third consecutive nomination for NFL's Art Rooney Sportsmanship Award",
-      "summary": "Eight finalists will be listed on the Pro Bowl ballot under the NFL Sportsmanship Award category when players vote in December.",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T18:59:01.000Z",
-      "link": "https://www.buffalobills.com/news/qb-josh-allen-earns-third-consecutive-nomination-for-nfl-s-art-rooney-sportsmanship-award"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/juan-carlos-amoros-leaves-gotham-2026/",
@@ -726,17 +803,6 @@
       "link": "https://www.starsandstripesfc.com/usmnt-news/47302/shebelieves-cup-releases-schedule-renames-to-herlens-cup"
     },
     {
-      "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47249/uswnt-vs-el-salvador-2026-concacaf-w-championship-quarterfinals-time-tv-schedule-streaming-and-match-thread",
-      "team": "usmnt",
-      "title": "USWNT vs. El Salvador, 2026 Concacaf W Championship quarterfinals: Time, TV schedule, streaming and match thread",
-      "summary": "",
-      "source": "Stars and Stripes FC",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T15:23:16.000Z",
-      "link": "https://www.starsandstripesfc.com/usmnt-news/47249/uswnt-vs-el-salvador-2026-concacaf-w-championship-quarterfinals-time-tv-schedule-streaming-and-match-thread"
-    },
-    {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-americans-abroad/47189/usmnt-midweek-viewing-guide-picking-back-up",
       "team": "usmnt",
       "title": "USMNT midweek viewing guide: Picking back up",
@@ -768,17 +834,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-29T13:51:30.000Z",
       "link": "https://www.diebytheblade.com/sabres-fan-survey-trade-targets-results-november-2026/"
-    },
-    {
-      "id": "espn-sabres::50630750",
-      "team": "sabres",
-      "title": "Hurricanes take win streak into matchup against the Rangers",
-      "summary": "Carolina Hurricanes (20-3-3, in the Metropolitan Division) vs. New York Rangers (14-11-1, in the Metropolitan Division)",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-29T09:11:36Z",
-      "link": "http://www.espn.com/nhl/preview?gameId=401892826"
     },
     {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-coach-lindy-ruff-stops-practice-tears-into-team-konsta-helenius-zach-benson-close-to-playing/",
@@ -847,17 +902,6 @@
       "link": "https://www.diebytheblade.com/dead-like-disco-sabres-lose-to-pens-6-3/"
     },
     {
-      "id": "bills-official::https://www.buffalobills.com/news/what-they-re-saying-nfl-media-reacts-to-the-bills-walkoff-thanksgiving-night-victory-over-the-kansas-city-chiefs",
-      "team": "bills",
-      "title": "What They're Saying | NFL media reacts to the Bills' walkoff Thanksgiving Night victory over the Kansas City Chiefs",
-      "summary": "Buffalo's first time hosting Thanksgiving brings attention from all over the NFL world",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-28T03:48:26.000Z",
-      "link": "https://www.buffalobills.com/news/what-they-re-saying-nfl-media-reacts-to-the-bills-walkoff-thanksgiving-night-victory-over-the-kansas-city-chiefs"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-recall-forward-from-rochester-2/",
       "team": "sabres",
       "title": "Sabres recall forward from Rochester",
@@ -891,39 +935,6 @@
       "link": "https://www.buffalohockeybeat.com/sabres-lose-zach-benson-noah-ostlund-to-injuries-buffalo-could-make-recall/"
     },
     {
-      "id": "bills-official::https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-vs-chiefs-thanksgiving-game",
-      "team": "bills",
-      "title": "Top 3 things we learned from Bills vs. Chiefs | Thanksgiving Game",
-      "summary": "How Joe Brady managed the clock, defensive passes a big test and Josh Allen addresses his performance.",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T17:01:02.000Z",
-      "link": "https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-vs-chiefs-thanksgiving-game"
-    },
-    {
-      "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47255/usmnt-weekend-viewing-guide-give-thanks-for-matchups-we-hope",
-      "team": "usmnt",
-      "title": "USMNT weekend viewing guide: Give thanks for matchups (we hope)",
-      "summary": "",
-      "source": "Stars and Stripes FC",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T16:32:36.000Z",
-      "link": "https://www.starsandstripesfc.com/usmnt-news/47255/usmnt-weekend-viewing-guide-give-thanks-for-matchups-we-hope"
-    },
-    {
-      "id": "bills-official::https://www.buffalobills.com/news/changed-the-football-game-bills-special-teams-make-all-the-difference-in-thanksgiving-night-win-over-the-chiefs",
-      "team": "bills",
-      "title": "'Changed the football game' | Bills' special teams make all the difference in Thanksgiving Night win over the Chiefs",
-      "summary": "Buffalo leans on kicking and invisible yardage to win rainy, windy slugfest on Thursday",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T06:59:40.000Z",
-      "link": "https://www.buffalobills.com/news/changed-the-football-game-bills-special-teams-make-all-the-difference-in-thanksgiving-night-win-over-the-chiefs"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-goalie-ukko-pekka-luukkonen-shakes-off-slow-start-quietly-enjoying-hot-stretch/",
       "team": "sabres",
       "title": "Sabres goalie Ukko-Pekka Luukkonen shakes off slow start to season, quietly enjoying hot stretch",
@@ -933,17 +944,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-27T05:08:23.000Z",
       "link": "https://www.buffalohockeybeat.com/sabres-goalie-ukko-pekka-luukkonen-shakes-off-slow-start-quietly-enjoying-hot-stretch/"
-    },
-    {
-      "id": "bills-official::https://www.buffalobills.com/news/bills-13-chiefs-10-final-score-recap-highlights",
-      "team": "bills",
-      "title": "Bills 13, Chiefs 10 | Final Score, recap + highlights",
-      "summary": "James Cook III has 32 carries for 117 yards and a touchdown on the ground. Cook’s total was the most rushing yards any player has had against Kansas City this season,",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T05:08:18.000Z",
-      "link": "https://www.buffalobills.com/news/bills-13-chiefs-10-final-score-recap-highlights"
     },
     {
       "id": "die-by-the-blade::https://www.diebytheblade.com/sabres-fan-survey-trade-targets/",
