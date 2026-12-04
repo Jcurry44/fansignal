@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:26:08.884Z",
+  "generatedAt": "2026-12-04T23:27:13.522Z",
   "sources": [
     {
       "id": "bills-official",
@@ -82,7 +82,7 @@
       "id": "espn-nhl-general",
       "label": "ESPN NHL",
       "team": "sabres",
-      "itemCount": 0,
+      "itemCount": 1,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "id": "espn-soccer-usmnt",
       "label": "ESPN Soccer",
       "team": "usmnt",
-      "itemCount": 0,
+      "itemCount": 3,
       "error": null
     },
     {
@@ -175,6 +175,171 @@
     }
   ],
   "stories": [
+    {
+      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around",
+      "team": "usmnt",
+      "title": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
+      "summary": "Mauricio Pochettino has said he doesn't have a \"magic touch\" and insists it will take time to turn things around at Manchester United.",
+      "source": "ESPN Soccer",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T22:50:08.000Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around"
+    },
+    {
+      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50685853/current-spirit-gotham-nwsl-club-world-cup-qualifier",
+      "team": "usmnt",
+      "title": "Current, Gotham, Spirit to represent NWSL in qualifier for first Club WC",
+      "summary": "Concacaf has confirmed that the Kansas City Current, Gotham FC and the Washington Spirit will represent the NWSL in the 2027 Concacaf W Champions Cup.",
+      "source": "ESPN Soccer",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T22:50:08.000Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50685853/current-spirit-gotham-nwsl-club-world-cup-qualifier"
+    },
+    {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/rochesters-jason-polin-becoming-elite-scorer-in-ahl-and-strong-recall-option-for-sabres/",
+      "team": "sabres",
+      "title": "Rochester’s Jason Polin becoming elite scorer in AHL and strong recall option for Sabres",
+      "summary": "ROCHESTER – Jason Polin thrives in the thick of the action. Feeling a firm cross-check as he jockeys for position in front of the opposing goalie tells the Americans winger he’s in the right spot.\n“I just like getting to the dirty areas,” Polin told the Times Herald following a recent practice in Blue Cross Arena. “When I’m winning the battles at the net front, I know I’m on my game that night.”\nPolin, who ... Read the full article \nThe post Rochester’s Jason Polin becoming elite scorer in AHL and strong recall option for Sabres first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T22:17:21.000Z",
+      "link": "https://www.buffalohockeybeat.com/rochesters-jason-polin-becoming-elite-scorer-in-ahl-and-strong-recall-option-for-sabres/"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/146943/buffalo-bills-at-new-england-patriots-week-13-friday-injury-report",
+      "team": "bills",
+      "title": "Buffalo Bills at New England Patriots Week 13 Friday injury report",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 2,
+      "publishedAt": "2026-12-04T21:01:36.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-injuries/146943/buffalo-bills-at-new-england-patriots-week-13-friday-injury-report"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267646-which-option-would-be-the-worse-one-for-the-bills-this-season/",
+      "team": "bills",
+      "title": "Which option would be the worse one for the Bills this season?",
+      "summary": "I was asked a question by a friend today and I couldn't give an answer so I thought I would bring it here to find out what you all would think. The question was....\n\n\n\n\t \n\n\n\n\tWhich option would be considered the more worse option for the Bills this season?\n\n\n\n\t \n\n\n\n\t1. Blowing the opportunity at the 1 seed but getting to the AFC Championship game again and losing\n\n\n\n\t \n\n\n\n\t2. Getting the 1 seed but losing in the divisional round\n\n\n\n\t \n\n\n\n\tNo matter the opponent, which option would be worse? I couldn't answer it because I think both would suck. But what would you all think? I'm curious",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T20:39:45.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267646-which-option-would-be-the-worse-one-for-the-bills-this-season/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267645-heres-one-of-those-crazy-nfl-data-points-the-games-last-thursday/",
+      "team": "bills",
+      "title": "Here's one of those crazy NFL data points the games last Thursday",
+      "summary": "Bears did it to the Lions, 39-35.\n\n\n\n\t \n\n\n\n\tThen Eagles did to the Cowboys, 39-38. \n\n\n\n\t \n\n\n\n\tNever happened in over 18,000, then twice in one day.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T20:37:49.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267645-heres-one-of-those-crazy-nfl-data-points-the-games-last-thursday/"
+    },
+    {
+      "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47394/usmnt-weekend-viewing-guide-searching-for-stability",
+      "team": "usmnt",
+      "title": "USMNT weekend viewing guide: Searching for stability",
+      "summary": "",
+      "source": "Stars and Stripes FC",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T20:07:40.000Z",
+      "link": "https://www.starsandstripesfc.com/usmnt-news/47394/usmnt-weekend-viewing-guide-searching-for-stability"
+    },
+    {
+      "id": "die-by-the-blade::https://www.diebytheblade.com/game-29-preview-open-thread-buffalo-sabres-vs-vancouver-canucks/",
+      "team": "sabres",
+      "title": "Game #29 Preview & Open Thread: Buffalo Sabres vs Vancouver Canucks",
+      "summary": "Sabres Face Canucks, Third Game in Four Nights\n\n\n\nBuffalo Sabres (12-11-5) vs Vancouver Canucks (6-22-2)\n\n\n\nPuck Drop: 9 p.m. ET | Rogers Arena, Vancouver, B.C.\n\n\n\nTV: MSG-B, DAZN, ESPN+ (Hulu)\n\n\n\nRadio: WGR 550, Sirius XM (app)\n\n\n\nKnow Your Opponent\n\n\n\nVancouver Canucks\n\n\n\nRecord: 6-22-2 | 14 Pts\n\n\n\nLast Game: 3-0 loss vs Washington\n\n\n\nDivision Ranking: 8th\n\n\n\nPP: 19.0% 24th (Sabres: 16.5% 29th)\n\n\n\nPK: 59.4% 32nd (Sabres: 73.0% 25th)\n\n\n\nSeason Series: The Sabres swept the season series against Vancouver in 2025-26, posting a perfect 2-0-0 record against the Canucks.\n\n\n\n1. Buffalo Stance\n\n\n\nThe Sabres got a Herculean effort from goaltender Ukko-Pekka Luukkonen last night against Calgary, while also putting four goals on the board to secure a much-needed victory. Tonight, Buffalo faces Vancouver in the second half of a back-to-back, with another win there for the taking. To say the Canucks have been struggling this season would be an enormous understatement.\n\n\n\nSo far on this road trip, Buffalo has collected 3 of 4 possible points, with an opportunity to add to that total against the worst team in the NHL. The Canucks, meanwhile, have had two days of rest and return home following their own road trip.\n\n\n\nThe Sabres can’t afford to rest on their laurels, though. We’ve seen this team play down to the competition before, and there’s no reason to assume tonight will be any different. Calgary controlled large portions of Thursday night’s game, and if not for UPL’s outstanding performance, we could easily be talking about a very different outcome. Buffalo has a golden opportunity tonight for another 2 points, but they’ll need to earn it.\n\n\n\n2. V is for Vile\n\n\n\nThere is no better word to describe Vancouver’s season so far than just plain vile. The Canucks sit at the bottom of the NHL standings with just six wins in 30 games. The team is firmly in rebuild mode, and it has been an uphill battle all season. Vancouver has repeatedly fallen behind early, while its penalty-killing struggles have continued to drag the team down. They are dead last at only 59.4 percent.\n\n\n\nInjuries to Elias Pettersson and another head injury to center Filip Chytil have further weakened an already thin lineup, forcing AHL call-ups and placing heavier minutes on the remaining veterans. Pettersson is reportedly close to returning, however, and could potentially suit up against the Sabres.\n\n\n\nUPDATE: According to Sportsnet’s Iain MacIntyre, Vancouver confirmed late Thursday evening that Pettersson has been ruled out for Friday’s game against Buffalo. Goaltender Thatcher Demco also remains out. His projected return is around December 21st.\n\n\n\nThings have certainly been bleak in Vancouver. Daniel and Henrik Sedin, the team’s co-presidents of hockey operations, have acknowledged the disappointing results while preaching patience and player development during what is clearly a teardown year.\n\n\n\nIt certainly sounds like the kind of team Buffalo should be able to beat handily, doesn’t it? But with these Sabres, nothing can ever be taken for granted.\n\n\n\n\n\n\n\n3. Rock Around the Clock\n\n\n\nIn case you haven’t noticed, the Sabres’ start times on this western swing through Canada have all been earlier than usual. Why, you may ask? Well, as of November 1, 2026, British Columbia, Alberta and Manitoba have all stopped changing their clocks twice a year. All three provinces have adopted permanent daylight saving time.\n\n\n\nThat’s why the games in Edmonton and Calgary started at 8 p.m. Eastern, while tonight’s contest in Vancouver gets underway at 9 p.m. That’s definitely a welcome change for the Sabres faithful and East Coast hockey fans alike.\n\n\n\nWith the time difference reduced, trips through Western Canada no longer mean quite as many late nights for fans back East. Buffalo fans won’t have to sacrifice nearly as much sleep to catch their hometown team in action.\n\n\n\nPhoto Credit: NHL.com, Sabres.com\n\n\n\nBuffalo Sabres\n\n\n\nForwards\n\n\n\nZach Benson – Jiri Kulich – Tage ThompsonPeyton Krebs – Josh Norris – Jack QuinnJason Zucker – Konsta Helenius – Josh DoanBeck Malenstyn – Ryan McLeod  – Sam Carrick\n\n\n\nDefense\n\n\n\nMattias Samuelsson – Rasmus DahlinOwen Power – Conor TimminsOlen Zellweger – Louis Crevier\n\n\n\nGoaltenders\n\n\n\nAlex Lyon, Colten Ellis, Ukko-Pekka Luukkonen\n\n\n\nVancouver Canucks\n\n\n\nForwards\n\n\n\nDrew O’Connor – Marco Rossi – Brock BoeserLiam Ohgren – Ty Mueller – Jonathan LekkerimakiJake DeBrusk – Jacob Quillan – Paul CotterCole Reinhardt – Chase Wouters – Linus Karlsson\n\n\n\nDefense\n\n\n\nJamie Oleksiak – Filip HronekElias Pettersson – Tom WillanderKirill Kudryavtsev – Luke Schenn\n\n\n\nGoaltenders\n\n\n\nKevin Lankinen, Leevi Merilainen",
+      "source": "Die By The Blade",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T19:49:11.000Z",
+      "link": "https://www.diebytheblade.com/game-29-preview-open-thread-buffalo-sabres-vs-vancouver-canucks/"
+    },
+    {
+      "id": "espn-bills::50656912",
+      "team": "bills",
+      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "source": "ESPN · Anthony Gharib",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T19:43:09Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
+    },
+    {
+      "id": "espn-bills::50119009",
+      "team": "bills",
+      "title": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
+      "summary": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
+      "source": "ESPN · ESPN staff",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T19:30:35Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267644-which-bills-position-groups-have-exceeded-your-expectations-and-which-ones-have-fallen-short/",
+      "team": "bills",
+      "title": "Which Bills position group(s) have exceeded your expectations and which ones have fallen short?",
+      "summary": "My biggest concerns entering the season were ILB and Safety.  Safety was as bad as I thought before the Hooker trade and Bernard and Williams took 4/5 games to adjust to the new system but have been excellent since then.  I didn’t expect IGB to beat out Hairston but thank the good lord above he did, but I like Hairston’s recent improvement and now love the CB group of Benford, IGB, Hairston and White.  \n\t \n\n\n\n\tA couple of groups that have disappointed some are TE and RB.  I expected more production behind Cook so that he wasn’t carrying the entire load.  I also thought Hawes and or Latu would be surprisingly valuable targets.  Besides Latu's one TD, there hasn’t really been much behind Kincaid from the TE’s in the passing game.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T17:55:39.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267644-which-bills-position-groups-have-exceeded-your-expectations-and-which-ones-have-fallen-short/"
+    },
+    {
+      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league",
+      "team": "usmnt",
+      "title": "Pochettino's Manchester United nightmare is only getting worse",
+      "summary": "Mauricio Pochettino's poor start has compounded United's relegation fears.",
+      "source": "ESPN Soccer",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T17:29:24.000Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/bills-olb-michael-hoecht-nominated-for-2026-paul-j-tagliabue-academic-excellence-award",
+      "team": "bills",
+      "title": "Bills OLB Michael Hoecht nominated for 2026 Paul J. Tagliabue Academic Excellence Award",
+      "summary": "Hoecht is a 2020 graduate of Brown University and was a calculus tutor while  being a two-year team captain on the football team.",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T16:59:10.000Z",
+      "link": "https://www.buffalobills.com/news/bills-olb-michael-hoecht-nominated-for-2026-paul-j-tagliabue-academic-excellence-award"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/an-incredible-chess-match-how-buffalo-matches-up-with-the-new-england-patriots-ahead-of-week-13",
+      "team": "bills",
+      "title": "'An incredible chess match' | How Buffalo matches up with the New England Patriots ahead of Week 13",
+      "summary": "The Bills size up the one team who's got the best the best of them in 2026",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T16:53:38.000Z",
+      "link": "https://www.buffalobills.com/news/an-incredible-chess-match-how-buffalo-matches-up-with-the-new-england-patriots-ahead-of-week-13"
+    },
+    {
+      "id": "stars-and-stripes::https://www.starsandstripesfc.com/social-video-twitter/47396/usa-soccercast-episode-206-uswnt-mentality-woes-usl-in-trouble",
+      "team": "usmnt",
+      "title": "USA Soccercast, Episode 206: USWNT mentality woes, USL in trouble",
+      "summary": "",
+      "source": "Stars and Stripes FC",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T16:47:27.000Z",
+      "link": "https://www.starsandstripesfc.com/social-video-twitter/47396/usa-soccercast-episode-206-uswnt-mentality-woes-usl-in-trouble"
+    },
     {
       "id": "espn-bills::50645025",
       "team": "bills",
@@ -251,6 +416,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-04T13:26:23.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-news/146936/stevie-johnson-headlines-great-shovel-swap-for-bills-mafia-presented-by-bud-light"
+    },
+    {
+      "id": "espn-nhl-general::https://www.espn.com/nhl/story/_/id/50682641/wild-hughes-extends-point-streak-14-games-return-injury",
+      "team": "sabres",
+      "title": "Wild's Hughes extends point streak to 14 games in return from injury",
+      "summary": "Quinn Hughes, playing for the first time since Nov. 19, had an assist in his return Thursday night in the Wild's 5-3 win over the Kings.",
+      "source": "ESPN NHL",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T13:17:09.000Z",
+      "link": "https://www.espn.com/nhl/story/_/id/50682641/wild-hughes-extends-point-streak-14-games-return-injury"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267641-for-those-of-you-who-remember-hogboy/",
@@ -330,17 +506,6 @@
       "link": "http://www.espn.com/nhl/preview?gameId=401892866"
     },
     {
-      "id": "espn-bills::50656912",
-      "team": "bills",
-      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "source": "ESPN · Anthony Gharib",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-04T04:41:29Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267640-administration-we-are-now-under-cloudflare/",
       "team": "bills",
       "title": "[Administration] We are now under CloudFlare",
@@ -385,17 +550,6 @@
       "link": "http://www.espn.com/nhl/recap?gameId=401892848"
     },
     {
-      "id": "espn-bills::50679596",
-      "team": "bills",
-      "title": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
-      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-      "source": "ESPN · ESPN staff",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-04T02:09:00Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267638-bills-secondary-using-gloves-matched-to-opponent%E2%80%99s-jerseys-to-minimize-holding-penalties/",
       "team": "bills",
       "title": "Bills Secondary Using Gloves Matched to Opponent’s Jerseys to Minimize Holding Penalties",
@@ -405,17 +559,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-04T01:11:50.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267638-bills-secondary-using-gloves-matched-to-opponent%E2%80%99s-jerseys-to-minimize-holding-penalties/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267637-tnf-chiefs-at-rams-the-bills-lamp-is-lit/",
-      "team": "bills",
-      "title": "TNF - Chiefs at Rams (the Bills lamp is lit)",
-      "summary": "Since it's the Chiefs and we just played them, limiting any Bills discussion seems counterproductive for this one.\n\n\n\n\tHowever, WGR aficionados who drop in just to stay stupid stuff will be granted no grace.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T23:21:08.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267637-tnf-chiefs-at-rams-the-bills-lamp-is-lit/"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/146889/buffalo-bills-week-13-injury-report-james-cook-misses-practice",
@@ -528,61 +671,6 @@
       "link": "https://www.buffalobills.com/news/week-13-afc-playoff-picture-2026-who-bills-fans-should-root-for"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/146753/bills-news-recapping-the-latest-press-conferences",
-      "team": "bills",
-      "title": "Bills news: Recapping the latest press conferences",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T12:23:52.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-news/146753/bills-news-recapping-the-latest-press-conferences"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/146780/bills-week-13-rooting-interests-closing-in-on-the-afc-east-crown",
-      "team": "bills",
-      "title": "Bills Week 13 rooting interests: Closing in on the AFC East crown",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T11:44:21.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146780/bills-week-13-rooting-interests-closing-in-on-the-afc-east-crown"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267632-week-13-bills-v-cheats-predict-the-score/",
-      "team": "bills",
-      "title": "Week 13, Bills v. Cheats, PREDICT THE SCORE!",
-      "summary": "The Bills make the roady to Foxboro to take on the hated Cheats at the Razor.  Will Tommy Cutlets rise up and smite the Bills?  Or will Josh Allen take on his December form and be lights out?\n\n\n\n\t \n\n\n\n\tNo and Yes.  This is, believe it or don't, a get right game for Josh.  He's gonna hand the ball to Cook a lot and then carve up the Cheats D with surgical precision when they least expect it.  We're better than the Cheats and we will show it.  We ain't the Chargers.  Bills pull away early, and continue pulling away.  This one won't be close.  The Bills cover the 9.5 point spread easily.\n\n\n\n\t \n\n\n\n\tBeews - 34\n\n\n\n\tCheats - 13\n\n\n\n\t \n\n\n\n\tPrevious winners:\n\n\n\n\t \n\n\n\n\tWeek 1 - @colin\n\n\n\n\tWeek 2 - @Freddie's Dead, @HappyDays, @Big Turk\n\n\n\n\tWeek 3 - @Robert Paulson\n\n\n\n\tWeek 4 - @RiotAct\n\n\n\n\tWeek 5 - @Sojourner\n\n\n\n\tWeek 6 - @Reks Ryan, @SydneyBillsFan\n\n\n\n\tWeek 7 - BYE\n\n\n\n\tWeek 8 - @Ridgewaycynic2013, @Ray Stonada\n\n\n\n\tWeek 9 - @BontitaBills\n\n\n\n\tWeek 10 - @agilen, @BigdaddyinOrlando, @eball\n\n\n\n\tWeek 11 - @Dr.Sack\n\n\n\n\tWeek 12 - @27yankees",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T05:01:25.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267632-week-13-bills-v-cheats-predict-the-score/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267631-shouldnt-we-be-calling-that-the-26-seconds-game/",
-      "team": "bills",
-      "title": "Shouldn't we be calling that the 26 seconds game?",
-      "summary": "Just watched the replay of the Chiefs game on NFL Network, and I could hardly believe I was watching the Chiefs take over possession of the ball with just 26 seconds left in the game, knowing that by the time the clock hit 0:00 the Bills would win it. It was a crazy sequence of downs played perfectly by the Bills on defense, special teams, and coaching.\n\n\n\n\t \n\n\n\n\tI'm tired of nicknames for all of our heartbreaking losses. Time to take it back and start nicknaming the wins that break other people's hearts. We deserve that.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T04:28:28.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267631-shouldnt-we-be-calling-that-the-26-seconds-game/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267630-you-need-to-beat-buffalo-what-team-are-you-picking-to-exploit-us/",
-      "team": "bills",
-      "title": "You need to beat Buffalo, what team are you picking to exploit us?",
-      "summary": "I felt like this question was a lot easier to answer in past years where we had vulnerabilities to teams who could run and stop the run. QB's that could be precise and dink and dunk. Some of those elements could still be a risk to this team but it's not as clear how to attack this iteration of the Bills and what teams are best equipped to do so. \n\n\n\n\t \n\n\n\n\tHere are some thoughts and examples of teams that could exploit weaker areas, along with the best rated in each area who we have played or could play on our way to the Lombardi. \n\n\n\n\t \n\n\n\n\tThe first element I want to bring into a match up against the Bills is the ability to stop the run. Everything offensively for us has been running thru Cook and the ground game. If/when a team takes that away I think it will give this offense some problems. Note in the first New England matchup we did not break 100 yards, but it was more us abandoning the run that lead to that outcome.\n\n\n\n\t \n\n\n\n\tTop 10 EPA defenses vs the run include 1. JAX, 2. LAR, 4. SF, 5. KC, 9. NE, and 10. MIN. We are 3-1 vs these teams, but none of it was easy.\n\n\n\n\t \n\n\n\n\tThe second element I would be looking for is a solid pass rush. Our offensive line this year has been beat a decent amount. Mind you, it is still very much a + unit, it's more that I just think you need to impact Allen to have a chance. \n\n\n\n\t \n\n\n\n\tTop 10 pressure rate defenses on the year include 1. MIN, 5. DEN, 6. LV, 7. CIN, 8. HOU, 9. CHI. We are 3-0 vs these teams, but again, nothing easy in those 3 games\n\n\n\n\t \n\n\n\n\tFacing our defense, it's harder to say as so much has changed, but we really haven't faced mobility at the QB position nearly at all this year and I can't help but have nightmares over Drake Maye squirting out of containment or us over pursuing. In addition, I have extra concerns if that QB can still beat you traditionally. Perhaps a better way of putting it, QB's who will run, but they aren't trying to run.  \n\n\n\n\t \n\n\n\n\tQB's that fit this description include Purdy/SF, Burrow/CIN, Lawrence/JAX, Williams/CHI, Maye/NE. We are 0-1 vs these teams. \n\n\n\n\t \n\n\n\n\tLastly, this Bills defense is top 3 in pressure rate and I'm not really sure we know what this looks like if that rush isn't getting home. We largely have been getting home of late but that has also been helped along by younger QB's with slower processing time. \n\n\n\n\t \n\n\n\n\tTop 10 best sack % per drop back by QB: 1. Mahomes/KC, 2. Cousins/LV-MIN, 4. Stafford/LAR, 5. Nix/DEN, 6. Purdy/SF, 7. Burrow/CIN, 8. Lawerence/JAX. We are 3-0 vs these teams, and clearly most of these are among the best in football. \n\n\n\n\t \n\n\n\n\tFinal rankings\n\n\n\n\t1. SF can stop the run, protect the QB, and the right kind of QB to hurt us\n\n\n\n\t2. CIN can rush the passer, protect the passer, and the right style QB to hurt us\n\n\n\n\t3. DEN can rush the passer, protect the passer, and Nix is a poor mans version of the type of QB that could give us issues\n\n\n\n\t4. KC can stop the run, protect the QB, and Mahomes is always a threat \n\n\n\n\t5. MIN/JAX/LA all three have different elements we can potentially struggle with ranging from pass rush, run stop, or QB play\n\n\n\n\t \n\n\n\n\tHaving said all this.....\n\n\n\n\t \n\n\n\n\tWe really do have a chance this year. None of this is obvious. We have already beaten many of these teams and from all appearances it seems like we can hold up to anybody. I also would add NE to this list if they weren't such a dumpster fire with injuries. They do have a roster that matches sup against ours pretty well. Might not be a walk in the park Sunday but we should be pretty focused you would think.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T01:38:03.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267630-you-need-to-beat-buffalo-what-team-are-you-picking-to-exploit-us/"
-    },
-    {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-coverage/47326/usa-vs-mexico-2026-concacaf-w-championship-scouting-mexico",
       "team": "usmnt",
       "title": "USA vs. Mexico, 2026 CONCACAF W Championship: Scouting Mexico",
@@ -649,6 +737,17 @@
       "link": "https://www.cbssports.com/soccer/news/uswnt-emma-hayes-sacrificed-chemistry-for-experimentation-jamaica-concacaf-w-championship/"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267624-who-rosen%E2%80%99d-the-board-earlier-today/",
+      "team": "bills",
+      "title": "Who Rosen’d the board earlier today?",
+      "summary": "IYKYK 😉",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-02T18:01:04.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267624-who-rosen%E2%80%99d-the-board-earlier-today/"
+    },
+    {
       "id": "bills-official::https://www.buffalobills.com/news/top-storylines-for-bills-vs-patriots-week-13",
       "team": "bills",
       "title": "Top Storylines for Bills vs. Patriots | Week 13",
@@ -669,17 +768,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-02T16:59:05.000Z",
       "link": "https://www.buffalobills.com/news/bills-kicker-tyler-bass-named-afc-special-teams-player-of-the-week-week-12"
-    },
-    {
-      "id": "bills-official::https://www.buffalobills.com/news/bills-chiefs-sets-nfl-primetime-viewership-record",
-      "team": "bills",
-      "title": "Bills-Chiefs sets NFL primetime viewership record",
-      "summary": "TV ratings are in for Bills-Chiefs, and they are record-setting",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T16:40:20.000Z",
-      "link": "https://www.buffalobills.com/news/bills-chiefs-sets-nfl-primetime-viewership-record"
     },
     {
       "id": "bandits-official::https://bandits.com/gurts-fast-break-bandits-finding-their-stride/",
@@ -781,17 +869,6 @@
       "link": "https://bandits.com/bandits-to-play-preseason-game-in-st-catharines-on-nov-14/"
     },
     {
-      "id": "bills-official::https://www.buffalobills.com/news/buffalo-bills-recognize-rochester-chapter-as-high-school-football-officiating-crew-of-the-month-nov-2026",
-      "team": "bills",
-      "title": "Buffalo Bills Recognize Rochester Chapter as High School Football Officiating Crew of the Month | Nov. 2026",
-      "summary": "The crew is recognized for its dedication to football, service to its communities, and support of scholastic sports.",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T12:00:03.000Z",
-      "link": "https://www.buffalobills.com/news/buffalo-bills-recognize-rochester-chapter-as-high-school-football-officiating-crew-of-the-month-nov-2026"
-    },
-    {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/uswnt-lose-concacaf-w-championship-semifinal-whats-next-lessons/",
       "team": "usmnt",
       "title": "USWNT shock loss to Jamaica: How many times will Emma Hayes' side have to learn the same lessons?",
@@ -825,17 +902,6 @@
       "link": "https://www.diebytheblade.com/game-27-preview-open-thread-sabres-at-oilers/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267616-bills-2027-opponents/",
-      "team": "bills",
-      "title": "Bills 2027 opponents.",
-      "summary": "Looking quite a bit ahead, next years schedule looks quite a bit easier than this year. \n\t \n\n\n\n\tHome-\n\n\n\n\t\n\tMiami\n\n\n\n\tJets\n\n\n\n\tNew England \n\n\n\n\tHouston\n\n\n\n\tIndy\n\n\n\n\tPhiladelphia\n\n\n\n\tWashington\n\n\n\n\tAFC North (Cincinnati currently)\n\n\n\n\tNFC South (Carolina currently)\n\n\n\n\t \n\n\n\n\tAway-\n\n\n\n\t \n\n\n\n\tMiami\n\n\n\n\tNew England\n\n\n\n\tJets\n\n\n\n\tDallas\n\n\n\n\tJacksonville (hopefully not in London)\n\n\n\n\tGiants\n\n\n\n\tTennessee\n\n\n\n\tAFC West (either Denver or KC)\n\n\n\n\t \n\n\n\n\tNot too bad of a schedule.  I know we still need to get through this year, lol, but it’s fun to look ahead.  Besides the possibility of playing the Jags in London, do you think the Bills will play any other international games?   They do have an extra home game and the league may try to get extra views by sending the Bills overseas.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T21:36:34.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267616-bills-2027-opponents/"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/zach-benson-passes-testing-ready-to-join-sabres-after-injury/",
       "team": "sabres",
       "title": "Zach Benson passes testing, ready to join Sabres after injury",
@@ -847,15 +913,15 @@
       "link": "https://www.buffalohockeybeat.com/zach-benson-passes-testing-ready-to-join-sabres-after-injury/"
     },
     {
-      "id": "bills-official::https://www.buffalobills.com/news/bills-te-dawson-knox-selected-as-finalist-for-2027-bart-starr-award",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267615-von-miller-released-by-cowboys-reportedly-claimed-by-giants/",
       "team": "bills",
-      "title": "Bills TE Dawson Knox selected as finalist for 2027 Bart Starr Award",
-      "summary": "Current NFL players will vote to pick the winner, who will be honored at the\nAthletes in Action Super Bowl Breakfast presented by Armada on Feb. 13, 2027.",
-      "source": "Bills.com",
-      "sourceType": "team",
+      "title": "Von Miller released by cowboys (reportedly claimed by Giants)",
+      "summary": "Von going to come back to Buffalo so he can be our replacement GM when he retires??",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-01T20:04:10.000Z",
-      "link": "https://www.buffalobills.com/news/bills-te-dawson-knox-selected-as-finalist-for-2027-bart-starr-award"
+      "publishedAt": "2026-12-01T20:50:55.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267615-von-miller-released-by-cowboys-reportedly-claimed-by-giants/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267610-the-way-too-early-coaching-carousel-discussion/",
@@ -889,17 +955,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-01T16:32:15.000Z",
       "link": "https://www.starsandstripesfc.com/soccer/47323/2026-concacaf-w-championship-matchday-4-thread-and-discussion"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267597-re-sod-time-at-the-hms/",
-      "team": "bills",
-      "title": "Re-sod time at the HMS",
-      "summary": "Can’t say I didn’t see this coming…",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T22:31:48.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267597-re-sod-time-at-the-hms/"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/mauricio-pochettino-discipline-manchester-united-red-cards/",
@@ -979,17 +1034,6 @@
       "link": "https://www.cbssports.com/soccer/news/juan-carlos-amoros-leaves-gotham-2026/"
     },
     {
-      "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47273/usa-vs-jamaica-2026-concacaf-w-championship-scouting-jamaica",
-      "team": "usmnt",
-      "title": "USA vs. Jamaica, 2026 CONCACAF W Championship: Scouting Jamaica",
-      "summary": "",
-      "source": "Stars and Stripes FC",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T17:59:55.000Z",
-      "link": "https://www.starsandstripesfc.com/uswnt-news/47273/usa-vs-jamaica-2026-concacaf-w-championship-scouting-jamaica"
-    },
-    {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47302/shebelieves-cup-releases-schedule-renames-to-herlens-cup",
       "team": "usmnt",
       "title": "SheBelieves Cup releases schedule, renames to HerLENS Cup",
@@ -1043,17 +1087,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-29T05:45:29.000Z",
       "link": "https://www.buffalohockeybeat.com/sabres-coach-lindy-ruff-stops-practice-tears-into-team-konsta-helenius-zach-benson-close-to-playing/"
-    },
-    {
-      "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47268/lessons-learned-whats-next-after-uswnt-throttles-el-salvador",
-      "team": "usmnt",
-      "title": "Lessons Learned: What’s next after USWNT throttles El Salvador?",
-      "summary": "",
-      "source": "Stars and Stripes FC",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-28T18:34:06.000Z",
-      "link": "https://www.starsandstripesfc.com/uswnt-news/47268/lessons-learned-whats-next-after-uswnt-throttles-el-salvador"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267570-the-irony-of-it-all-when-superman-needs-saving/",
@@ -1144,6 +1177,17 @@
       "link": "https://www.buffalohockeybeat.com/sabres-lose-zach-benson-noah-ostlund-to-injuries-buffalo-could-make-recall/"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267536-worst-rain-games-in-bills-history/",
+      "team": "bills",
+      "title": "Worst rain games in Bills history?",
+      "summary": "I wasn't at the stadium last night but from watching on TV it looks like you might be able to make an honest case for worst rain game in Buffalo Bills history. Would be curious to hear the thoughts from people that were at the game.\n\n\n\n\t \n\n\n\n\tLast year's Philly game was pretty rough. The worst rain game I ever sat through was in 2007 against the Giants because it turned into a freezing rain, anybody that was at that game will remember it and know exactly what I'm talking about",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-27T12:37:48.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267536-worst-rain-games-in-bills-history/"
+    },
+    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-goalie-ukko-pekka-luukkonen-shakes-off-slow-start-quietly-enjoying-hot-stretch/",
       "team": "sabres",
       "title": "Sabres goalie Ukko-Pekka Luukkonen shakes off slow start to season, quietly enjoying hot stretch",
@@ -1188,17 +1232,6 @@
       "link": "https://www.buffalohockeybeat.com/sabres-jack-quinn-on-tear-developing-into-star-rasmus-dahlin-scores-early-in-win-over-rangers/"
     },
     {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-josh-doan-no-longer-cheating-for-offense-says-game-in-a-good-spot/",
-      "team": "sabres",
-      "title": "Sabres’ Josh Doan no longer cheating for offense, says game ‘in a good spot’",
-      "summary": "BUFFALO – Right now, Josh Doan isn’t focused on producing points. No, the Sabres winger, having cheated for offense earlier this season, understands that doesn’t work.\nSo Doan, 24, has recently tried to become tougher to play against while zeroing in on other aspects of his game.\nThe result? Well, he hasn’t scored much. After recording the primary assist on center Josh Norris’ goal in Wednesday’s 5-1 win over the New York Rangers, he has ... Read the full article \nThe post Sabres’ Josh Doan no longer cheating for offense, says game ‘in a good spot’ first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-26T05:39:20.000Z",
-      "link": "https://www.buffalohockeybeat.com/sabres-josh-doan-no-longer-cheating-for-offense-says-game-in-a-good-spot/"
-    },
-    {
       "id": "die-by-the-blade::https://www.diebytheblade.com/sabres-5-1-rangers-recap-homecoming-thanksgiving-night-of-five/",
       "team": "sabres",
       "title": "Sabres make it a night of fives against the Rangers",
@@ -1210,17 +1243,6 @@
       "link": "https://www.diebytheblade.com/sabres-5-1-rangers-recap-homecoming-thanksgiving-night-of-five/"
     },
     {
-      "id": "die-by-the-blade::https://www.diebytheblade.com/game-25-preview-open-thread-buffalo-sabres-vs-new-york-rangers/",
-      "team": "sabres",
-      "title": "Game #25 Preview & Open Thread: Buffalo Sabres vs New York Rangers",
-      "summary": "Buffalo Sabres (10-10-4) vs New York Rangers (13-9-1)\n\n\n\nPuck Drop: 7 p.m. ET | Keybank Center, Buffalo, NY \n\n\n\nTV: MSG-B, MNMT\n\n\n\nRadio: WGR 550, Sirius XM (app)\n\n\n\nKnow Your Opponent\n\n\n\nNew York Rangers\n\n\n\nRecord: 13-9-1 | 27 Pts\n\n\n\nLast Game: 5-2 loss vs Carolina\n\n\n\nDivision Ranking: 3rd\n\n\n\nPP: 22nd, 21.2% [Sabres: 30th, 16.7%]\n\n\n\nPK: 1st, 90% [Sabres: 26th, 72.3%]\n\n\n\nSeason Series: Sabres 2-1-0 vs Rangers last season\n\n\n\nSabres look to start hot streak in most popular game of season\n\n\n\nWhat we’re thankful for\n\n\n\nThe Buffalo Sabres head into Wednesday night’s contest against the New York Rangers looking to finally get hot this season, coming off arguably their most impressive win on Sunday night against the Tampa Bay Lightning. The signs of life are a little more evident than they were one week ago, going 2-1 in their last three games of the road trip, beating the Washington Capitals in addition to the Lightning, and playing well in their loss to the Florida Panthers in a game where they probably should have won or at least come away with a point. A few players are elevating their game for the Sabres during this dire stretch, and while a lot of attention has been placed on the struggling group of Ryan McLeod, Jason Zucker, Josh Norris, and Josh Doan, the guys stepping up should be called out as well.\n\n\n\nFor starters, Josh Doan, in the midst of what can only be described as a dreadful season, is showing signs of finding his game again. It seems that whatever injury was bothering him at the start of the season is resolving, and he’s getting back to his harder, tenacious style of play that made him so endearing to the fanbase last season. This does have to translate into actual results sooner rather than later if the Sabres are going to turn the season around, but the early signs are there for Doan, albeit in just a couple game sample.\n\n\n\nBut a few guys are really stepping up, in particular Tage Thompson and Jack Quinn. Starting with Thompson, he is playing some of the best hockey of his career from a raw production standpoint. On the season, he has 17 goals and 28 points in 24 games this year, putting him at fifth place in the entire NHL in goals. Thompson has seven of those points in his last four games, including five goals, and while he has a track record of being a streaky player at times, as most goal scorers are, he is doing a lot of the things that have made him a dynamic offensive force in the pass. He has been stick handling through defenders like butter, making clever passes, and looking like the guy the Sabres have needed, and this probably isn’t a coincidence that he’s been doing this while playing the wing. In a season where a lot of players have been disappointing, even Thompson at some points, he certainly does not fall into the disappointing category as of late. \n\n\n\nThe other guy who has truly elevated is Jack Quinn, and while the contract situation for Quinn currently looms over the team, we’re going to ignore that here and just talk about his production. It is no secret the Sabres have struggled to score this year, but Quinn is absolutely not one of those guys. Quinn has 24 points in 24 games, including 13 goals, and the Sabres have needed every single one of them that both he and Thompson have scored. Quinn’s best attribute is his willingness and ability to get to the middle of the ice. Watching him enter the zone on a rush is an entirely different experience than every other Sabres skater, as almost anyone else takes the puck out wide. Not Quinn though, Quinn is hellbent on carrying the puck to the middle and almost always gets there, helping to generate a good scoring chance if not a goal. This skillset has always been there in Quinn, dating back to his rookie season when he scored this goal (the first goal in the highlight package) against the Minnesota Wild, which has stuck out to me as special ever since it happened. \n\n\n\nQuinn’s puck handling ability, combined with his shot, are a very lethal duo that are going to combine to make him a very rich man, whether it is in Buffalo or elsewhere. Like Thompson, there is no telling where the Sabres would be without Quinn this season. There are a couple other guys who have been starting to elevate as well. Jiri Kulich seems to be thriving between Thompson and Zach Benson, as his skillset is really coming out. The shot is lethal and his speed is real and with the Sabres in dire need of someone stepping into the role of first line center, Kulich is serving that role better than anyone else has this season. Peyton Krebs also deserves a shout for his play on the second line as of late, as his gritty style of play has been a nice compliment to Quinn and Noah Ostlund. \n\n\n\nTurkey Day Eve\n\n\n\nThe Wednesday home game has become a beloved tradition for both the Sabres and the city of Buffalo. It annually has the best attendance of any game in a season, and the Sabres have fully leaned in with the Sabres-themed Thanksgiving dinner set piece giveaway, with this year featuring salt and pepper shakers, and the years prior having gravy boats and butter dishes given away. They have played a home game before Thanksgiving in five of the last six seasons including this one.\n\n\n\nIt’s a really fun day, as a lot of the snowbirds that migrated south over the years are often back in town and end up going to this game, making it a whole family affair and keeping the vibe high in the building almost no matter what the game is. Even in the more recent dark years, this game served as a sort of beacon for people, drawing a great crowd, no matter how the team is playing in that given season.I am personally thankful that the drought is behind us, and that even while the team has not been amazing to start the season, it is nice to finally be on the other side of it. Hopefully we are all thankful for a Sabres win tonight as well. \n\n\n\nProjected Lineup\n\n\n\nBuffalo Sabres \n\n\n\nForwards\n\n\n\nBenson-Kulich-Thompson\n\n\n\nKrebs-Ostlund-Quinn\n\n\n\nZucker-Norris-Doan\n\n\n\nMalenstyn-McLeod-Carrick\n\n\n\nDefense\n\n\n\nSamuelsson*-Dahlin\n\n\n\nPower-Timmins\n\n\n\nZellweger-Crevier\n\n\n\nGoalies \n\n\n\nLuukkonen\n\n\n\nLyon\n\n\n\n*game time decision\n\n\n\nNew York Rangers\n\n\n\nForwards\n\n\n\nCuylle-Zibanajed-Lafreniere\n\n\n\nKartye-Miller-Perreault\n\n\n\nTolvanen-Laba-Chmelar\n\n\n\nGawdin-Sasson-Rempe\n\n\n\nDefense\n\n\n\nGavrikov-Fox\n\n\n\nPettersson-Durzi\n\n\n\nSchneider-Morrow\n\n\n\nGoalies \n\n\n\nKorpisalo\n\n\n\nGarand",
-      "source": "Die By The Blade",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-25T20:36:17.000Z",
-      "link": "https://www.diebytheblade.com/game-25-preview-open-thread-buffalo-sabres-vs-new-york-rangers/"
-    },
-    {
       "id": "cbs-nhl::https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/",
       "team": "sabres",
       "title": "NHL Power Rankings: Wild fans thankful for Quinn Hughes, Blackhawks fans thankful for other viewing options",
@@ -1230,28 +1252,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-25T14:30:33.000Z",
       "link": "https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267497-aaron-rodgers-benched-and-released/",
-      "team": "bills",
-      "title": "Aaron Rodgers Benched and Released",
-      "summary": "…might be done forever.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-25T04:27:23.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267497-aaron-rodgers-benched-and-released/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267488-is-pat-mahomes-a-screen-pass-merchant/",
-      "team": "bills",
-      "title": "Is Pat Mahomes a screen pass merchant?",
-      "summary": "I know Pat is having a little renaissance after 3 years of doing a Kirk Cousins impression. But is he REALLY back to being one of the most dynamic QBs in football, or is he a screen pass merchant?\n\n\n\n\t \n\n\n\n\tBuckle up folks, court is now in session.\n\n\n\n\t \n\n\n\n\tMahomes intended air yards - lowest in his career\n\n\n\n\t \n\n\n\n\tCompleted air yards - 3rd lowest in his career behind his mediocre 2023/2024\n\n\n\n\t\n\tYAC/completion - highest in his career\n\n\n\n\t \n\n\n\n\t7 passing TDs to running backs - most under 10 yards\n\n\n\n\t \n\n\n\n\t2 longest pass TDs to running backs - 25 yards to Kenneth Walker and 73 yards to Emmet Johnson were both short passes with YAC.\n\n\n\n\t \n\n\n\n\tthis guy is fraudulent. Dorian Williams is going to be flying into the flat, Bradley Chubb is going to play volleyball defense and bat these balls in the air all day. \n\t \n\n\n\n\tChiefs offense is gonna get wrecked on Thursday. This ain’t the Cardinals.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-24T13:25:21.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267488-is-pat-mahomes-a-screen-pass-merchant/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267427-anyone-else-following-the-joe-buck-troy-aikman-divorce/",
@@ -1274,6 +1274,28 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-17T04:38:42.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267396-espn-playoff-machine/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267106-chiefs-sign-justin-tucker/",
+      "team": "bills",
+      "title": "Chiefs sign Justin Tucker",
+      "summary": "https://nypost.com/2026/10/28/sports/justin-tucker-signs-with-chiefs-after-sexual-misconduct-accusations/",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-10-28T15:07:38.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267106-chiefs-sign-justin-tucker/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266859-the-nostalgia-thread/",
+      "team": "bills",
+      "title": "The nostalgia thread",
+      "summary": "I’ve started following some accounts that post significant games and memorable Bills plays from the past. They always strike a chord with me and I want to share but don’t know where, so I’m starting this thread. \n\t \n\n\n\n\tok so I cannot believe this game was 5 years ago already. I remember clear as day bc I was off that Monday for Columbus Day and listened to sports radio all day in my glory! Also I remember Spencer brown talking about growing up in the Midwest and sitting in the garage watching and waiting out a storm and I could totally relate having lived in the Midwest now for 30 years.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-10-10T22:21:40.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/266859-the-nostalgia-thread/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266019-sean-mcdermott-the-stalking-your-ex-thread/",
