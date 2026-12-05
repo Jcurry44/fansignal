@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:27:13.522Z",
+  "generatedAt": "2026-12-05T04:39:45.095Z",
   "sources": [
     {
       "id": "bills-official",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 0,
+      "itemCount": 3,
       "error": null
     },
     {
@@ -82,7 +82,7 @@
       "id": "espn-nhl-general",
       "label": "ESPN NHL",
       "team": "sabres",
-      "itemCount": 1,
+      "itemCount": 0,
       "error": null
     },
     {
@@ -110,14 +110,14 @@
       "id": "espn-soccer-usmnt",
       "label": "ESPN Soccer",
       "team": "usmnt",
-      "itemCount": 3,
+      "itemCount": 0,
       "error": null
     },
     {
       "id": "cbs-soccer-usmnt",
       "label": "CBS Sports",
       "team": "usmnt",
-      "itemCount": 10,
+      "itemCount": 11,
       "error": null
     },
     {
@@ -152,8 +152,8 @@
     {
       "team": "sabres",
       "state": "final",
-      "headline": "Final · W 4-0",
-      "detail": "at CGY"
+      "headline": "Final · W 6-4",
+      "detail": "at VAN"
     },
     {
       "team": "bandits",
@@ -176,26 +176,59 @@
   ],
   "stories": [
     {
-      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around",
-      "team": "usmnt",
-      "title": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
-      "summary": "Mauricio Pochettino has said he doesn't have a \"magic touch\" and insists it will take time to turn things around at Manchester United.",
-      "source": "ESPN Soccer",
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/article/canucks-sport-goldeneyes-jerseys-before-game-vs-sabres/",
+      "team": "sabres",
+      "title": "Canucks sport Goldeneyes jerseys before game vs. Sabres",
+      "summary": "",
+      "source": "Sportsnet",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-04T22:50:08.000Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around"
+      "publishedAt": "2026-12-05T03:24:31.000Z",
+      "link": "https://www.sportsnet.ca/nhl/article/canucks-sport-goldeneyes-jerseys-before-game-vs-sabres/"
     },
     {
-      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50685853/current-spirit-gotham-nwsl-club-world-cup-qualifier",
-      "team": "usmnt",
-      "title": "Current, Gotham, Spirit to represent NWSL in qualifier for first Club WC",
-      "summary": "Concacaf has confirmed that the Kansas City Current, Gotham FC and the Washington Spirit will represent the NWSL in the 2027 Concacaf W Champions Cup.",
-      "source": "ESPN Soccer",
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/canucks-rossi-taps-home-go-ahead-goal-against-sabres/",
+      "team": "sabres",
+      "title": "Canucks’ Rossi taps home go-ahead goal against Sabres",
+      "summary": "Watch as Vancouver Canucks’ Jamie Oleksiak finds Marco Rossi at the backdoor with a well-placed pass to give his team a 2-1 lead over the Buffalo Sabres late in the first period.",
+      "source": "Sportsnet",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-04T22:50:08.000Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50685853/current-spirit-gotham-nwsl-club-world-cup-qualifier"
+      "publishedAt": "2026-12-05T03:04:40.000Z",
+      "link": "https://www.sportsnet.ca/nhl/video/canucks-rossi-taps-home-go-ahead-goal-against-sabres/"
+    },
+    {
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/canucks-ohgren-converts-on-sabres-turnover-with-lethal-wrist-shot/",
+      "team": "sabres",
+      "title": "Canucks’ Ohgren converts on Sabres turnover with lethal wrist shot",
+      "summary": "Watch as Liam Ohgren wires a wrist shot in the top left corner after the Vancouver Canucks forced a turnover in the defensive zone.",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-05T02:48:14.000Z",
+      "link": "https://www.sportsnet.ca/nhl/video/canucks-ohgren-converts-on-sabres-turnover-with-lethal-wrist-shot/"
+    },
+    {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-mattias-samuelsson-to-miss-at-least-one-month-with-lower-body-injury/",
+      "team": "sabres",
+      "title": "Sabres’ Mattias Samuelsson to miss at least one month with lower-body injury",
+      "summary": "Mattias Samuelsson, the Buffalo Sabres’ top shutdown defenseman, will miss at least one month with a lower-body injury after blocking a shot late in Thursday’s 4-0 win against the Calgary Flames.\nThe Sabres announced the news shortly before Friday’s game against the Canucks. Coach Lindy Ruff reporters in Vancouver earlier in the night that Samuelsson, 26, would be a game-time decision.\nWith the Sabres up 3-0 in Calgary, Samuelsson, who scored twice earlier in ... Read the full article \nThe post Sabres’ Mattias Samuelsson to miss at least one month with lower-body injury first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-05T02:38:16.000Z",
+      "link": "https://www.buffalohockeybeat.com/sabres-mattias-samuelsson-to-miss-at-least-one-month-with-lower-body-injury/"
+    },
+    {
+      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/emma-hayes-uswnt-insist-team-is-in-development-before-concacaf-w-championship-third-place-match/",
+      "team": "usmnt",
+      "title": "Emma Hayes, USWNT insist team is 'in development' before Concacaf W Championship third-place match",
+      "summary": "The USWNT will face Mexico in Saturday’s third-place match after a surprise loss to Jamaica in the semifinals, the most notable defeat in Emma Hayes’ two-year tenure",
+      "source": "CBS Sports",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-05T02:16:24.000Z",
+      "link": "https://www.cbssports.com/soccer/news/emma-hayes-uswnt-insist-team-is-in-development-before-concacaf-w-championship-third-place-match/"
     },
     {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/rochesters-jason-polin-becoming-elite-scorer-in-ahl-and-strong-recall-option-for-sabres/",
@@ -218,17 +251,6 @@
       "sourceCount": 2,
       "publishedAt": "2026-12-04T21:01:36.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-injuries/146943/buffalo-bills-at-new-england-patriots-week-13-friday-injury-report"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267646-which-option-would-be-the-worse-one-for-the-bills-this-season/",
-      "team": "bills",
-      "title": "Which option would be the worse one for the Bills this season?",
-      "summary": "I was asked a question by a friend today and I couldn't give an answer so I thought I would bring it here to find out what you all would think. The question was....\n\n\n\n\t \n\n\n\n\tWhich option would be considered the more worse option for the Bills this season?\n\n\n\n\t \n\n\n\n\t1. Blowing the opportunity at the 1 seed but getting to the AFC Championship game again and losing\n\n\n\n\t \n\n\n\n\t2. Getting the 1 seed but losing in the divisional round\n\n\n\n\t \n\n\n\n\tNo matter the opponent, which option would be worse? I couldn't answer it because I think both would suck. But what would you all think? I'm curious",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-04T20:39:45.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267646-which-option-would-be-the-worse-one-for-the-bills-this-season/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267645-heres-one-of-those-crazy-nfl-data-points-the-games-last-thursday/",
@@ -295,17 +317,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-04T17:55:39.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267644-which-bills-position-groups-have-exceeded-your-expectations-and-which-ones-have-fallen-short/"
-    },
-    {
-      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league",
-      "team": "usmnt",
-      "title": "Pochettino's Manchester United nightmare is only getting worse",
-      "summary": "Mauricio Pochettino's poor start has compounded United's relegation fears.",
-      "source": "ESPN Soccer",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-04T17:29:24.000Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
     },
     {
       "id": "bills-official::https://www.buffalobills.com/news/bills-olb-michael-hoecht-nominated-for-2026-paul-j-tagliabue-academic-excellence-award",
@@ -416,17 +427,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-04T13:26:23.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-news/146936/stevie-johnson-headlines-great-shovel-swap-for-bills-mafia-presented-by-bud-light"
-    },
-    {
-      "id": "espn-nhl-general::https://www.espn.com/nhl/story/_/id/50682641/wild-hughes-extends-point-streak-14-games-return-injury",
-      "team": "sabres",
-      "title": "Wild's Hughes extends point streak to 14 games in return from injury",
-      "summary": "Quinn Hughes, playing for the first time since Nov. 19, had an assist in his return Thursday night in the Wild's 5-3 win over the Kings.",
-      "source": "ESPN NHL",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-04T13:17:09.000Z",
-      "link": "https://www.espn.com/nhl/story/_/id/50682641/wild-hughes-extends-point-streak-14-games-return-injury"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267641-for-those-of-you-who-remember-hogboy/",
@@ -647,17 +647,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-03T16:56:08Z",
       "link": "https://www.espn.com/nhl/story/_/id/50664992/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267633-ranking-fa-signings-1-165/",
-      "team": "bills",
-      "title": "Ranking FA signings 1 - 165",
-      "summary": "Thought this was an interesting post. You’ll see where they ranked the Bills signings as well as former Bills. Shoutout to Cam Lewis at number 11. \n\t\n\t \n\n\n\n\tFA Signings Ranked",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T13:54:12.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267633-ranking-fa-signings-1-165/"
     },
     {
       "id": "bills-official::https://www.buffalobills.com/news/week-13-afc-playoff-picture-2026-who-bills-fans-should-root-for",
@@ -902,6 +891,17 @@
       "link": "https://www.diebytheblade.com/game-27-preview-open-thread-sabres-at-oilers/"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267616-bills-2027-opponents/",
+      "team": "bills",
+      "title": "Bills 2027 opponents.",
+      "summary": "Looking quite a bit ahead, next years schedule looks quite a bit easier than this year. \n\t \n\n\n\n\tHome-\n\n\n\n\t\n\tMiami\n\n\n\n\tJets\n\n\n\n\tNew England \n\n\n\n\tHouston\n\n\n\n\tIndy\n\n\n\n\tPhiladelphia\n\n\n\n\tWashington\n\n\n\n\tAFC North (Cincinnati currently)\n\n\n\n\tNFC South (Carolina currently)\n\n\n\n\t \n\n\n\n\tAway-\n\n\n\n\t \n\n\n\n\tMiami\n\n\n\n\tNew England\n\n\n\n\tJets\n\n\n\n\tDallas\n\n\n\n\tJacksonville (hopefully not in London)\n\n\n\n\tGiants\n\n\n\n\tTennessee\n\n\n\n\tAFC West (either Denver or KC)\n\n\n\n\t \n\n\n\n\tNot too bad of a schedule.  I know we still need to get through this year, lol, but it’s fun to look ahead.  Besides the possibility of playing the Jags in London, do you think the Bills will play any other international games?   They do have an extra home game and the league may try to get extra views by sending the Bills overseas.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-01T21:36:34.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267616-bills-2027-opponents/"
+    },
+    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/zach-benson-passes-testing-ready-to-join-sabres-after-injury/",
       "team": "sabres",
       "title": "Zach Benson passes testing, ready to join Sabres after injury",
@@ -911,17 +911,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-01T21:31:11.000Z",
       "link": "https://www.buffalohockeybeat.com/zach-benson-passes-testing-ready-to-join-sabres-after-injury/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267615-von-miller-released-by-cowboys-reportedly-claimed-by-giants/",
-      "team": "bills",
-      "title": "Von Miller released by cowboys (reportedly claimed by Giants)",
-      "summary": "Von going to come back to Buffalo so he can be our replacement GM when he retires??",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T20:50:55.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267615-von-miller-released-by-cowboys-reportedly-claimed-by-giants/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267610-the-way-too-early-coaching-carousel-discussion/",
@@ -955,6 +944,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-01T16:32:15.000Z",
       "link": "https://www.starsandstripesfc.com/soccer/47323/2026-concacaf-w-championship-matchday-4-thread-and-discussion"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267597-re-sod-time-at-the-hms/",
+      "team": "bills",
+      "title": "Re-sod time at the HMS",
+      "summary": "Can’t say I didn’t see this coming…",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-30T22:31:48.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267597-re-sod-time-at-the-hms/"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/mauricio-pochettino-discipline-manchester-united-red-cards/",
@@ -1111,6 +1111,17 @@
       "link": "https://www.twobillsdrive.com/community/topic/267564-the-race-for-the-top-seed-in-the-afc/"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267563-never-saw-this-coming-im-a-greg-dortch-fan/",
+      "team": "bills",
+      "title": "Never saw this coming - I'm a Greg Dortch fan.",
+      "summary": "Watching a ball kicked to Dortch, I don't know that I've ever felt this comfortable and right about who is returning the kick.  Call me a Greg Dortch fan- I really like the way he sees the field.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-28T10:28:51.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267563-never-saw-this-coming-im-a-greg-dortch-fan/"
+    },
+    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-start-fast-fall-apart-in-dreary-loss-to-penguins-noah-ostlund-out-at-least-one-month-with-injury/",
       "team": "sabres",
       "title": "Sabres start fast, fall apart in dreary loss to Penguins; Noah Ostlund out at least one month with injury",
@@ -1177,15 +1188,15 @@
       "link": "https://www.buffalohockeybeat.com/sabres-lose-zach-benson-noah-ostlund-to-injuries-buffalo-could-make-recall/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267536-worst-rain-games-in-bills-history/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267549-508-511-8/",
       "team": "bills",
-      "title": "Worst rain games in Bills history?",
-      "summary": "I wasn't at the stadium last night but from watching on TV it looks like you might be able to make an honest case for worst rain game in Buffalo Bills history. Would be curious to hear the thoughts from people that were at the game.\n\n\n\n\t \n\n\n\n\tLast year's Philly game was pretty rough. The worst rain game I ever sat through was in 2007 against the Giants because it turned into a freezing rain, anybody that was at that game will remember it and know exactly what I'm talking about",
+      "title": "508-511-8",
+      "summary": "When the Bills beat the Patriots on Sunday, and they will beat the Patriots (using my best Gene Hackman from Hoosiers voice), their 509-511-8 record will be the closest they have been to all time .500 since, I believe sometime during the 2000 season.\n\n\n\n\t \n\n\n\n\tIn my closing-in-on-60 years of life on this mortal coil the Bills have never been above .500, as the last time in that rarified air was during the ‘68 season. \n\t \n\n\n\n\t…and 4 more wins gets them there, and/or as well a 15-2 finish. Let alone a 3 game playoff win streak gets them to 25-23 all time in the post season.\n\n\n\n\t \n\n\n\n\tI guess I’m saying these are great times.\n\n\n\n\t \n\n\n\n\tLets enjoy them and keep’em coming.\n\n\n\n\t \n\n\n\n\tGo Bills!",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-11-27T12:37:48.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267536-worst-rain-games-in-bills-history/"
+      "publishedAt": "2026-11-27T17:00:46.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267549-508-511-8/"
     },
     {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-goalie-ukko-pekka-luukkonen-shakes-off-slow-start-quietly-enjoying-hot-stretch/",
@@ -1219,17 +1230,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-26T13:00:31.000Z",
       "link": "https://www.cbssports.com/soccer/news/2026-concacaf-w-championship-preview-uswnt/"
-    },
-    {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-jack-quinn-on-tear-developing-into-star-rasmus-dahlin-scores-early-in-win-over-rangers/",
-      "team": "sabres",
-      "title": "Sabres’ Jack Quinn on tear, developing into star; Rasmus Dahlin scores early in win over Rangers",
-      "summary": "BUFFALO – Jack Quinn’s maturation from a raw youngster struggling to meet his high expectations into a top-flight goal scorer for the Sabres took five seasons.\nAt times, it felt like Quinn, who extended his goal streak to a career-high four games in Wednesday’s 5-1 win over the New York Rangers, might never develop into the player the Sabres envisioned when they drafted him eighth overall in 2020.\nThe slick winger battled injuries and ineffectiveness. ... Read the full article \nThe post Sabres’ Jack Quinn on tear, developing into star; Rasmus Dahlin scores early in win over Rangers first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-26T05:56:51.000Z",
-      "link": "https://www.buffalohockeybeat.com/sabres-jack-quinn-on-tear-developing-into-star-rasmus-dahlin-scores-early-in-win-over-rangers/"
     },
     {
       "id": "die-by-the-blade::https://www.diebytheblade.com/sabres-5-1-rangers-recap-homecoming-thanksgiving-night-of-five/",
@@ -1276,15 +1276,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/267396-espn-playoff-machine/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267106-chiefs-sign-justin-tucker/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267081-the-colemanworthy-trade-worked-out/",
       "team": "bills",
-      "title": "Chiefs sign Justin Tucker",
-      "summary": "https://nypost.com/2026/10/28/sports/justin-tucker-signs-with-chiefs-after-sexual-misconduct-accusations/",
+      "title": "The Coleman/Worthy trade worked out",
+      "summary": "Sometimes, you need time to evaluate a trade.\n\n\n\n\t \n\n\n\n\tColeman is emerging as a legit starter, and DeWayne Carter is turning into a very good player for us.  Meanwhile, I see KC fans calling Worthy a bust.\n\n\n\n\t \n\n\n\n\tAfter all of the hyperventilating about that trade nationally, it's really vindication for Beane how things are playing out.",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-10-28T15:07:38.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267106-chiefs-sign-justin-tucker/"
+      "publishedAt": "2026-10-26T03:06:59.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267081-the-colemanworthy-trade-worked-out/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266859-the-nostalgia-thread/",
