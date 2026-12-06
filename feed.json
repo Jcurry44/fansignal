@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:47:04.744Z",
+  "generatedAt": "2026-12-06T03:03:16.924Z",
   "sources": [
     {
       "id": "bills-official",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 0,
+      "itemCount": 1,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "id": "cbs-soccer-usmnt",
       "label": "CBS Sports",
       "team": "usmnt",
-      "itemCount": 12,
+      "itemCount": 13,
       "error": null
     },
     {
@@ -176,15 +176,15 @@
   ],
   "stories": [
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/146998/patriots-to-activate-veteran-wide-receiver-off-ir",
-      "team": "bills",
-      "title": "Patriots to activate veteran wide receiver off IR",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/nhl-highlights-senators-4-lightning-0/",
+      "team": "sabres",
+      "title": "NHL Highlights: Senators 4, Lightning 0",
+      "summary": "Dylan Cozens scored and added an assist, and Tim Stützle had a pair of assists, while Linus Ullmark stopped all 27 shots faced, as the Ottawa Senators shut out the Tampa Bay Lightning 4-0.",
+      "source": "Sportsnet",
+      "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-05T20:52:00.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-news/146998/patriots-to-activate-veteran-wide-receiver-off-ir"
+      "publishedAt": "2026-12-06T03:02:48.000Z",
+      "link": "https://www.sportsnet.ca/nhl/video/nhl-highlights-senators-4-lightning-0/"
     },
     {
       "id": "espn-bills::50656912",
@@ -194,8 +194,52 @@
       "source": "ESPN · Anthony Gharib",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-05T20:17:43Z",
+      "publishedAt": "2026-12-06T02:28:13Z",
       "link": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
+    },
+    {
+      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/canada-concacaf-w-championship-lopsided-win-over-jamaica-first-title-since-2010/",
+      "team": "usmnt",
+      "title": "Canada claim Concacaf W Championship after lopsided victory over Jamaica, win first title since 2010",
+      "summary": "Delaney Baie Pridham, Olivia Smith and Evelyne Viens scored in Canada's 3-1 win but Khadija \"Bunny\" Shaw pulled one back for Jamaica before the final whistle",
+      "source": "CBS Sports",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-06T02:01:30.000Z",
+      "link": "https://www.cbssports.com/soccer/news/canada-concacaf-w-championship-lopsided-win-over-jamaica-first-title-since-2010/"
+    },
+    {
+      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/emma-hayes-substitutions-work-mixed-win-over-mexico-questions-linger/",
+      "team": "usmnt",
+      "title": "Emma Hayes' substitutions work in mixed win over Mexico, but questions linger: 'I've enjoyed that pressure'",
+      "summary": "Second-half goals from Evelyn Shores and Ashley Sanchez secured a 3-1 win for the USWNT in the Concacaf W Championship third-place match",
+      "source": "CBS Sports",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-06T00:51:40.000Z",
+      "link": "https://www.cbssports.com/soccer/news/emma-hayes-substitutions-work-mixed-win-over-mexico-questions-linger/"
+    },
+    {
+      "id": "espn-bills::50677208",
+      "team": "bills",
+      "title": "Igbinosun has been one of NFL's best since giving up game winner vs. Patriots",
+      "summary": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
+      "source": "ESPN · Nick Suss",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-05T23:37:21Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/146998/patriots-to-activate-veteran-wide-receiver-off-ir",
+      "team": "bills",
+      "title": "Patriots to activate veteran wide receiver off IR",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-05T20:52:00.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-news/146998/patriots-to-activate-veteran-wide-receiver-off-ir"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/mauricio-pochettino-earns-first-manchester-united-win-after-fan-protest-training-ground/",
@@ -218,17 +262,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-05T19:28:05.000Z",
       "link": "https://www.cbssports.com/soccer/news/uswnt-vs-mexico-preview-concacaf-w-championship-third-place-match-has-world-cup-draw-implications/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267655-fernando-mendoza-state-farm-commercialpretty-funny/",
-      "team": "bills",
-      "title": "Fernando Mendoza State Farm Commercial.......pretty funny!!",
-      "summary": "Really playing up his \"Clean-cut\" image....\n\n\n\n\t \n\n\n\n\tSeems like a good kid.....maybe he can change the fortunes of the Raiders the way Josh Allen changed the fortunes of the Bills....",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-05T19:27:42.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267655-fernando-mendoza-state-farm-commercialpretty-funny/"
     },
     {
       "id": "espn-bills::50672149",
@@ -286,17 +319,6 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146993/i-think-i-owe-tyler-bass-an-apology"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267651-google-has-a-hidden-game-for-buffalo-bills-fans/",
-      "team": "bills",
-      "title": "Google has a hidden game for Buffalo Bills fans",
-      "summary": "Search for “Buffalo Bills” on Google. There is an Easter Egg game that will show at the bottom of the page.🙂",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-05T16:32:19.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267651-google-has-a-hidden-game-for-buffalo-bills-fans/"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267650-belichick-return-to-nfl-considered-%E2%80%9Cvery-real%E2%80%9D/",
       "team": "bills",
       "title": "Belichick return to NFL considered “very real”",
@@ -339,17 +361,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-05T11:34:34Z",
       "link": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
-    },
-    {
-      "id": "espn-bills::50677208",
-      "team": "bills",
-      "title": "Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots",
-      "summary": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
-      "source": "ESPN · Nick Suss",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-05T11:00:02Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving"
     },
     {
       "id": "die-by-the-blade::https://www.diebytheblade.com/bensons-four-point-homecoming-lifts-sabres-past-canucks-6-4/",
@@ -405,6 +416,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-05T01:30:35.000Z",
       "link": "https://www.starsandstripesfc.com/uswnt-news/47405/uswnt-vs-mexico-2026-concacaf-w-championship-3rd-place-match-time-tv-schedule-streaming-and-match-thread"
+    },
+    {
+      "id": "stars-and-stripes::https://www.starsandstripesfc.com/soccer/47404/2026-concacaf-w-championship-final-match-thread-and-discussion",
+      "team": "usmnt",
+      "title": "2026 Concacaf W Championship Final: Match thread and discussion",
+      "summary": "",
+      "source": "Stars and Stripes FC",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-04T23:21:16.000Z",
+      "link": "https://www.starsandstripesfc.com/soccer/47404/2026-concacaf-w-championship-final-match-thread-and-discussion"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/146943/buffalo-bills-at-new-england-patriots-week-13-friday-injury-report",
@@ -658,17 +680,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-04T01:11:50.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267638-bills-secondary-using-gloves-matched-to-opponent%E2%80%99s-jerseys-to-minimize-holding-penalties/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267637-tnf-chiefs-at-rams-the-bills-lamp-is-lit/",
-      "team": "bills",
-      "title": "TNF - Chiefs at Rams (the Bills lamp is lit)",
-      "summary": "Since it's the Chiefs and we just played them, limiting any Bills discussion seems counterproductive for this one.\n\n\n\n\tHowever, WGR aficionados who drop in just to stay stupid stuff will be granted no grace.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T23:21:08.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267637-tnf-chiefs-at-rams-the-bills-lamp-is-lit/"
     },
     {
       "id": "die-by-the-blade::https://www.diebytheblade.com/game-28-preview-open-thread-sabres-at-flames/",
@@ -1056,17 +1067,6 @@
       "link": "https://www.cbssports.com/soccer/news/juan-carlos-amoros-leaves-gotham-2026/"
     },
     {
-      "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47302/shebelieves-cup-releases-schedule-renames-to-herlens-cup",
-      "team": "usmnt",
-      "title": "SheBelieves Cup releases schedule, renames to HerLENS Cup",
-      "summary": "",
-      "source": "Stars and Stripes FC",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-30T15:44:58.000Z",
-      "link": "https://www.starsandstripesfc.com/usmnt-news/47302/shebelieves-cup-releases-schedule-renames-to-herlens-cup"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267587-game-week-thread-bills-at-pats/",
       "team": "bills",
       "title": "Game week thread - Bills at Pats",
@@ -1188,6 +1188,17 @@
       "link": "https://www.twobillsdrive.com/community/topic/267549-508-511-8/"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267540-spags-schooled-brady-last-night-stuff-i-saw-on-all-22/",
+      "team": "bills",
+      "title": "Spags schooled Brady last night (stuff I saw on ALL-22)",
+      "summary": "What pops off the screen in the ALL-22 is the complete lack of separation from any of our receiving options. It was just complete blanket coverage everywhere. The Chiefs did not bite on a single play-action. It’s as if they knew exactly what passing plays we were going to run. Incredibly well coached.\n\n\n\n\t \n\n\n\n\tThere were several occasions where the blitz was so well-designed that it confused the stay-home RB on who to take. Two blitzers would come, so the RB would have to choose who to pick up. But then one of those blitzers would stop halfway through their rush and back off and plug Josh’s escape route. If Ty chose the wrong guy (the one who backed off), Allen was stuck with a free rusher coming at him and no where to escape to because his escape lane was filled with the  rusher who backed off. It was masterful by Spags.\n\n\n\n\t \n\n\n\n\tBrady was also not giving the offense any easy escape valves. On key downs we had 3 receiving options go out, all were blanketed, and there was zero delayed routes (where the RB or TE slip out late to give Josh an escape hatch).\n\n\n\n\t \n\n\n\n\tThere were self inflicted wounds too. Shakir dropping a first down pass that hit him right in the chest and would have put us in scoring range. Shakir volleyballing a pass that hit him in both hands right to a Chief (by the way, Hawes did this a few games ago as well which makes me wonder if our new WR coach is teaching something he shouldn’t). Allen not setting his feet before throwing and not rotating. Kincaid making the pick play so darn obvious that the ref had to call it. etc",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-27T14:12:55.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267540-spags-schooled-brady-last-night-stuff-i-saw-on-all-22/"
+    },
+    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267536-worst-rain-games-in-bills-history/",
       "team": "bills",
       "title": "Worst rain games in Bills history?",
@@ -1208,17 +1219,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-26T18:16:54.000Z",
       "link": "https://www.diebytheblade.com/sabres-fan-survey-trade-targets/"
-    },
-    {
-      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/2026-concacaf-w-championship-preview-uswnt/",
-      "team": "usmnt",
-      "title": "2026 Concacaf W Championship: What to know, how to watch as USWNT aim to punch ticket to World Cup",
-      "summary": "The new single-elimination format sends quarterfinal winners directly to the 2027 World Cup in Brazil, with three berths to the 2028 Los Angeles Games also on the line",
-      "source": "CBS Sports",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-26T13:00:31.000Z",
-      "link": "https://www.cbssports.com/soccer/news/2026-concacaf-w-championship-preview-uswnt/"
     },
     {
       "id": "cbs-nhl::https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/",
@@ -1285,6 +1285,28 @@
       "sourceCount": 1,
       "publishedAt": "2026-08-24T14:08:38.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/266185-deshaun-watson-named-starter/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266019-sean-mcdermott-the-stalking-your-ex-thread/",
+      "team": "bills",
+      "title": "Sean McDermott: The stalking your ex thread",
+      "summary": "A futile attempt to keep all the McDermott stuff in one place",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-08-07T21:23:50.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/266019-sean-mcdermott-the-stalking-your-ex-thread/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/255180-the-video-and-commercial-thread/",
+      "team": "bills",
+      "title": "The video and commercial thread",
+      "summary": "Because not every ad, hype clip or video gag needs its very own thread.\n\n\n\n\tNow we have a place to put them. 👍",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2024-07-23T18:37:18.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/255180-the-video-and-commercial-thread/"
     }
   ]
 }
