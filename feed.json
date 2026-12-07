@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:59:15.269Z",
+  "generatedAt": "2026-12-07T11:20:47.490Z",
   "sources": [
     {
       "id": "bills-official",
@@ -54,8 +54,8 @@
       "id": "die-by-the-blade",
       "label": "Die By The Blade",
       "team": "sabres",
-      "itemCount": 10,
-      "error": null
+      "itemCount": 0,
+      "error": "HTTP 403"
     },
     {
       "id": "buffalo-hockey-beat",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 0,
+      "itemCount": 1,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "id": "espn-soccer-usmnt",
       "label": "ESPN Soccer",
       "team": "usmnt",
-      "itemCount": 1,
+      "itemCount": 0,
       "error": null
     },
     {
@@ -151,9 +151,9 @@
     },
     {
       "team": "sabres",
-      "state": "live",
-      "headline": "0 - 2",
-      "detail": "at SEA · P1"
+      "state": "final",
+      "headline": "Final · L 3-5",
+      "detail": "at SEA"
     },
     {
       "team": "bandits",
@@ -176,6 +176,50 @@
   ],
   "stories": [
     {
+      "id": "espn-bills::49794361",
+      "team": "bills",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "ESPN's Football Power Index projects the NFL draft order for Round 1, complete with each team's chances to pick in the top 10 through most of Week 13.",
+      "source": "ESPN · ESPN staff",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T11:00:13Z",
+      "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267691-bradys-offense-has-become-stale/",
+      "team": "bills",
+      "title": "Brady's Offense has become stale",
+      "summary": "First off, I am extremely frustrated to watch these games week in and week out knowing that we will run the ball out of 13 personnel, with a few play action passes. Teams with a descent or great run defense take this away and we don't have a counter to it. Where is the creative run game out of other personnel? Where are the schemed up pass plays to get guys open in situational spots? This is the first time in Allen's 9 years that he looks disinterested or frustrated half the time he is out there. I love having a great run game, but it isn't worth it at the detriment of our pass game being neutered which has happened to a worse degree each and every year Brady has called plays. \n\n\n\n\tWith all that said, I love being 10-2 and still in the 1 spot in the AFC, but it feels like it is slipping quickly and we look the same each and every week.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T06:56:36.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267691-bradys-offense-has-become-stale/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267690-game-week-thread-bills-at-packers-snf/",
+      "team": "bills",
+      "title": "Game week thread - Bills at Packers SNF",
+      "summary": "Time to get back on track vs the Pack.\n\n\n\n\t \n\n\n\n\tNo excuse for the loss, and things didn’t look the best after the last Pats game either, but we went on a run and it started by winning a big NFC game on the road.\n\n\n\n\t \n\n\n\n\tEverything we want is still in front of us and it starts with going 1-0 against the Packers on SNF.\n\n\n\n\t \n\n\n\n\tGo Bills!",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T06:35:46.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267690-game-week-thread-bills-at-packers-snf/"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147145/buffalo-bills-tush-push-fourth-down-joe-brady-josh-allen-opinion",
+      "team": "bills",
+      "title": "Buffalo Bills decision to go for tush push on fourth down was the right call",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T06:31:49.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147145/buffalo-bills-tush-push-fourth-down-joe-brady-josh-allen-opinion"
+    },
+    {
       "id": "espn-bills::50703785",
       "team": "bills",
       "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
@@ -183,8 +227,118 @@
       "source": "ESPN · NFL Nation",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-07T01:55:09Z",
+      "publishedAt": "2026-12-07T05:42:45Z",
       "link": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267689-what-is-the-most-surprsing-thing-about-todays-game-id-say-our-defense-against-devito-led-offense/",
+      "team": "bills",
+      "title": "What is the most surprsing thing about today's game? I'd say our defense against DeVito led offense",
+      "summary": "Coming into the game, the spread is so high not because people think the Bills offense is going to score big on the Pats. Rather everyone is talking about the \"backup QB\" and what the Bills D has done to backup QBs. \n\n\n\n\t \n\n\n\n\tWhen the Bils offense was high-flying early in the season, they didn't score that many points on Patriots D at home. But we expect the D to basically shutdown DeVito. It didn't happen. To allow the Pats having that many big plays in thepassing game is really a surprise to me. Worst yet, they did adjust in the 2nd half and allowed only 6 points. But it was not clean and not much 3 and outs at all, which really limited the Bills offensive opportunities in the 2nd half.  \n\n\n\n\t \n\n\n\n\tCole Bishop looked to have a very bad game. D-Line made some sacks but missed critical plays like 4th down stops.\n\n\n\n\t \n\n\n\n\tCan I assume,throughout the week, from Leonhard on down to players, they thought , \"it is another backup QB and we have killed backup QBs.\" \"Heck we beat Mahomes as well.\"",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T04:37:57.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267689-what-is-the-most-surprsing-thing-about-todays-game-id-say-our-defense-against-devito-led-offense/"
+    },
+    {
+      "id": "espn-bills::50702100",
+      "team": "bills",
+      "title": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+      "source": "ESPN · NFL Nation",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T04:34:01Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/147091/afc-playoff-picture-bills-afc-east-standings-postseason-week-13",
+      "team": "bills",
+      "title": "AFC Playoff Picture: Bills and division leaders lose to make December interesting",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T04:22:13.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/147091/afc-playoff-picture-bills-afc-east-standings-postseason-week-13"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267688-tommy-devito-is-not-a-bad-qb-and-ne-playoff-capable/",
+      "team": "bills",
+      "title": "Tommy DeVito is not a bad QB and NE playoff capable",
+      "summary": "I think people want to use DeVito to put some extra stank on this. \"Even Tommy Pepperoni shredded us\" (Cutlets I know).\n\n\n\n\t \n\n\n\n\tDeVito will be a starting QB in the NFL in the future. Consider this kid was a rookie when he took the field in his major playing time prior. He went 4-4 as a starter with the GIANTS. Completed 64% of his passes, 8 TD's and 3 INT's as a rookie. In 2024 he got on start and played serviceable. 2025, no starts and now 2026 in his two starts he's 2-0, 4 TD, 1 INT completing 75%+ of his passes B2B starts. He had several years to train and build off that initial action. Very accurate, mobile, smart player. Somebody is going to give this kid a chance otherwise he will be a Tier A back up for some time. \n\n\n\n\t \n\n\n\n\tBottom line, a lot of talented players in this league. New England had a great game plan as they have had the last 3 match up's and DeVito was perfectly capable and experienced enough to execute it. I give New England a pretty darn good chance of fighting into one of these wild cards slots as well. For a team coming off a Super Bowl appearance with a very capable back up, our fans didn't respect them at all. Acting as if we just lost to Miami and the Jets is not reality. Nobody in the NFL looks at the Patriots that way.\n\n\n\n\t \n\n\n\n\tThe loss stinks, but no question New England understands how to play us. How to contain Allen, they were 2-1 the last 3 games vs us with our only win requiring a frantic 2nd half comeback. Now they're 3-1.  Mr. Pepperoni was not a step back in class from Maye to the extent people are making it seem like here.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T04:12:21.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267688-tommy-devito-is-not-a-bad-qb-and-ne-playoff-capable/"
+    },
+    {
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/nhl-highlights-kraken-5-sabres-3/",
+      "team": "sabres",
+      "title": "NHL Highlights: Kraken 5, Sabres 3",
+      "summary": "Brandon Montour scored twice and added an assist, while Ryan Winterton also found the back of the net twice, as the Seattle Kraken defeated the Buffalo Sabres 5-3.",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T04:08:18.000Z",
+      "link": "https://www.sportsnet.ca/nhl/video/nhl-highlights-kraken-5-sabres-3/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267687-rousseau-benford-torrence-injuries/",
+      "team": "bills",
+      "title": "Rousseau, Benford, Torrence Injuries",
+      "summary": "Rousseau injury is a big one. Like Allen and Cook, there is no one close behind hm.\n\n\n\n\t \n\n\n\n\tBenford? I wish he sat out this game. I don't know a combination of Hairston/White/Walker would do much worse.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T04:00:14.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267687-rousseau-benford-torrence-injuries/"
+    },
+    {
+      "id": "espn-bills::50710552",
+      "team": "bills",
+      "title": "Bills' Joe Brady: No regrets not trying go-ahead field goal against Patriots",
+      "summary": "Joe Brady stood by his decision to try a fourth-and-goal sneak with Josh Allen rather than a field goal in the closing minutes Sunday with Buffalo down by just two points.",
+      "source": "ESPN · Nick Suss",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T03:30:08Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots"
+    },
+    {
+      "id": "espn-bills::50710706",
+      "team": "bills",
+      "title": "Bills WR Keon Coleman inactive for loss to Patriots for 'disciplinary' reason",
+      "summary": "Buffalo Bills coach Joe Brady says it was a \"disciplinary\" decision that led to Keon Coleman not being active for the Bills' 26-24 loss to the New England Patriots on Sunday, but neither the coach nor the veteran wide receiver was willing to expound.",
+      "source": "ESPN · Nick Suss",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T03:23:03Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-at-patriots-week-13",
+      "team": "bills",
+      "title": "Top 3 things we learned from Bills at Patriots | Week 13",
+      "summary": "Bills' most reliable play comes up short, slow starts and up & down day for defense",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T03:08:24.000Z",
+      "link": "https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-at-patriots-week-13"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267685-a-few-thoughts-about-the-second-pats-game-in-no-particular-order/",
+      "team": "bills",
+      "title": "A Few Thoughts about the second Pats game, in no particular order",
+      "summary": "I’m not even sure what emotion best describes how I feel after this game. Frustrated? Angry? Disappointed? Probably a combination of all three. There’s something particularly frustrating about watching your team play like crap for an entire half, fight their way back into the game, and then piss away an opportunity to win it.\n\n\n\n\t \n\n\n\n\tWhen the Bills went up 24-23, I genuinely thought we were going to walk away from this game talking about the resiliency of this team. Instead, we’re talking about how Tommy DeVito picked apart our defense, Josh got away with some terrible decisions, and the Bills couldn’t get one damn yard when the game was on the line.\n\n\n\n\t \n\n\n\n\tGive New England credit for making the plays when they needed to, but I have a hard time walking away from this game feeling like we didn’t do more to beat ourselves.\n\n\n\n\t \n\n\n\n\t1 - Josh - I don’t know what to make of some of the decisions Josh made today. The interception intended for Kincaid wasn’t entirely on him. Kincaid didn’t get his head around quickly enough, the ball went through his hands, and he took a pretty good shot on the play. I also thought there could have been a penalty against New England there.\n\n\n\n\t \n\n\n\n\tBut the pass behind Bell could have easily been a pick-six if the defender didn’t slip. There wasn’t a single Bills player between him and the end zone. Then Josh makes an absolutely terrible throw in the second half that gets intercepted, only to be bailed out by a roughing the passer penalty that had absolutely no impact on the throw itself.\n\n\n\n\t \n\n\n\n\tThere were certainly some good moments. The touchdown to Shakir was a great example of how Josh’s ability to run impacts a defense. He also made some nice plays with his legs in the second half and helped get us back into the game. But I expect better decision-making from Josh. He was fortunate that this game didn’t get completely out of hand because of some of those throws.\n\n\n\n\t \n\n\n\n\t2 - Tommy DeVito?! - Seriously? Tommy DeVito starts the game 10 for 10 for 196 yards and two touchdowns. I don’t even know what to say to that.\n\n\n\n\t \n\n\n\n\tAfter spending the last few weeks celebrating the growth and confidence we were seeing from this defense, this was a pretty humbling experience. DeVito looked completely comfortable, guys were running open downfield, and even when we managed to get pressure, we couldn’t consistently finish the play.\n\n\n\n\t \n\n\n\n\tGroot and Oliver combine for a sack to set up a 2nd and 19, and somehow the Patriots still get a first down. Later, on 4th and 3, Walker has an opportunity to get DeVito on the ground and instead he scrambles for 16 yards.\n\n\n\n\t \n\n\n\n\tI’m not expecting our defense to completely shut down every quarterback, but there is absolutely no excuse for allowing Tommy DeVito to look that good. We made his job way too easy.\n\n\n\n\t \n\n\n\n\t3 - Bishop - This was a really rough game for Bishop. On the opening Patriots drive, he gives up two completions, including the touchdown. Then Henry gets behind him for a 25-yard touchdown later in the half.\n\n\n\n\t \n\n\n\n\tI’ve enjoyed watching Bishop develop and thought we were starting to see some real growth from him, but today was a step in the wrong direction. The frustrating part was how quickly New England was able to identify and take advantage of him.\n\n\n\n\t \n\n\n\n\tSafety play is supposed to prevent those types of explosive plays, and instead Bishop was involved in multiple ones. I’m not giving up on the guy by any means, but this was a performance he’d probably like to forget.\n\n\n\n\t \n\n\n\n\t4 - Oliver - Ed, what the hell are you doing? You’re one of the most talented players on this defense and you’re finding ways to help the other team stay on the field.\n\n\n\n\t \n\n\n\n\tThe Offside penalty was frustrating enough, but then you commit a 15-yard personal foul on 3rd and 9 to extend another Patriots drive. Those are the types of mistakes that completely negate whatever positive impact you’re having elsewhere.\n\n\n\n\t \n\n\n\n\tAnd Oliver was making plays. He contributed to the sack with Groot and nearly had another one in the second half before letting DeVito escape. The ability is clearly there, which is what makes those penalties so damn frustrating.\n\n\n\n\t \n\n\n\n\tI can live with a guy getting beat. I have a much harder time accepting a veteran player repeatedly giving the opposing offense opportunities they didn’t earn.\n\n\n\n\t \n\n\n\n\t5 - Shakir - I loved the 61-yard touchdown to Shakir because it was a perfect example of how Josh can impact a play without actually running the football. Two defenders moved up to account for the possibility of Josh taking off, and suddenly Shakir had an opportunity to make a huge play.\n\n\n\n\t \n\n\n\n\tThat’s one of the things that makes this offense so dangerous when it’s working. Defenses have to account for Josh’s legs, and someone should benefit from that attention.\n\n\n\n\t \n\n\n\n\tUnfortunately, that was pretty much the only thing we had to celebrate offensively for much of the first half. Two three-and-outs, a failed fourth-down conversion, and an interception. Thank God for Shakir, because without that play, I’m not sure what our offense would have had to show for itself early in this game.\n\n\n\n\t6 - Carter - I want to give Carter some credit because I thought he had a really good game. He came away with two sacks and probably would have had an opportunity for another big play if not for the massive hold that somehow went uncalled on the deep completion to Doubs.\n\n\n\n\t \n\n\n\n\tI know it’s difficult to get excited about individual defensive performances after a game like this, but Carter was one of the guys who stood out to me.\n\n\n\n\t \n\n\n\n\tWe spend a lot of time talking about Groot, Oliver, and some of the other bigger names on this defensive line, but we need guys like Carter winning their individual matchups too. I thought he did that today and deserves some recognition for it.\n\n\n\n\t \n\n\n\n\t7 - The Second Half - For all the things I’m going to complain about, I do want to recognize how the Bills responded in the second half.\n\n\n\n\t \n\n\n\n\tDown 23-10, Josh finds Kincaid on the short slant for a touchdown. The defense finally starts making some plays, including Carter’s second sack and a great tackle in the backfield by Dorian Williams. Then the offense puts together a nice sequence with a Josh run, a jet sweep to Dortch, and Cook running it in from five yards out.\n\n\n\n\t \n\n\n\n\tSuddenly we’re up 24-23 in a game where it felt like we were getting dominated for most of the first half.\n\n\n\n\t \n\n\n\n\tI thought the Bills finally started looking like themselves during that stretch. The offense was mixing things up, the defense was getting off the field, and we were making New England work for things. That’s what makes the ending of this game so frustrating. We did all that work to get ourselves back into a position to win, only to waste it.\n\n\n\n\t \n\n\n\n\t8 - The Refs - I thought there were some pretty egregious missed calls today. The hold against Carter on the deep pass to Doubs was ridiculous. I thought there should have been a penalty on the hit against Kincaid on the interception, and I don’t know how there wasn’t a PI call on Knox in the end zone before halftime.\n\n\n\n\t \n\n\n\n\tBut then we also benefited from the roughing the passer call that wiped out Josh’s interception in the second half. That was a massive break for Buffalo, and I’m not going to pretend otherwise.\n\n\n\n\t \n\n\n\n\tI’m not blaming the officials for this loss. We had more than enough opportunities to win this game regardless of the officiating. But there were some pretty significant calls and non-calls that impacted the game, and I thought it was worth acknowledging both sides of it.\n\n\n\n\t \n\n\n\n\t9 - What Are We Doing?! - This is the part of the game that I’m going to have a hard time getting over.\n\n\n\n\t \n\n\n\n\tWith 3:52 left, we’re already in field goal range and have an opportunity to control the clock. Instead, we throw into the end zone. Incomplete. Okay, maybe we saw something we liked. But then we throw another incomplete pass on the next play?!\n\n\n\n\t \n\n\n\n\tWhy are we in such a hurry to score? Why are we stopping the clock for New England? Even if we score a touchdown there, we’re potentially giving the Patriots plenty of time to respond. I would much rather see us feed Cook, make New England deal with the clock, and put ourselves in a position where we’re either scoring late or kicking a field goal.\n\n\n\n\t \n\n\n\n\tThen we get down near the one-yard line and can’t convert on two consecutive QB sneaks. On the fourth-down attempt, Josh goes to the left like he always does, but never really gets any elevation or momentum going forward. New England was ready for it.\n\n\n\n\t \n\n\n\n\tI’ve been one of the biggest advocates for running the Shnowplow until someone proves they can stop it. Well, someone stopped it. Twice. And with the game on the line, we couldn’t get one yard.\n\n\n\n\t \n\n\n\n\tTo make matters worse, the defense couldn’t even take advantage of having New England pinned deep. They get a first down on the first pass, and then Stevenson breaks a run that he could have scored on but wisely slides to end the game.\n\n\n\n\t \n\n\n\n\tJust an absolutely brutal sequence of football.\n\n\n\n\t \n\n\n\n\t10 - Bigger Picture - What disappoints me most about this game is that it brought back a lot of the concerns I was starting to feel better about.\n\n\n\n\t \n\n\n\n\tI’ve spent the last few weeks celebrating the growth of this defense. I recognized that we weren’t playing great offenses, but I still believed there was value in building confidence, developing chemistry, and learning how to consistently make plays.\n\n\n\n\tI still believe that. One bad game doesn’t erase all of that progress. But today was a reminder of how much work is still left to do. We allowed a backup quarterback to pick us apart, extended drives with stupid penalties, missed opportunities to finish sacks, and couldn’t make the final stop when we needed it.\n\n\n\n\tOffensively, I continue to struggle with the inconsistency. We can look completely incapable of moving the football for an entire quarter and then suddenly look like one of the best offenses in football. I don’t understand how there can be such a drastic difference within the same game.\n\n\n\n\t \n\n\n\n\tAnd then there’s the situational football. When you have an opportunity to win a game, I want to see a team that understands the situation and knows how to finish. Instead, we stopped the clock, failed to convert from the one, and watched New England demonstrate exactly how to close out a game when Stevenson gave himself up rather than scoring.\n\n\n\n\t \n\n\n\n\tMaybe that’s the most frustrating part of all. The Patriots understood the situation better than we did.\n\n\n\n\t \n\n\n\n\tWe didn’t need to play a perfect game today. We didn’t even need to play a particularly good one. Despite everything that went wrong, we still had an opportunity to win.\n\n\n\n\t \n\n\n\n\tAnd we couldn’t get one damn yard.\n\n\n\n\t \n\n\n\n\t \n\n\n\n\t \n\n\n\n\tThis one is going to take a while to get over.  This feels like the Dolphins loss last year where it ends up costing us playoff positioning. It hurts even more because it’s Vrabel and the Pats.  I’d avoid all sports media this week, because it’s going to be brutal. \n\t \n\n\n\n\tGo Bills!!!!",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-07T03:05:36.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267685-a-few-thoughts-about-the-second-pats-game-in-no-particular-order/"
     },
     {
       "id": "espn-bills::50703991",
@@ -194,41 +348,30 @@
       "source": "ESPN · Dan Graziano",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-07T01:54:31Z",
+      "publishedAt": "2026-12-07T02:43:46Z",
       "link": "https://www.espn.com/nfl/story/_/id/50703991/week-13-overreactions-2026-graziano-sanders-daniels-bills"
     },
     {
-      "id": "espn-bills::50709468",
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/147076/buffalo-bills-wr-keon-coleman-benched-for-disciplinary-reasons-in-week-13",
       "team": "bills",
-      "title": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills",
-      "summary": "— With the Patriots clinging to a two-point lead and their defense staring at Bills quarterback Josh Allen as he lined up less than a yard from the goal line, linebacker Christian Elliss knew what was coming.",
-      "source": "ESPN",
-      "sourceType": "league",
+      "title": "Buffalo Bills WR Keon Coleman benched for disciplinary reasons in Week 13",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-07T01:53:32Z",
-      "link": "http://www.espn.com/nfl/recap?gameId=401873105"
+      "publishedAt": "2026-12-07T02:25:29.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-news/147076/buffalo-bills-wr-keon-coleman-benched-for-disciplinary-reasons-in-week-13"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267682-4th-down-to-hawes/",
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147099/bills-at-patriots-week-13-analysis-buffalo-too-predictable-on-offense",
       "team": "bills",
-      "title": "4th down to Hawes??????",
-      "summary": "I can completely live with the Bills going for it at the end.  It's the right call and they will score that almost every time.  This time it was just poor execution.\n\n\n\n\t \n\n\n\n\tHowever, my least favorite play call of the entire season is throwing to the 3rd string, backup, BLOCKING tight end on a crucial 4th down.  Why is Brady calling a play to a person that far down the depth chart on 4th down?  I have defended Brady at almost every turn, but for me that play angered me so much.  As far as I can tell, I've watched the play several times now, Hawes was the 1st read - that's completely unacceptable.  The guy has what, 2 catches the entire season maybe? \n\n\n\n\t \n\n\n\n\tIf you want to make a call like that when the team is up 10, middle of the 2nd quarter, not a division rival, that's fine, go for it.  But to not scheme it to one of your playmakers in my book is inexcusable.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
+      "title": "Bills at Patriots, Week 13 analysis: Buffalo too predictable on offense",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-07T01:47:51.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267682-4th-down-to-hawes/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267681-brady-taking-ball-first-every-week/",
-      "team": "bills",
-      "title": "Brady Taking Ball First Every Week",
-      "summary": "I mean genuinely, how stupid do you really have to be? Or is he really that stubborn? We are one of the worst teams on opening drives and one of the best teams in the second half.\n\n\n\n\t \n\n\n\n\tThe stupidity of this coach before the game even starts just foreshadows how doomed our chances really are.\n\n\n\n\t \n\n\n\n\tyou combine that with how terrible Josh Allen is playing and it really is no wonder how we lose to Tommy freaking DeVito. Thank you, Job Brady  for just costing us another trip to the Super Bowl",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T01:42:47.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267681-brady-taking-ball-first-every-week/"
+      "publishedAt": "2026-12-07T02:02:24.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147099/bills-at-patriots-week-13-analysis-buffalo-too-predictable-on-offense"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267680-brady-scripted-and-crucial-play-inefficiencies/",
@@ -264,17 +407,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/267678-allen-vs-vrabel-stuffed-on-a-sneak-vs-tn-with-game-on-line-in-2021/"
     },
     {
-      "id": "espn-bills::50702100",
-      "team": "bills",
-      "title": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-      "source": "ESPN · NFL Nation",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T01:20:05Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267677-brady-is-going-to-get-us-killed-in-the-playoffs/",
       "team": "bills",
       "title": "Brady is going to get us killed in the playoffs",
@@ -308,17 +440,6 @@
       "link": "https://www.buffalobills.com/news/patriots-26-bills-24-final-score-recap-highlights"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267675-time-to-let-carmichael-call-plays/",
-      "team": "bills",
-      "title": "Time to let Carmichael call plays",
-      "summary": "It's not going to happen. Brady's ego won't let it... just like it won't let him defer at kickoff.\n\n\n\n\t \n\n\n\n\tI think Brady does a lot well as a Head Coach, but this year. More than any other time he's been OC he just doesn't seem to have a great feel for the flow of the game.\n\n\n\n\t \n\n\n\n\tFortunately this team is still the #1 seed and controls its destiny, but I'm super tired of the inevitable Cook hand-off for 3 yards or low percentage downfield throws consistently on 2nd and long.\n\n\n\n\t \n\n\n\n\tAs much as I hate to say it... maybe we need to bring Mesh back.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T00:57:43.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267675-time-to-let-carmichael-call-plays/"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267674-brady-clock-management-on-the-last-drive/",
       "team": "bills",
       "title": "Brady Clock Management on the last drive",
@@ -328,17 +449,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-07T00:53:11.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267674-brady-clock-management-on-the-last-drive/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267672-is-brady-too-overconfident-leaving-him-to-be-overly-aggressive/",
-      "team": "bills",
-      "title": "Is Brady too overconfident leaving him to be overly aggressive?",
-      "summary": "I feel like he is.\n\n\n\n\t \n\n\n\n\t#1 - Consistently taking the ball first, which has NOT worked out. His philosophy is to score first, set the tone, and have the other team chasing. As the announcers stated at the beginning of this game, it has rarely worked out for us this way. We usually end up down and chasing the other team. \n\n\n\n\t \n\n\n\n\t#2 - Consistently the offense looks bad in the 1st half. I'll give it to him that he makes 2nd half adjustments and they usually look much better in the 2nd half, but when will he come into a game with a game plan that works from the start?? His play calling often leaves a lot to be desired for. \n\n\n\n\t \n\n\n\n\t#3 - Overly aggressive when he doesn't need to be. 4th and a long two in the 1st half and he hands off to Cook instead of using his bread and butter, Allen sneak or just kicking a FG.\n\n\n\n\t \n\n\n\n\tHe needs to learn when to scale back. It's ok to be aggressive at times and it's ok to play safe at times. He has yet to find that balance. They're 10-2 and shouldn't have this many questions. They have yet to play a complete game offense, defense, and special teams and we are 12 games in.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T00:47:53.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267672-is-brady-too-overconfident-leaving-him-to-be-overly-aggressive/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267671-allen%E2%80%99s-goal-line-sneak-was-in/",
@@ -352,15 +462,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/267671-allen%E2%80%99s-goal-line-sneak-was-in/"
     },
     {
-      "id": "espn-bills::50709363",
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147086/buffalo-bills-stock-report-in-frustrating-loss-at-new-england-patriots",
       "team": "bills",
-      "title": "Tommy DeVito, Patriots stun Bills 26-24",
-      "summary": "Tommy DeVito, Patriots stun Bills 26-24",
-      "source": "ESPN",
-      "sourceType": "league",
+      "title": "Buffalo Bills stock report in frustrating loss at New England Patriots",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-07T00:40:46Z",
-      "link": "https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24"
+      "publishedAt": "2026-12-07T00:42:10.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147086/buffalo-bills-stock-report-in-frustrating-loss-at-new-england-patriots"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267670-brady-is-a-moronkick-the-field-goal/",
@@ -396,48 +506,26 @@
       "link": "https://www.starsandstripesfc.com/uswnt-news/47414/all-that-glitters-isnt-gold-uswnt-lessons-learned-from-the-concacaf-w-championship"
     },
     {
-      "id": "espn-bills::50679596",
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/147048/bills-injuries-2026-in-game-updates-vs-patriots",
       "team": "bills",
-      "title": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
-      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-      "source": "ESPN · Cameron Wolfe",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T00:04:08Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
-    },
-    {
-      "id": "die-by-the-blade::https://www.diebytheblade.com/game-30-preview-open-thread-buffalo-sabres-vs-seattle-kraken/",
-      "team": "sabres",
-      "title": "Game #30 Preview & Open Thread: Buffalo Sabres vs Seattle Kraken",
-      "summary": "Sabres look to continue winning streak, end roadtrip in the PNW\n\n\n\nBuffalo Sabres (13-11-5) at Seattle Kraken (13-12-2)\n\n\n\nPuck Drop: 8 p.m. ET | Climate Pledge Arena\n\n\n\nTV: Prime Video, MSG-B, KONG\n\n\n\nRadio: WGR 550, Sirius XM (app)\n\n\n\nKnow Your Opponent\n\n\n\nSeattle Kraken\n\n\n\nRecord: 13-12-2 | 28 Pts\n\n\n\nLast Game: 7-4 Loss vs Anaheim\n\n\n\nDivision Ranking: 3rd\n\n\n\nPP: 26th, 18.1% [Sabres: 30th, 16.9%]\n\n\n\nPK: 30th, 67.5% [Sabres: 25th, 72.8%]\n\n\n\nSeason Series: Sabres 2-0-0 vs Kraken last season\n\n\n\nWhat to watch for \n\n\n\nFinding ways\n\n\n\nThe Buffalo Sabres enter Sunday night’s affair with the Seattle Kraken riding a two game winning streak and a three game point streak as the seemingly season-saving West Coast trip has helped the Sabres out once again, with wins over Calgary and Vancouver and an overtime loss to Edmonton. Despite the wins though, there is a lot of room for improvement in the team’s play, which they themselves are even admitting.\n\n\n\n\nDahlin with a good truth bomb: \"In my mind, we've got to move on from this one. Great that we found a way to win. That's what matters in this league, but we're not going to win games consistent if we play this way.\" #Sabres&mdash; Mike Harrington (@ByMHarrington) December 5, 2026\n\n\n\n\nStill though, it is the Hallmark of a good team to find paths to victory in spite of what might not always be the sharpest play, and the last two games in particular have been the hallmark of that ideology. Winning the two by a combined score of 10-4 looks great on paper, but those results are unlikely to continue unless they can truly get right.\n\n\n\nThere are a few signs that they are getting right, and those signs rest on the guys the Sabres have most needed to step up. Josh Norris has scored a goal in four of his last five games and is now tied for third on the team in goals, while Josh Doan has found the scoring touch a bit lately as well, and Ryan McLeod has gotten in on the action, scoring his second of the season against Calgary. In addition, Jiri Kulich has really found his game centering the top line with Tage Thompson and Zach Benson, and Konsta Helenius, back from injury, has a point in the three games he’s played since returning from the injured list. This is all while Noah Ostlund remains out of the lineup as well, another returner that will be a great boost to the lineup when he does return. \n\n\n\nBenny Ballin’\n\n\n\nSpeaking of Benson, the only knock that was left on his game has been completely washed away, as the goal scoring touch has finally arrived it seems. While most of his goals are goals of opportunity in the form of greasy net front goals or redirections, he has shown that he’s able to do it in flashy ways as well. \n\n\n\n\nIn case you missed it, Zach Benson is back. 🚨 pic.twitter.com/9COtsD1vbX&mdash; Buffalo Sabres (@BuffaloSabres) December 4, 2026\n\n\n\n\nBenson has been the Sabres’ best player this season and it quite frankly is not close. He sports a 72.7 goal share and a 56.3 xG share at five on five this season, far and away the best on the team and by several metrics, he is one of the best elevators of teammates in the entire NHL, even finding himself in McDavid territory in some metrics. With 28 points in 27 games, Benson is on par to shatter his career high in points that he set last season, and is even on pace to finish over a point per game. He’s also the guy tied with Norris for third on the team in goals, especially impressive considering that not even two weeks ago there were people bemoaning his ability to score. \n\n\n\nBlue Line Blues\n\n\n\nIf the Sabres are going to continue their winning ways, they will have to do it without one of their most reliable players. Mattias Samuelsson left Thursday night’s game against Calgary after blocking a shot in the dying minutes, and while he was originally a game time decision going into Friday night, the Sabres announced Samuelsson was going to miss at least a month, presumably from an injury related to blocking said shot. \n\n\n\nSamuelsson leaves a massive void in the Sabres lineup, as it forces almost all of the other defensemen to play in roles they aren’t comfortable with. Friday night saw Zach Metsa take Samuelsson’s spot on the top pair with Rasmus Dahlin, and it was one of the worst games Dahlin has played this season. This isn’t necessarily surprising given who Metsa is. He is a nice story and a playable depth piece, but he has shown enough by now for the coaching staff to know that he shouldn’t be on the ice for 22 minutes getting the matchups that Dahlin gets.\n\n\n\nSamuelsson being out also puts more emphasis on the pair of Owen Power and Connor Timmins, who admittedly had a good night on Friday, but on the whole have not been working out as the coaching staff would want. By expected goal share, the two come in as the second worst pair the Sabres have had together all season, only ahead of the Louis Crevier-Olen Zellweger pair that has also been together the last few games. \n\n\n\nWith these injuries, it is probably time for Olen Zellweger to move back up the lineup, as him and Power are actually the Sabres’ best pair on the season in terms of xG share, and reuniting that pair would likely help the Sabres immensely. \n\n\n\nThat would not solve the problem of who to put with Dahlin though, and outside of running Dahlin and Power together, a strategy that would be ill-advised given the depth of the rest of the blue line, there isn’t anyone in house who can get that call. Lindy Ruff could try to run Zellweger with Dahlin and perhaps Crevier with Power to keep Timmins and Power separate, but they don’t seem keen on doing that. Even if Samuelsson is only out a month, they’re going to have to figure something out fast. \n\n\n\nThe team did recall defenseman Caleb Jones on Saturday to give them a seventh in case of another injury, but he’s nothing more than a depth piece. Personally, I’d like to see Amerks defenseman Gavin McCarthy get the call to play for the Sabres. It’s a little early in his development, but the Sabres need someone with a higher ceiling, or at least an unknown ceiling that could be higher, and McCarthy could check that box. People may also wonder about giving Radim Mrtka some run, although his slow start to the season from a production standpoint would likely make that unrealistic. \n\n\n\nNo matter who it is, it has to be someone, and fast. If not, the Sabres better hope that Mattias Samuelsson develops Wolverine’s healing ability and gets back fast. \n\n\n\nProjected Lineup\n\n\n\nBuffalo Sabres\n\n\n\nForwards\n\n\n\nBenson-Kulich Thompson\n\n\n\nKrebs-Norris-Quinn\n\n\n\nZucker-Helenius-Doan\n\n\n\nMalenstyn-McLeod-Carrick\n\n\n\nDefense\n\n\n\nDahlin-Metsa\n\n\n\nPower-Timmins\n\n\n\nZellweger-Crevier\n\n\n\nGoalie\n\n\n\nLuukkonen\n\n\n\nSeattle Kraken\n\n\n\nForwards\n\n\n\nKakko-Beniers-Samoskevich\n\n\n\nStephenson-Gaudreau-Eberle\n\n\n\nWinterton-Wood-Firkus\n\n\n\nMeyers-Melanson\n\n\n\nDefense\n\n\n\nDunn-Larsson\n\n\n\nEvans-Montour\n\n\n\nLindgren-Mahura\n\n\n\nOttavainen\n\n\n\nGoalie\n\n\n\nDaccord",
-      "source": "Die By The Blade",
+      "title": "Bills injuries 2026: In-game updates vs. Patriots",
+      "summary": "",
+      "source": "Buffalo Rumblings",
       "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-06T22:53:02.000Z",
-      "link": "https://www.diebytheblade.com/game-30-preview-open-thread-buffalo-sabres-vs-seattle-kraken/"
+      "publishedAt": "2026-12-06T23:59:24.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-injuries/147048/bills-injuries-2026-in-game-updates-vs-patriots"
     },
     {
-      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50697008/uswnt-concacaf-w-championship-mexico-troubling-displays",
-      "team": "usmnt",
-      "title": "USWNT beats Mexico, but Concacaf has exposed deeper World Cup concerns",
-      "summary": "Beating Mexico steadied Emma Hayes' ship, but a turbulent Concacaf W Championship highlighted the mountain of work the USWNT still has ahead of next year's World Cup.",
-      "source": "ESPN Soccer",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T22:30:51.000Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50697008/uswnt-concacaf-w-championship-mexico-troubling-displays"
-    },
-    {
-      "id": "bills-official::https://www.buffalobills.com/news/buffalo-bills-at-new-england-patriots-where-to-watch-stream-and-listen-week-13",
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-discussion/147062/buffalo-bills-at-new-england-patriots-week-13-fan-discussion",
       "team": "bills",
-      "title": "Buffalo Bills at New England Patriots | Where to watch, stream and listen | Week 13",
-      "summary": "TV Channel, Streaming and Radio for Bills at Patriots",
-      "source": "Bills.com",
-      "sourceType": "team",
+      "title": "Buffalo Bills at New England Patriots, Week 13 fan discussion",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
       "sourceCount": 2,
-      "publishedAt": "2026-12-06T20:00:00.000Z",
-      "link": "https://www.buffalobills.com/news/buffalo-bills-at-new-england-patriots-where-to-watch-stream-and-listen-week-13"
+      "publishedAt": "2026-12-06T21:18:18.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-discussion/147062/buffalo-bills-at-new-england-patriots-week-13-fan-discussion"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267666-keon-coleman-a-healthy-scratch/",
@@ -449,28 +537,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-06T19:58:42.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267666-keon-coleman-a-healthy-scratch/"
-    },
-    {
-      "id": "bills-official::https://www.buffalobills.com/news/buffalo-bills-inactives-vs-patriots-week-13",
-      "team": "bills",
-      "title": "Buffalo Bills inactives vs. Patriots | Week 13",
-      "summary": "Keon Coleman among Bills inactives. Christian Benford is active.",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T19:54:29.000Z",
-      "link": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-patriots-week-13"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-discussion/147051/nfl-week-13-sunday-afternoon-fan-discussion",
-      "team": "bills",
-      "title": "NFL Week 13 Sunday afternoon fan discussion",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T19:33:12.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-discussion/147051/nfl-week-13-sunday-afternoon-fan-discussion"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-odds/146773/bills-vs-patriots-predictions-week-13-picks",
@@ -506,17 +572,6 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/146971/bills-fans-excited-to-see-if-buffalo-makes-history-during-2026-nfl-season"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/147038/two-chiefs-players-fined-for-unnecessary-roughness-against-buffalo-bills",
-      "team": "bills",
-      "title": "Two Chiefs players fined for unnecessary roughness against Buffalo Bills",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T17:51:30.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-news/147038/two-chiefs-players-fined-for-unnecessary-roughness-against-buffalo-bills"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267665-gameday-12626-week-13-bills-at-patriots-post-game-thread/",
       "team": "bills",
       "title": "GAMEDAY 12/6/26 Week 13 Bills at Patriots* post game THREAD",
@@ -539,17 +594,6 @@
       "link": "https://www.buffalobills.com/news/what-bills-fans-need-to-know-about-2027-nfl-pro-bowl-voting"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147030/examining-the-hypocrisy-of-the-gripe-many-have-with-the-state-of-the-buffalo-bills",
-      "team": "bills",
-      "title": "Examining the hypocrisy of the gripe many have with the state of the Buffalo Bills",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T15:03:50.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147030/examining-the-hypocrisy-of-the-gripe-many-have-with-the-state-of-the-buffalo-bills"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267660-week-13-around-the-league-no-bills-stuff-please/",
       "team": "bills",
       "title": "Week 13 - Around the League (no Bills stuff please)",
@@ -561,17 +605,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/267660-week-13-around-the-league-no-bills-stuff-please/"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/146757/bills-news-what-to-know-ahead-of-week-13-at-new-england-patriots",
-      "team": "bills",
-      "title": "Bills news: What to know ahead of Week 13 at New England Patriots",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T13:59:46.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-news/146757/bills-news-what-to-know-ahead-of-week-13-at-new-england-patriots"
-    },
-    {
       "id": "espn-sabres::50692561",
       "team": "sabres",
       "title": "NHL Tonight: Senators-Canadiens, Jets-Ducks top Sunday's schedule",
@@ -581,17 +614,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-06T11:44:31Z",
       "link": "https://www.espn.com/nhl/story/_/id/50692561/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-game-information/147014/bills-at-patriots-nfl-week-13-how-to-watch-stream-live-listen",
-      "team": "bills",
-      "title": "Bills at Patriots NFL Week 13: How to watch, stream live, listen",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T08:10:26.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-game-information/147014/bills-at-patriots-nfl-week-13-how-to-watch-stream-live-listen"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/canada-concacaf-w-championship-lopsided-win-over-jamaica-first-title-since-2010/",
@@ -638,17 +660,6 @@
       "link": "https://www.cbssports.com/soccer/news/emma-hayes-substitutions-work-mixed-win-over-mexico-questions-linger/"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/146998/patriots-to-activate-veteran-wide-receiver-off-ir",
-      "team": "bills",
-      "title": "Patriots to activate veteran wide receiver off IR",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-05T20:52:00.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-news/146998/patriots-to-activate-veteran-wide-receiver-off-ir"
-    },
-    {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/mauricio-pochettino-earns-first-manchester-united-win-after-fan-protest-training-ground/",
       "team": "usmnt",
       "title": "Mauricio Pochettino earns first Manchester United win after fan protest at training ground",
@@ -682,17 +693,6 @@
       "link": "https://www.buffalohockeybeat.com/after-losing-mattias-samuelsson-sabres-recall-defenseman-from-rochester/"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-tailgating/146966/buffalo-bills-game-day-food-needhams",
-      "team": "bills",
-      "title": "Buffalo Bills game-day food: Needhams",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-05T18:12:23.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-tailgating/146966/buffalo-bills-game-day-food-needhams"
-    },
-    {
       "id": "espn-sabres::50686185",
       "team": "sabres",
       "title": "NHL Tonight: Atlantic Division showdowns highlight 12-game Saturday schedule",
@@ -702,17 +702,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-05T12:08:05Z",
       "link": "https://www.espn.com/nhl/story/_/id/50686185/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-      "id": "die-by-the-blade::https://www.diebytheblade.com/bensons-four-point-homecoming-lifts-sabres-past-canucks-6-4/",
-      "team": "sabres",
-      "title": "Benson’s four-point homecoming lifts Sabres past Canucks, 6–4",
-      "summary": "Beat the teams you should\n\n\n\nBoxscore\n\n\n\nScore: Buffalo Sabres 6, Vancouver Canucks 4Shots: BUF 19–25 VANPower play: BUF 1-for-1; VAN 1-for-2.\n\n\n\nBuffalo Sabres goals: Helenius 2 (Power, Zucker); Dahlin 7 PPG (Quinn, Benson); Norris 8 (Quinn, Power); Benson 7 (Kulich, Crevier); Power 4 (Zellweger, Benson); Benson 8 ENG (unassisted).\n\n\n\nVancouver Canucks goals: Öhgren 8 (Lekkerimäki); Rossi 7 (Oleksiak, Boeser); Lekkerimäki 8 (Öhgren, Mueller); Lekkerimäki 9 PPG (DeBrusk, Hronek).\n\n\n\nQuick Thoughts\n\n\n\nFive shots, three goals against\n\n\n\nWith five minutes left in the first, Konsta Helenius’s tip-in was still the only goal at Rogers Arena. Then Liam Öhgren beat Colten Ellis, Marco Rossi put Vancouver ahead, and Öhgren returned the favor to Jonathan Lekkerimäki, who’d set him up for the tying goal. With just 29 seconds left, Lekkerimäki made it 3–1. Vancouver had managed only five shots all period, but three went in over a 3:49 stretch.\n\n\n\nTwo passes from Jack Quinn\n\n\n\nBrock Boeser gave Buffalo its only power play of the night when he got called for holding Tage Thompson 10 seconds into the second. Jack Quinn found Rasmus Dahlin in the circle, and the captain snapped one past Leevi Meriläinen at 1:16. Back at even strength, Quinn found Josh Norris at the edge of the crease. Two passes, two very different looks at goal, and the game was tied at 4:02. Then it was Jiří Kulich’s turn. He set up Zach Benson for the go-ahead wrister at 7:54. If you missed the first eight minutes after intermission, you missed the whole comeback.\n\n\n\nA backhand Buffalo needed\n\n\n\nOwen Power already had assists on the opener and the tying goal. Just 1:40 into the third, he took a feed from Olen Zellweger in the slot and beat Meriläinen on the backhand for a 5–3 lead. The backhand stood up as the winner: three minutes later, with Norris off for tripping, Lekkerimäki scored his second to make it 5–4. That left Ellis with more than 15 minutes to protect a one-goal lead. After that rough first period, he stopped 19 of the next 20 shots. Benson finally gave Sabres fans room to breathe with an empty-netter and 40 seconds on the clock.\n\n\n\nAt The Horn\n\n\n\nBenson grew up in Chilliwack, about 60 miles east of Vancouver. His homecoming line: two goals, two assists, and a plus-2 that puts him in some rare company. He’s the first Sabre since Jim Schoenfeld in February 1980 to finish at least plus-2 in five straight appearances. He might actually surpass the 20-goal mark now, not something I thought he would do easily. \n\n\n\nBeat the teams you should. It doesn’t always happen, but the Sabers don’t always do, which is the frustrating part. This wasn’t a great win against the 32nd team, but it’s 2 points they desperately need. Thursday took a 35-save shutout in Calgary. Friday took six goals on 19 shots. Buffalo gets all four points from the back-to-back and heads to Seattle to face the Kraken on Sunday, December 6, at 8 p.m. ET.",
-      "source": "Die By The Blade",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-05T07:44:24.000Z",
-      "link": "https://www.diebytheblade.com/bensons-four-point-homecoming-lifts-sabres-past-canucks-6-4/"
     },
     {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/rochesters-jason-polin-becoming-elite-scorer-in-ahl-and-strong-recall-option-for-sabres/",
@@ -781,17 +770,6 @@
       "link": "https://www.starsandstripesfc.com/usmnt-news/47394/usmnt-weekend-viewing-guide-searching-for-stability"
     },
     {
-      "id": "die-by-the-blade::https://www.diebytheblade.com/game-29-preview-open-thread-buffalo-sabres-vs-vancouver-canucks/",
-      "team": "sabres",
-      "title": "Game #29 Preview & Open Thread: Buffalo Sabres vs Vancouver Canucks",
-      "summary": "Sabres Face Canucks, Third Game in Four Nights\n\n\n\nBuffalo Sabres (12-11-5) vs Vancouver Canucks (6-22-2)\n\n\n\nPuck Drop: 9 p.m. ET | Rogers Arena, Vancouver, B.C.\n\n\n\nTV: MSG-B, DAZN, ESPN+ (Hulu)\n\n\n\nRadio: WGR 550, Sirius XM (app)\n\n\n\nKnow Your Opponent\n\n\n\nVancouver Canucks\n\n\n\nRecord: 6-22-2 | 14 Pts\n\n\n\nLast Game: 3-0 loss vs Washington\n\n\n\nDivision Ranking: 8th\n\n\n\nPP: 19.0% 24th (Sabres: 16.5% 29th)\n\n\n\nPK: 59.4% 32nd (Sabres: 73.0% 25th)\n\n\n\nSeason Series: The Sabres swept the season series against Vancouver in 2025-26, posting a perfect 2-0-0 record against the Canucks.\n\n\n\n1. Buffalo Stance\n\n\n\nThe Sabres got a Herculean effort from goaltender Ukko-Pekka Luukkonen last night against Calgary, while also putting four goals on the board to secure a much-needed victory. Tonight, Buffalo faces Vancouver in the second half of a back-to-back, with another win there for the taking. To say the Canucks have been struggling this season would be an enormous understatement.\n\n\n\nSo far on this road trip, Buffalo has collected 3 of 4 possible points, with an opportunity to add to that total against the worst team in the NHL. The Canucks, meanwhile, have had two days of rest and return home following their own road trip.\n\n\n\nThe Sabres can’t afford to rest on their laurels, though. We’ve seen this team play down to the competition before, and there’s no reason to assume tonight will be any different. Calgary controlled large portions of Thursday night’s game, and if not for UPL’s outstanding performance, we could easily be talking about a very different outcome. Buffalo has a golden opportunity tonight for another 2 points, but they’ll need to earn it.\n\n\n\n2. V is for Vile\n\n\n\nThere is no better word to describe Vancouver’s season so far than just plain vile. The Canucks sit at the bottom of the NHL standings with just six wins in 30 games. The team is firmly in rebuild mode, and it has been an uphill battle all season. Vancouver has repeatedly fallen behind early, while its penalty-killing struggles have continued to drag the team down. They are dead last at only 59.4 percent.\n\n\n\nInjuries to Elias Pettersson and another head injury to center Filip Chytil have further weakened an already thin lineup, forcing AHL call-ups and placing heavier minutes on the remaining veterans. Pettersson is reportedly close to returning, however, and could potentially suit up against the Sabres.\n\n\n\nUPDATE: According to Sportsnet’s Iain MacIntyre, Vancouver confirmed late Thursday evening that Pettersson has been ruled out for Friday’s game against Buffalo. Goaltender Thatcher Demco also remains out. His projected return is around December 21st.\n\n\n\nThings have certainly been bleak in Vancouver. Daniel and Henrik Sedin, the team’s co-presidents of hockey operations, have acknowledged the disappointing results while preaching patience and player development during what is clearly a teardown year.\n\n\n\nIt certainly sounds like the kind of team Buffalo should be able to beat handily, doesn’t it? But with these Sabres, nothing can ever be taken for granted.\n\n\n\n\n\n\n\n3. Rock Around the Clock\n\n\n\nIn case you haven’t noticed, the Sabres’ start times on this western swing through Canada have all been earlier than usual. Why, you may ask? Well, as of November 1, 2026, British Columbia, Alberta and Manitoba have all stopped changing their clocks twice a year. All three provinces have adopted permanent daylight saving time.\n\n\n\nThat’s why the games in Edmonton and Calgary started at 8 p.m. Eastern, while tonight’s contest in Vancouver gets underway at 9 p.m. That’s definitely a welcome change for the Sabres faithful and East Coast hockey fans alike.\n\n\n\nWith the time difference reduced, trips through Western Canada no longer mean quite as many late nights for fans back East. Buffalo fans won’t have to sacrifice nearly as much sleep to catch their hometown team in action.\n\n\n\nPhoto Credit: NHL.com, Sabres.com\n\n\n\nBuffalo Sabres\n\n\n\nForwards\n\n\n\nZach Benson – Jiri Kulich – Tage ThompsonPeyton Krebs – Josh Norris – Jack QuinnJason Zucker – Konsta Helenius – Josh DoanBeck Malenstyn – Ryan McLeod  – Sam Carrick\n\n\n\nDefense\n\n\n\nMattias Samuelsson – Rasmus DahlinOwen Power – Conor TimminsOlen Zellweger – Louis Crevier\n\n\n\nGoaltenders\n\n\n\nAlex Lyon, Colten Ellis, Ukko-Pekka Luukkonen\n\n\n\nVancouver Canucks\n\n\n\nForwards\n\n\n\nDrew O’Connor – Marco Rossi – Brock BoeserLiam Ohgren – Ty Mueller – Jonathan LekkerimakiJake DeBrusk – Jacob Quillan – Paul CotterCole Reinhardt – Chase Wouters – Linus Karlsson\n\n\n\nDefense\n\n\n\nJamie Oleksiak – Filip HronekElias Pettersson – Tom WillanderKirill Kudryavtsev – Luke Schenn\n\n\n\nGoaltenders\n\n\n\nKevin Lankinen, Leevi Merilainen",
-      "source": "Die By The Blade",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-04T19:49:11.000Z",
-      "link": "https://www.diebytheblade.com/game-29-preview-open-thread-buffalo-sabres-vs-vancouver-canucks/"
-    },
-    {
       "id": "bills-official::https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-patriots-week-13",
       "team": "bills",
       "title": "Buffalo Bills injury report vs. Patriots | Week 13",
@@ -858,28 +836,6 @@
       "link": "https://www.espn.com/nhl/story/_/id/50677286/nhl-2026-27-power-rankings-top-teams-betting-odds-trends"
     },
     {
-      "id": "die-by-the-blade::https://www.diebytheblade.com/luukkonen-shutout-douses-flames-in-4-0-sabres-romp/",
-      "team": "sabres",
-      "title": "UPL shutout douses Flames in 4-0 Sabres romp",
-      "summary": "Buffalo endured a difficult first period to fight back in big win at the Saddledome\n\n\n\nBoxscore\n\n\n\nScore: Buffalo Sabres 4-0 Calgary FlamesShots: BUF 23-35 CGY\n\n\n\nBuffalo Sabres Goals: Mattias Samuelsson 4 (Kulich), Zach Benson 6 (Thompson, Dahlin), Mattias Samuelsson 5 (Zucker, Helenius), Ryan McLeod 2 (Unassisted)Calgary Flames Goals: N/A\n\n\n\nQuick Thoughts \n\n\n\nIn a first period littered with turnovers from the Sabres and the Flames buzzing around the zone, Ukko-Pekka Luukkonen was the sole shining beacon that kept Buffalo from getting overrun. UPL ended the game with a GSAx of 4.85, easily his highest mark of the season and possibly his career too. \n\n\n\nCalgary had the clear edge of 19-8 in scoring chances after the first period, but in the second the Sabres found their skates and made a game of it. Key saves from UPL and goals from Mattias Samuelsson and the returning Zach Benson in the second stanza put Buffalo ahead for good, with Sammy then potting a second and the hapless Ryan McLeod getting his second of the season late on gave Buffalo the lopsided 4-0 win with the Flames getting goalied in their own barn. \n\n\n\nSpeaking of Samuelsson, he has a knack for popping up with key goals and did it again tonight, twice for good measure. \n\n\n\nJiri Kulich is starting to live up to his top line forward billing. He had a great game tonight in the offensive phase, but also made his presence known in his own defensive zone with a couple of key interceptions. \n\n\n\nZach Benson returns and magically Tage Thompson gets activated. Had there ever been a more Timon and Pumba combination? Welcome back Benny, happy days are here again. \n\n\n\nConor Timmins bounced back from his lambasting against the Oilers with a solid showing, but tonight it was Louis Crevier lumbering along in defense. His partner Olen Zellweger wasn’t much better either as the pair logged nearly 14 minutes each. \n\n\n\nOwen Power quietly had a good game even though he ended the night with no points. \n\n\n\nAt The Horn\n\n\n\nA massive effort from Ukko-Pekka Luukkonen who was stellar in the first period especially as his teammates bumbled around the ice in a continuation from the third period from Edmonton a couple of nights ago. He remained unbeatable all the way through to the final horn. \n\n\n\n\nNHL Game Score Impact Card for Buffalo Sabres on 2026-12-03: pic.twitter.com/Mz4HJmRXci&mdash; HockeyStatCards (@hockeystatcards) December 4, 2026\n\n\n\n\nThe Sabres continue their West Coast road trip with another #SabresAfterDark game tomorrow night in Vancouver, puck drop at 9p ET. The Canucks are coming off five straight losses.",
-      "source": "Die By The Blade",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-04T03:51:01.000Z",
-      "link": "https://www.diebytheblade.com/luukkonen-shutout-douses-flames-in-4-0-sabres-romp/"
-    },
-    {
-      "id": "die-by-the-blade::https://www.diebytheblade.com/game-28-preview-open-thread-sabres-at-flames/",
-      "team": "sabres",
-      "title": "Game #28 Preview & Open Thread: Sabres at Flames",
-      "summary": "Buffalo continues Western Canada trip in Calgary\n\n\n\nBuffalo Sabres (11-11-5) at Calgary Flames (12-15-2)\n\n\n\nPuck Drop: 8 p.m. ET | Scotiabank Saddledome, Calgary, AB\n\n\n\nTV: MSG-B, SportsnetRadio: WGR 550, Sirius XM (app)\n\n\n\nKnow Your Opponent\n\n\n\nCalgary Flames\n\n\n\nRecord: 12-15-2\n\n\n\nLast Game: 3-1 win at Detroit\n\n\n\nDivision Ranking: 5th\n\n\n\nPP: 11th, 23.2% [Sabres: 30th, 16.5%]\n\n\n\nPK: 12th, 80.7% [Sabres: 26th, 73.0%]\n\n\n\nSeason Series: Sabres 0-2-0 vs. Flames in 2025-26 season\n\n\n\nWhat to Watch\n\n\n\n1. A (potentially) big return\n\n\n\nIt’s only been two games, but it feels like a lifetime without Zach Benson in the Sabres lineup.\n\n\n\nIt’s been well-established how crucial the 21-year-old forward is to the Sabres’ success, and he would be a welcome return should he indeed slot back in against the Flames. During Thursday’s morning skate, Benson did not take line rushes but did take reps on the first power play unit.\n\n\n\nLindy Ruff said after morning skate that Benson is a game-time decision for the game against Calgary. If he’s not back in tonight, it wouldn’t be a surprise if he returns Friday in Vancouver.\n\n\n\n\nThompson has played 218 minutes w/o Benson this season:GF/60 – 1.90GF% – 38%xGF/60 – 2.34xGF% – 48%In 183 minutes w/ Benson:GF/60 – 6.28GF% – 82%xGF/60 – 3.51xGF% – 57%I’m comfortable saying Zach Benson is the best/most important forward on this team.&mdash; Chad DeDominicis (@CMDeDominicis) December 2, 2026\n\n\n\n\n2. Norris heating up\n\n\n\nWhat if I told you that, after all his struggles to start the season, Josh Norris is now on pace for 22 goals? \n\n\n\nNorris is on a 3-game goal streak after scoring Buffalo’s second tally in their shootout loss to Edmonton on Tuesday.  \n\n\n\nUnfortunately, despite Norris’ hot shooting, his impact at 5-on-5 has remained far below what the Sabres need from their middle six. That said, if the goals and points keep coming, it makes his lackluster play driving a bit more forgivable.\n\n\n\n3. The Conor Timmins conundrum\n\n\n\nYou don’t need to have the utmost puck knowledge to know that Conor Timmins has seen way too much ice time these past few games.\n\n\n\nThe veteran defenseman’s failed zone exits and defensive lapses have been eye-catching, including a nearly disastrous turnover to Connor McDavid that the superstar put off the post while tied in the third period on Tuesday. In spite of all his mishaps, he has still averaged nearly 20 minutes a game over his last five appearances. \n\n\n\nTimmins is a perfectly serviceable third pairing defenseman and has been , but with his current deployment, it surely won’t be long before his consistent mistakes cost the Sabres. His usage on Thursday as well as Friday against Vancouver will be something to monitor.\n\n\n\nInjury Notes\n\n\n\nAs mentioned above, Buffalo may get Zach Benson back in the lineup, and presumably reunite one of their hottest lines alongside Jiri Kulich and Tage Thompson.\n\n\n\nProjected Lineups\n\n\n\nBuffalo Sabres\n\n\n\nForwards\n\n\n\nPeyton Krebs – Jiri Kulich – Tage ThompsonJosh Norris – Konsta Helenius – Jack QuinnJason Zucker – Ryan McLeod – Josh DoanBeck Malenstyn – Justin Danforth – Sam Carrick\n\n\n\nDefense\n\n\n\nRasmus Dahlin – Mattias SamuelssonOwen Power – Conor TimminsOlen Zellweger – Louis Crevier\n\n\n\nGoaltenders\n\n\n\nUkko-Pekka Luukkonen (projected starter), Alex Lyon\n\n\n\nCalgary Flames\n\n\n\nForwards\n\n\n\nYegor Sharangovich- Mikael Backlund – Matt CoronatoJoel Farabee – Martin Pospisil – Ryan StromeMatvei Gridin-Morgan Frost – Adam KlapkaMaxim Tsyplakov – Jonathan Castagna\n\n\n\nDefense\n\n\n\nJake Middleton – Zach WhitecloudJoel Hanley- Simon NemecYan Kuznetsov – Zayne ParekhBrayden Pachal\n\n\n\nGoaltenders\n\n\n\nDustin Wolf (confirmed starter), Devin Cooley",
-      "source": "Die By The Blade",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T19:56:35.000Z",
-      "link": "https://www.diebytheblade.com/game-28-preview-open-thread-sabres-at-flames/"
-    },
-    {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47383/2026-concacaf-w-championship-previewing-uswnt-vs-mexico",
       "team": "usmnt",
       "title": "2026 CONCACAF W Championship – Previewing USWNT vs. Mexico",
@@ -900,17 +856,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-03T18:03:22.000Z",
       "link": "https://www.buffalobills.com/news/that-s-our-motivation-for-the-week-buffalo-looks-for-redemption-against-the-patriots-in-week-13"
-    },
-    {
-      "id": "bills-official::https://www.buffalobills.com/news/week-13-afc-playoff-picture-2026-who-bills-fans-should-root-for",
-      "team": "bills",
-      "title": "Week 13 AFC Playoff Picture 2026 & who Bills fans should root for",
-      "summary": "How the Bills can improve their 1-seed odds with a win + other results around the league in Week 13",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-03T13:00:01.000Z",
-      "link": "https://www.buffalobills.com/news/week-13-afc-playoff-picture-2026-who-bills-fans-should-root-for"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-coverage/47326/usa-vs-mexico-2026-concacaf-w-championship-scouting-mexico",
@@ -1067,28 +1012,6 @@
       "link": "https://www.cbssports.com/soccer/news/uswnt-lose-concacaf-w-championship-semifinal-whats-next-lessons/"
     },
     {
-      "id": "die-by-the-blade::https://www.diebytheblade.com/sabres-fall-to-levi-oilers-in-shootout-3-2/",
-      "team": "sabres",
-      "title": "Sabres fall to Levi, Oilers in shootout, 3-2",
-      "summary": "Score: Buffalo Sabres 2, Edmonton Oilers 3\n\n\n\nShots: Buffalo 31, Edmonton 22\n\n\n\nBuffalo Sabres Goals: Doan (5) (McLeod, Zucker); Norris (7) (Zellweger, Helenius)\n\n\n\nEdmonton Oilers Goals: Draisaitl (26) (McDavid, Bouchard); McDavid (17) (Nugent-Hopkins, Ekholm)\n\n\n\nThe Buffalo Sabres (11-11-5) fell in a shootout to the Edmonton Oilers (19-7-4) by a score of 3-2 in Edmonton on Tuesday night. Colten Ellis stopped 20 of 22 shots for the Sabres, while former ally Devon Levi kept 29 of 31 shots out of the net for Edmonton, leading them to a victory. Connor McDavid continued his completely absurd start to the season, recording two more points to bring his point total to 66 in just 30 games played. \n\n\n\nFirst Period: Contained and controlled\n\n\n\nThe opening minutes of the first period were sloppy. The Sabres looked like a team playing in a different time zone with multiple games of rest, and the Oilers didn’t look much better. For over five minutes of the game, the shot totals sat at one aside. \n\n\n\nThe pace picked up marginally in the ensuing minutes, as both sides generated a couple solid looks. Sabres goalie Colten Ellis, who found himself in net for the first time since his relief appearance against the Tampa Bay Lightning on November 11, had to make a stop on Leon Draisatil from in tight, hugging the post to keep the puck out. Meanwhile, old friend of the Sabres Devon Levi found himself stopping a shot in the high slot, serving as one of the Sabres’ better chances of the first period.\n\n\n\nOne of the standout plays in the period was a defensive play by the Sabres second leading goal scorer Jack Quinn, who hustled back to break up a 2-on-1 rush, preventing even a shot on goal. The Sabres had another chance in the high slot right after, as the puck found Tage Thompson out high, which Levi turned away. \n\n\n\nLater on, the Sabres had a glorious chance off the rush as Rasmus Dahlin dangled through a defense and fed Thompson for a shot off the rush Levi was able to stop. In the dying minutes of the period, though, the Sabres would break through.\n\n\n\nThe three players most fans would say the team has needed more from this season stepped up for the Sabres, as Jason Zucker brought the puck over the line and took it behind the net. Zucker then passed it out in front, where it hit Ryan McLeod’s skate. McLeod tried to settle it, hitting it in front to Josh Doan, whose first shot was stopped by Levi, but Doan stayed with it, knocking it out of the air and into the net, giving the Sabres a 1-0 lead with under five minutes to go in the period. It was a much needed contribution from all three of those players.\n\n\n\nThe Sabres took that lead all the way into the intermission, leading 1-0 at the end of one. The Sabres also held the edge in shots 11-6 and on the xG chart, 0.8-0.2, although almost all of that did come on Doan’s goal. \n\n\n\n\nJosh Doan gets to the net and puts his own rebound by Levi, 1-0 #LetsGoBuffalo #LetsGoOilers pic.twitter.com/xOuseetgc6&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nSecond Period: Holding Steady\n\n\n\nIt was once again a sleepy start to the period, with te Sabres appearing focused on a concerted defensive effort. One play Sabres fans will be happy to see though came from Doan once again, who saw Ryan Nugent-Hopkins entering the offensive zone and made his patented play to strip Nugent-Hopkins of the puck from behind, starting a rush the other way. It’s those plays that have been absent from Doan’s game this season, but it part of what endeared him to Sabres fans last year. It was nice to see one happen again, as Doan has seemed to find his game a bit.\n\n\n\nThe Sabres didn’t just sit on their one goal lead, though, as with just under five minutes gone in the period, Josh Norris came down the wing on a rush and ripped a shot past Levi that no one noticed went in right away. But delay aside, it wasn’t a great goal for Levi to give up, though it was an excellent shot by Norris, who now has goals in three straight games, another thing the Sabres will be ecstatic to see continue. \n\n\n\n\nNorris beats Levi with a really nice shot under the bar, 2-0 #LetsGoBuffalo #LetsGoOilers pic.twitter.com/A2t6Ciupmh&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nAfter going up 2-0, the Sabres started to get hemmed a bit. Connor Timmins failed to clear a puck, leading to extended zone pressure for Edmonton, though they wouldn’t let up a lead. With seven minutes to go in the period, they actually had a glorious chance to extend the lead further, as Norris found Helenius all alone in front of Levi, but Levi stood tall to make the save and keep the deficit at two. Minutes later, Levi was tested again and stood tall, this time stopping McLeod all alone in front on a quick one timer. \n\n\n\nUnfortunately for the Sabres, the two goal lead would not hold up heading into the second intermission, as a late Oilers power play saw them able to convert. Despite a great rush off a 2-on-1 with Doan and Krebs, Edmonton took the puck back down, and while an initial pass from McDavid to Draisaitl was deflected by Samuelsson, the puck bounced right back to McDavid, who did not make a mistake on his second opportunity, sliding it right to Draisatil who was able to bury it past Ellis to cut the deficit to 2-1 with under a minute left in the period. \n\n\n\n\nDraisaitl, 2-1 PPG #LetsGoBuffalo #LetsGoOilers pic.twitter.com/et4Pz2ubn7&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nOverall though, the Sabres played yet another solid period, dominating 5v5 minutes, and holding both the shot advantage 20-14 and the xG edge, 1.7 to 1.5. \n\n\n\nThird Period: White Knuckling\n\n\n\nContinuing the trend of the end of the second, this time it was the Sabres lead that would not last long. Just 37-seconds into the period, a shot from the point was stopped by Ellis, but the rebound came to the worst possible person it could come to, finding the stick of Connor McDavid with a wide open net, who of course made no mistake knotting the game at two aside. \n\n\n\n\nMcDavid, 2-2 #LetsGoBuffalo #LetsGoOilers pic.twitter.com/zzNzVopmSR&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nJust three minutes later, it appeared McDavid had given the Oilers the lead, as he stripped Connor Timmins of the puck, creating a breakaway where he came in close, slid the puck past Ellis, but it went off the post, off Ellis’s pad, and Timmins recovered just in time to clear the puck out of the crease to keep the game tied. \n\n\n\n\nTimmins just got abused by McDavid. Luckily, McDavid didnt score #LetsGoBuffalo #LetsGoOilers pic.twitter.com/1tIbciZ4VQ&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nA Sabres power play passed without any real consequence,as the best chance was a Dahlin one-timer that deflected wide, as the game stayed tied at two approaching the halfway mark of the period. \n\n\n\nThe feeling out process continued for both teams for several minutes in the third, with both teams being a bit more cautious, a perspective that makes sense for the Sabres especially given the dodged bullet from the chamber of McDavid. \n\n\n\nThe Sabres dodged another bullet from McDavid, as Timmins couldn’t clear the puck, and the puck found McDavid again, who beat Ellis yet again, but clanked iron as the puck stayed out and the game stayed tied. Of all players to give repeated chances to end you, McDavid is the suboptimal choice. \n\n\n\nThat wouldn’t stop them from giving McDavid an additional chance however. With the clock winding down in the third, the Oilers found themselves with extended zone possession that saw McDavid with way more open space than he normally needs, and a pass across that would have been a sure go-ahead goal in the dying seconds was deflected away by a Sabres defender. Krebs with his normal hustle was able to clear the puck, and the Sabres were able to at least get the game to overtime. \n\n\n\nOvertime\n\n\n\nAgainst Draisaitl, McDavid, and Bouchard, Lindy Ruff opted to start with Dahlin, Power, and McLeod, which worked to the Sabres advantage. McLeod was able to win the draw, giving the Sabres the first possession of overtime, which led to Dahlin getting tripped up by Draisaitl. This would give the Sabres the ultra-pivotal overtime power play. \n\n\n\nDespite a few good chances, the Oilers were able to kill the penalty off, however there would be coinciding minors just seconds after the penalty expired. Norris was able to clear the puck and skate by Bouchard, but Bouchard held Norris on the way to find himself in the box. Somehow, Norris ended up in the box for embellishment on the play, in what felt like a game management call. \n\n\n\nWith 1:30 left in overtime, McDavid cut to the net and while he once again couldn’t score, he was hooked by Power on the way by, giving the Oilers a power play. \n\n\n\nSomehow, yet again, the Sabres survived, killing the final 90 seconds to get the game to a shootout, only the second one the Sabres have found themselves in this season. \n\n\n\nShootout \n\n\n\nThe Sabres could not survive McDavid in the shootout, as he put Ellis in a stick handling blender, pulling it back to beat Ellis over the right shoulder to give the Oilers the 1-0 shootout lead. Tage Thompson shot for the Sabres, and was denied on a poke check from Levi as Thompson tried to dangle. \n\n\n\n\nMcDavid  nasty shootout goal #LetsGoBuffalo #LetsGoOilers pic.twitter.com/O3VrovhtUx&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nEllis was able to rebound on Edmonton’s second opportunity, as Draisaitl tried to dangle by him and sneak it through the pad, but Ellis kept the pad down and kept the deficit 1-0. Unfortunately for the Sabres, Jack Quinn was also denied by Levi, as Quinn tried to go glove side, with Levi taking it away. \n\n\n\nThe game would end on the next shot, as Ryan Nugent-Hopkins skated right wing side, cut back to the middle, and beat Ellis clean, giving the Oilers the 2-0 shootout win, and the 3-2 game win. \n\n\n\n\nNugent-Hopkins shootout goal#LetsGoBuffalo #LetsGoOilers pic.twitter.com/z7lm98m50Y&mdash; Buffalo Hockey Moments (@SabresPlays) December 2, 2026\n\n\n\n\nWrap Up\n\n\n\nThere are multiple reasons the Sabres were not able to come away with a victory, with the predominant reason following a similar script to many games over the past few years: The power play. Although they only had two opportunities, getting a man advantage in overtime should almost always lead to a game win, and the Sabres just could not beat Levi, and did not attack a four-on-three situation like a lot of teams would. They kept everything outside, forcing one-timers to Thompson from the circle and Quinn from the point. There wasn’t much traffic in front and Levi was able to see every shot clean. \n\n\n\nThere were, however, some positives for the Sabres, which came in the form of the middle six group. Norris stayed hot, scoring a goal in three straight games, and the Sabres best line by far was the third line of Zucker-McLeod-Doan, who each had an xG share over 80%, and carrying an xG share of 94.3% as a line at 5v5. While all three of those players have struggled this season, they played a really nice game together, and can hopefully continue that going forward. \n\n\n\nWhat’s next?\n\n\n\nThe Sabres continue their west coast trip, as they will take on the Calgary Flames (12-15-2) on Thursday, Dec 3 at 8 pm. \n\n\n\n\nNHL Game Score Impact Card for Buffalo Sabres on 2026-12-01: pic.twitter.com/hMuzI65IFx&mdash; HockeyStatCards (@hockeystatcards) December 2, 2026",
-      "source": "Die By The Blade",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-02T04:17:00.000Z",
-      "link": "https://www.diebytheblade.com/sabres-fall-to-levi-oilers-in-shootout-3-2/"
-    },
-    {
-      "id": "die-by-the-blade::https://www.diebytheblade.com/game-27-preview-open-thread-sabres-at-oilers/",
-      "team": "sabres",
-      "title": "Game #27 Preview & Open Thread: Sabres at Oilers",
-      "summary": "Buffalo opens its Western road trip against the Pacific-leading Oilers\n\n\n\nBuffalo Sabres (11-11-4) at Edmonton Oilers (18-7-4)\n\n\n\nPuck Drop: 8:00 p.m. ET | Rogers Place, EdmontonTV: MSGRadio: WGR 550\n\n\n\nBuffalo begins a four-game Western road trip tonight against one of the NHL’s most dangerous teams. The Sabres enter at 11-11-4 after a 6-3 loss to Pittsburgh, while Edmonton leads the Pacific Division at 18-7-4. Buffalo swept the Oilers last season, and this trip comes at another point where the Sabres could use a momentum swing.\n\n\n\nKnow Your Opponent\n\n\n\nThe usual suspects lead Edmonton.\n\n\n\nConnor McDavid: 62 pointsLeon Draisaitl: 50 points, 25 goalsEvan Bouchard: 45 points\n\n\n\nThe Oilers snapped a five-game winless streak Saturday with a dramatic 3-2 overtime victory over Seattle. Buffalo’s biggest challenge is obvious: limit Edmonton’s transition game and don’t give McDavid and Draisaitl extra opportunities.\n\n\n\nWhat to Watch\n\n\n\n1. Slow Down McDavid\n\n\n\nMcDavid has 62 points in 29 games and can turn one neutral-zone mistake into a scoring chance instantly. Buffalo needs to keep numbers behind the puck and force Edmonton to attack through traffic rather than allowing odd-man rushes. Hold him to a point or two, and you have a good chance to win the game.\n\n\n\n2. Devon Levi Faces Buffalo\n\n\n\nFormer Sabres goalie Devon Levi is confirmed to start for Edmonton. Levi is 11-4-0 this season and will face Buffalo for the first time since being traded to the Oilers in July. It seems like only yesterday Levi was proclaimed the savior of the Sabres, but for many reasons, that didn’t happen. Buffalo knows Levi well. Levi knows Buffalo’s shooters just as well. That should make this one interesting.\n\n\n\n3. Helenius Returns\n\n\n\nKonsta Helenius is back after missing more than a month with an upper-body injury. He is expected to skate with Josh Norris and Jack Quinn. With Noah Östlund and Zach Benson unavailable, Buffalo could use Helenius’ playmaking immediately. It has been a slow start for him, but maybe Quinn can lend some of his magic to help Helenius get going.\n\n\n\n4. Dahlin Needs Another Big Night\n\n\n\nRasmus Dahlin enters on a three-game point streak and has been driving play recently. He’ll be heavily involved against Edmonton’s top players while also trying to create offense against a team that can punish mistakes quickly. Another good game from him will increase the win probability. It will be interesting who gets the majority of the McDavid matchup; it’s hard to shut him down completely, but he has to be slowed down.\n\n\n\nProjected Lineups\n\n\n\nBuffalo Sabres\n\n\n\nForwards\n\n\n\nPeyton Krebs – Jiri Kulich – Tage ThompsonKonsta Helenius – Josh Norris – Jack QuinnJason Zucker – Ryan McLeod – Josh DoanBeck Malenstyn – Sam Carrick – Justin Danforth\n\n\n\nDefense\n\n\n\nMattias Samuelsson – Rasmus DahlinOwen Power – Conor TimminsOlen Zellweger – Zach Metsa\n\n\n\nExpected Starter: Colten Ellis\n\n\n\nEdmonton Oilers\n\n\n\nForwards\n\n\n\nLeon Draisaitl – Connor McDavid – Vasily PodkolzinKasperi Kapanen – Ryan Nugent-Hopkins – Isaac HowardAlex Formenton – Jason Dickinson – Mathieu JosephTrent Frederic – Owen Michaels – Max Jones\n\n\n\nDefense\n\n\n\nMattias Ekholm – Evan BouchardConnor Murphy – Ryan SheaTy Emberson – Shakir Mukhamadullin\n\n\n\nConfirmed Starter: Devon Levi\n\n\n\nFinal Thoughts\n\n\n\nThis is a difficult way to start a road trip, but it’s also a good measuring-stick game. Buffalo can’t turn this into a track meet. Stay out of the box. Limit McDavid in transition. Make Levi work. Get Helenius involved early and let Dahlin control possession. The Sabres swept Edmonton last season. Starting this trip with another win at Rogers Place would be a very good way to change the mood around Buffalo.",
-      "source": "Die By The Blade",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-01T22:03:20.000Z",
-      "link": "https://www.diebytheblade.com/game-27-preview-open-thread-sabres-at-oilers/"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/zach-benson-passes-testing-ready-to-join-sabres-after-injury/",
       "team": "sabres",
       "title": "Zach Benson passes testing, ready to join Sabres after injury",
@@ -1177,17 +1100,6 @@
       "link": "https://www.cbssports.com/soccer/news/juan-carlos-amoros-leaves-gotham-2026/"
     },
     {
-      "id": "die-by-the-blade::https://www.diebytheblade.com/sabres-fan-survey-trade-targets-results-november-2026/",
-      "team": "sabres",
-      "title": "Sabres Fan Survey- Trade Targets | Results",
-      "summary": "I always like reading the comments on my PuckGm rosters because they can humble you when you think you have a great idea. While I’m sure it was mostly Sabres fans answering this survey, the wide range of comments and results show how everyone had their own opinions and values for each player.\n\n\n\nThe purpose of this was to see how fans would react if Kekalainen traded for some of the players on various trade boards. Kekalainen has made moves so the team’s future wouldn’t be handcuffed, which is why I stuck to players mostly with term. I also used assets that insiders reported have been rumored to be used in other trades. The fans from the other teams would probably want more for their players, but it is hard for both sides to make a “fair” deal that both fandoms would agree on. I also tried to stick to the Sabres team needs: a top 6 center, a two-way goal scorer, players with grit or jam, and defensive defensemen.\n\n\n\n\n\n\n\nFor question #1, I showed the big-name targets that could be traded for. I was not surprised that Konecny was the leader, but I thought Barzal would be the clear #2. Konecny would provide a scoring winger with jam that made the Canadian Four Nations team a couple of years ago. Barzal would be the top-six center who can help drive offense. Both are locked in for the next few years on reasonable contracts that fit into the existing core. \n\n\n\nElias Pettersson has been talked about for a while as a potential trade target, but his contract and decline in play are big red flags. Even if he could be a consistent 70-point two-way center, the $11.6 million cap hit is hard to swallow and would require moving other players off the roster to fit under the cap. Vancouver doesn’t seem willing to retain any number of the cap hit, or I think he would be traded. \n\n\n\n\n\n\n\nWith question #2, it was a mixture of guys that would play in the middle 6. O’Reilly, Rakell, and Rust are the vets to help replace Tuch, while Frost, and Tippett to fit with these core players. Rakell and Rust have another year on their contracts; Tippett has 5, while Frost and O’Reilly are UFAs at the end of the year. The cap hits range from $4.3 million to $6.2 million, and moving on from Norris this season would actually save the Sabres cap dollars. \n\n\n\nO’Reilly is the least likely to happen, given how he exited several years ago, and Nashville is playing well now, but he and Frost could help the center problem. The Flames, Penguins, and Flyers seem locked into being sellers, with the Penguins and Flames looking for a more future-oriented package, while the Flyers might be looking for a hockey trade, as, like the Sabres, they want to show that last year wasn’t a fluke. \n\n\n\nRust and Rakell will give you positive 5-on-5 play with some grit, but Tippett is a wild card based on his toolkit: big, fast, and a great shot. He is also very inconsistent and not good on the defensive side, so I can see him in Ruff’s doghouse if you are not playing with smarter two-way players. This group has the highest probability of being acquired.\n\n\n\n\n\n\n\nQuestion #3: Are all depth pieces that have size and grit, or a goalie with experience. Hartman could be a cap casualty if the Wild go big game hunting again. He has some nice playoff experience, has shown he can play up and down the lineup, and will be a fan favorite with his physical play. Binnington is interesting because he is almost washed up and has lost the starting job in St. Louis, but has played outstanding in front of great Team Canada in the Four Nations and Olympics. The high-end play is there in pressure situations, and he is in a contract year, but the Sabres’ defense is far from Team Canada’s, which isn’t an ideal situation for Binnington to succeed in. \n\n\n\nVoronkov has fallen out of favor in Columbus, and like Tippett, he has a nice toolkit when it is being used. Unlike the others, he is a RFA at the end of the year, but he could be no good if it doesn’t work out. He was drafted by Kekalainen, if that means anything. Old friend and fan-favorite whipping boy Ramus Ristolainen found his defensive game while playing for Tortorella, but he’s also been very injury-prone over the past couple of years. It would basically be like the Logan Stanley addition last year.\n\n\n\n\n\n\n\nFor this last question, I focused on some defensive defensemen; this might be easier to fix than the goaltending woes. Whitecloud is what Ruff thinks Timmins is, plus he signed for next year and has a lot of playoff experience with Vegas. The problem is the Flames seem to really like what Whitecloud brings, so it would take a lot to move him. OEL is having a down year with the rest of the Leafs, and they might want to shake things up while also getting out of his contract for next year. I think the package I proposed is too much for him, but that might be the in-division price. \n\n\n\nNow Pelech is the perfect add, except that he is left-handed. He has been one of the best defensive defensemen over the past several years, is big, skates well, and has two more years on his contract. The problem is the Sabres best 5 defensemen are also lefties, and the Islanders are in the playoff hunt, so they probably won’t trade him. It is a dream, but fixing the team’s defense is probably easier than fixing the goalies at this point.\n\n\n\nJarmo Kekäläinen made some nice moves in the offseason, but the team has underperformed so far and has lost the momentum they built from last year. After losing out on some high-profile trade targets, maybe a less publicized move is the way to go. I do think they want long-term success, so he will definitely not sell the farm for a player. This will also go into the debate on what makes a better team: a few high-end stars or good depth?",
-      "source": "Die By The Blade",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-29T13:51:30.000Z",
-      "link": "https://www.diebytheblade.com/sabres-fan-survey-trade-targets-results-november-2026/"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-coach-lindy-ruff-stops-practice-tears-into-team-konsta-helenius-zach-benson-close-to-playing/",
       "team": "sabres",
       "title": "Sabres coach Lindy Ruff stops practice, tears into team; Konsta Helenius, Zach Benson close to playing",
@@ -1221,17 +1133,6 @@
       "link": "https://www.buffalohockeybeat.com/after-summer-on-shelf-surgery-sabres-jason-zucker-trying-to-find-game-lots-of-frustration/"
     },
     {
-      "id": "die-by-the-blade::https://www.diebytheblade.com/dead-like-disco-sabres-lose-to-pens-6-3/",
-      "team": "sabres",
-      "title": "Dead Like Disco, Sabres Lose to Pens, 6-3",
-      "summary": "Baffling Buffalo Fall to Another Cellar Dweller\n\n\n\nNo Zach Benson? No Noah Östlund? That wasn’t the problem. On Disco Night at KeyBank Center, an overconfident Sabres squad played sloppy defense and got subpar goaltending against the last-place Penguins. Buffalo once again managed to lose to a team sitting below them in the standings. It’s becoming a frustratingly familiar story, and quite frankly, it’s maddening.\n\n\n\n\n\n\n\n\n\nScore: Buffalo Sabres 3-6 Pittsburgh PenguinsShots: BUF 23-29 PIT\n\n\n\nBuffalo Sabres Goals: Kulich 6th ( Dahlin, Doan) Dahlin 6th PPG (Quinn, Thompson) Norris 6th (Samuelsson, McLeod) Pittsburgh Penguins Goals: Kindel 5th (unassisted) Kris Letang 2nd (Malkin, Kindel) McGroarty 1st (Koivunen, Korczak)  Lizotte 1st (Karlsson, Dewar) Koivunen 3rd (McGroarty) Malkin 8th EN (Carlile)\n\n\n\nEven 1: Early and Late Goals\n\n\n\nThe Sabres wasted little time getting on the scoreboard again, as Jiri Kulich continues to score at a torrid pace. Just 31 seconds into the game, Kulich finished off a beautiful give-and-go with Rasmus Dahlin, backhanding the return pass from the Sabres captain past Pittsburgh goalie Sergei Murashov to give Buffalo an early 1-0 lead. Josh Doan picked up the secondary assist on the play.\n\n\n\nKulich has been red-hot lately, scoring four goals and adding two assists for six points over his last five games. He’s quickly becoming a major offensive weapon for Buffalo.\n\n\n\nAfter a good-looking but unsuccessful power play, the Sabres got a little sloppy in their own zone, allowing the Penguins to tie things up. Buffalo relied too heavily on stick checks and not enough on physical play to disrupt Pittsburgh’s attack. Ben Kindel scored his fifth goal of the season, beating a stretched out Ukko-Pekka Luukkonen on a wild swing.\n\n\n\nBuffalo quickly responded on its second power-play opportunity. Rasmus Dahlin just got his stick on the puck as he skated hard to the net, deflecting a perfect Jack Quinn pass to put the Sabres back in front. Quinn entered the zone with the afterburners on, took a pass from Tage Thompson, and fed Dahlin for the tip-in. It was a huge response from the home team, reclaiming the lead in a hurry.\n\n\n\nIn true Buffalo fashion, the Sabres surrendered a late-period goal to 39-year-old Kris Letang, putting a damper on what had been a pretty good opening frame. Letang’s 40-foot knuckleball shot found its way through traffic and eluded Ukko-Pekka Luukkonen. Although UPL appeared to track the puck well, it somehow found the top corner on the blocker side.\n\n\n\nAfter 20 minutes of play, Buffalo held just an 8-6 advantage in shots on goal, but that late equalizer certainly took some of the shine off the period. Jack Quinn had himself an excellent opening frame.\n\n\n\n\n\n\n\nMinus 1: Building Collapse\n\n\n\nThe Sabres suddenly found themselves down a goal just 30 seconds into the second period. Things then went from bad to worse less than three minutes later when Pittsburgh made it 4-2, prompting head coach Lindy Ruff to pull Ukko-Pekka Luukkonen.\n\n\n\nRutger McGroarty and Blake Lizotte both scored their first goals of the season in rapid succession. Pittsburgh was outshooting Buffalo 8-1 at that point, as the Sabres were playing sloppy, puck-watching hockey.\n\n\n\nLuukkonen certainly wasn’t at his best, but the defensive breakdowns in front of him were just as damaging. Alex Lyon came in to replace UPL as Ruff looked to shake things up and get his team back on track.\n\n\n\nBuffalo had its third power play of the game midway through the period but couldn’t capitalize, with Josh Doan generating the best scoring opportunity. The Penguins entered this contest 10 points behind the Sabres in the standings, and frustration was beginning to build among the home crowd as fans watched their team struggle to regain control of the game.\n\n\n\nJosh Norris finally gave the Buffalo faithful something to cheer about, however, scoring his sixth goal of the season. Mattias Samuelsson’s shot sailed wide but caromed off the end boards right to Norris, who quickly stuffed it past a surprised Murashov to bring the Sabres back within striking distance.\n\n\n\nBuffalo regained some momentum, but the team wasn’t generating the odd-man rushes or gaining the offensive zone with the same effectiveness it showed in the first period. Pittsburgh was doing a much better job clogging the neutral zone and limiting the Sabres’ opportunities.\n\n\n\nThe Penguins struck again late in the period, though, as a sleepy Buffalo team surrendered yet another late, disheartening goal. Lyon turned the puck over behind his own net but managed to get back into position. Unfortunately, he never really got set before Ville Koivunen beat him with a shot the Sabres netminder would undoubtedly like to have back.\n\n\n\n\n\n\n\nMinus 2: Nothing Doing\n\n\n\nThe third period opened with a back-and-forth pace, but neither team generated many quality scoring chances. This was the lull that the Penguins wanted. Pittsburgh eventually built some momentum and managed to keep the Sabres hemmed in their own zone on several occasions. Meanwhile, precious seconds continued to tick off the clock with Buffalo offering little in the way of an offensive threat.\n\n\n\nMuch of the period was uninspiring from our hometown boys. They needed just two goals to tie a game that had already seen plenty of scoring, but we never saw the urgency or intensity necessary to make a serious push for the comeback.\n\n\n\nThe Penguins had lost five straight games in regulation coming into tonight, but apparently Buffalo has become the cure-all for teams dwelling near the bottom of the standings. The Sabres simply aren’t playing well enough to take anyone lightly, and tonight’s effort was another disappointing reminder. Sure, they were missing some offensive firepower, but it was their defensive play that ultimately doomed them. You can’t expect to win many games when you make life this easy for the opposition.\n\n\n\nEvgeni Malkin put the final nail in the coffin, scoring an empty-net goal with roughly two minutes remaining to make it 6-3. The Sabres never threatened to make things interesting again. Buffalo falls to a dismal 5-7-0 at home this season. That simply isn’t good enough. The continued struggles at KeyBank Center are becoming increasingly difficult to stomach.\n\n\n\nFinal Thoughts:\n\n\n\nBuffalo sports fans have had plenty to be thankful for over the past few days. The Sabres delivered a convincing 5-1 victory over the Rangers on Wednesday night, followed by the Bills’ nail-biting 13-10 Thanksgiving win over their longtime nemesis, the Kansas City Chiefs. Needless to say, fans and players alike had plenty of reasons to feel good about themselves. Unfortunately, the Penguins came to town and put a damper on all the fun, handing Buffalo another embarrassing loss on home ice. The defensive breakdowns quickly erased the early energy and excitement the Sabres brought to the game, and it never returned.\n\n\n\nThe Sabres are off for a few days before heading out on their four-game West Coast road trip with a matchup against the Edmonton Oilers. The game is scheduled for 8:00 p.m. on Tuesday, December 1st. Edmonton superstar Connor McDavid is putting up absolutely insane numbers, reminiscent of the legendary Wayne Gretzky. Buffalo will have its hands full trying to contain him.\n\n\n\nThere is also a good chance the Sabres could find themselves facing an old friend in net. Former Buffalo goaltender Devon Levi could get the nod for Edmonton, adding another interesting storyline to this matchup.\n\n\n\nPhoto Credit: Sabres.com",
-      "source": "Die By The Blade",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-28T04:08:13.000Z",
-      "link": "https://www.diebytheblade.com/dead-like-disco-sabres-lose-to-pens-6-3/"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-recall-forward-from-rochester-2/",
       "team": "sabres",
       "title": "Sabres recall forward from Rochester",
@@ -1243,17 +1144,6 @@
       "link": "https://www.buffalohockeybeat.com/sabres-recall-forward-from-rochester-2/"
     },
     {
-      "id": "die-by-the-blade::https://www.diebytheblade.com/game-26-preview-open-thread-sabres-vs-penguins/",
-      "team": "sabres",
-      "title": "Game #26 Preview & Open Thread: Sabres vs Penguins",
-      "summary": "Depleted Buffalo will need to dig deep this afternoon\n\n\n\nBuffalo Sabres (11-10-4) vs Pittsburgh Penguins (7-15-2)\n\n\n\nPuck Drop: 8:00 pm ET | KeyBank Center, Buffalo, NY\n\n\n\nTV: TNT, TruTV, HBO Max\n\n\n\nRadio: WGR 550, Sirius XM (app)\n\n\n\nKnow Your Opponent\n\n\n\nPittsburgh Penguins\n\n\n\nRecord: 7-15-2 | 16 PTS \n\n\n\nLast Game: 6-3 defeat against Calgary Flames\n\n\n\nDivision Ranking: Metropolitan 8th\n\n\n\nPP: 24th, 20.3% (14/69) [Sabres: 30th, 16.3% (13/80)]\n\n\n\nPK: 7th, 82.5% (52/63) [Sabres: 24th, 73.3% (63/86)]\n\n\n\nSeason Series: First meeting of the season, 1-2-0 last season\n\n\n\nWhat to Watch\n\n\n\n1. Who are we without Benson?\n\n\n\nLindy Ruff announced today that Zach Benson and Noah Östlund are out for tonight’s game – Benson has a short term upper body injury while Östlund was hurt blocking a shot in the win over the Rangers.  \n\n\n\nBenson has been a key play driver for the Sabres and this will be his first missed game this season. When most of the offense has struggled, Benny has been the one constant in creating scoring chances, no matter who his linemates have been. Now that the Sabres are starting to get more consistent, we hope the rest of his teammates can cover for him tonight.\n\n\n\n2. Learning how to win again\n\n\n\nThe Sabres are finally getting the combination of good goaltending, team defense and solid offense. They have put together four good games now, and were it not for a poor third period at the Panthers, they would be looking at a 4-0-0 record in their last few games. \n\n\n\nUkko-Pekka Luukkonen is now 5-1-1 in his last seven games and finally looks like he’s putting it together, the Sabres are just going to ride him for now while he’s hot. \n\n\n\n3. A wily old foe\n\n\n\nThe Pens are going through a transition now as their roster is ageing out, with seven players on the roster over the age of 30, with four of their top five point getters all in that group – Evgeni Malkin, Erik Karlsson, Rickard Rakell and Sidney Crosby. However, the fifth is 29-year-old Tommy Novak, which should be worrying for the Pens. \n\n\n\nThey do have some young un’s coming through but it’s taking time. The Pens despite their decline tend to match up well against the Sabres, with Buffalo only 5-4-1in their last ten against Pittsburgh.\n\n\n\n\n\nBuffalo Sabres \n\n\n\nForwards \n\n\n\nJosh Doan – Jiri Kulich – Tage ThompsonJason Zucker – Ryan McLeod – Jack QuinnPeyton Krebs – Josh NorrisBeck Malenstyn – Sam Carrick – Justin Danforth\n\n\n\nDefense\n\n\n\nMattias Samuelsson – Rasmus DahlinOwen Power – Conor TimminsOlen Zellweger – Louis CrevierZach Metsa\n\n\n\nGoaltenders \n\n\n\nUkko-Pekka Luukkonen (projected starter), Alex Lyon, Colten Ellis\n\n\n\nPittsburgh Penguins\n\n\n\nForwards \n\n\n\nEvgeni Malkin – Sidney Crosby – Rickard RakellTommy Novak – Ben Kindel – Avery HayesRutger McGroarty – Hendrix Lapierre – Ville KoivunenConnor Dewar – Blake Lizotte – Atley Calvert\n\n\n\nDefense\n\n\n\nKaedan Korczak – Erik KarlssonSamuel Girard – Trevor van RiemsdykDeclan Carlile – Kris Letang\n\n\n\nGoaltenders \n\n\n\nSergei Murashov (confirmed starter), Arturs Silovs",
-      "source": "Die By The Blade",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T20:19:31.000Z",
-      "link": "https://www.diebytheblade.com/game-26-preview-open-thread-sabres-vs-penguins/"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-lose-zach-benson-noah-ostlund-to-injuries-buffalo-could-make-recall/",
       "team": "sabres",
       "title": "Sabres lose Zach Benson, Noah Ostlund to injuries; Buffalo could make recall",
@@ -1263,17 +1153,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-27T17:43:30.000Z",
       "link": "https://www.buffalohockeybeat.com/sabres-lose-zach-benson-noah-ostlund-to-injuries-buffalo-could-make-recall/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267541-defense-is-not-getting-enough-credit/",
-      "team": "bills",
-      "title": "Defense is not getting enough credit",
-      "summary": "The defense is not a mirage anymore, they are a legit unit. Plus special teams.  When you have those two units doing well that will pay huge dividends in the playoffs.  Yes the offense needs some work on the passing game for sure, but the D and ST are playing lights out will give the Bills a chance to win every game.  New England had a lot of these characteristics in the Brady era.  There were many games they won 19-16, 13-10, etc..",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-27T14:13:01.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267541-defense-is-not-getting-enough-credit/"
     },
     {
       "id": "cbs-nhl::https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/",
@@ -1298,26 +1177,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/267464-whats-the-story-with-skyler-bell/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266602-49ers-sign-brandin-cooks-to-practice-squad/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267081-the-colemanworthy-trade-worked-out/",
       "team": "bills",
-      "title": "49ers Sign Brandin Cooks to Practice Squad",
-      "summary": "Was kinda surprised to see this as I figured if Cooks wanted to sign on with a Practice Squad, he'd have been signed to someone's by now - likely ours.\n\n\n\n\t \n\n\n\n\tBut I'm guessing in the wording of \"initially to get up to speed for games\" implies it's just a temporary thing and they'll be bringing him up soon.",
+      "title": "The Coleman/Worthy trade worked out",
+      "summary": "Sometimes, you need time to evaluate a trade.\n\n\n\n\t \n\n\n\n\tColeman is emerging as a legit starter, and DeWayne Carter is turning into a very good player for us.  Meanwhile, I see KC fans calling Worthy a bust.\n\n\n\n\t \n\n\n\n\tAfter all of the hyperventilating about that trade nationally, it's really vindication for Beane how things are playing out.",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-09-22T22:09:15.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/266602-49ers-sign-brandin-cooks-to-practice-squad/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266019-sean-mcdermott-the-stalking-your-ex-thread/",
-      "team": "bills",
-      "title": "Sean McDermott: The stalking your ex thread",
-      "summary": "A futile attempt to keep all the McDermott stuff in one place",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-08-07T21:23:50.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/266019-sean-mcdermott-the-stalking-your-ex-thread/"
+      "publishedAt": "2026-10-26T03:06:59.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267081-the-colemanworthy-trade-worked-out/"
     }
   ]
 }
