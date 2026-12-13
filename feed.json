@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:45:20.057Z",
+  "generatedAt": "2026-12-13T02:36:40.306Z",
   "sources": [
     {
       "id": "bills-official",
@@ -61,8 +61,8 @@
       "id": "buffalo-hockey-beat",
       "label": "Buffalo Hockey Beat",
       "team": "sabres",
-      "itemCount": 0,
-      "error": "HTTP 403"
+      "itemCount": 10,
+      "error": null
     },
     {
       "id": "sportsnet-nhl",
@@ -82,7 +82,7 @@
       "id": "espn-nhl-general",
       "label": "ESPN NHL",
       "team": "sabres",
-      "itemCount": 2,
+      "itemCount": 0,
       "error": null
     },
     {
@@ -110,14 +110,14 @@
       "id": "espn-soccer-usmnt",
       "label": "ESPN Soccer",
       "team": "usmnt",
-      "itemCount": 3,
+      "itemCount": 0,
       "error": null
     },
     {
       "id": "cbs-soccer-usmnt",
       "label": "CBS Sports",
       "team": "usmnt",
-      "itemCount": 6,
+      "itemCount": 4,
       "error": null
     },
     {
@@ -152,8 +152,8 @@
     {
       "team": "sabres",
       "state": "final",
-      "headline": "Final · L 1-3",
-      "detail": "vs EDM"
+      "headline": "Final · W 3-2",
+      "detail": "vs ANA"
     },
     {
       "team": "bandits",
@@ -176,37 +176,180 @@
   ],
   "stories": [
     {
-      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50754657/cavan-sullivan-usa-soccer-man-city-rayan-cherki",
-      "team": "usmnt",
-      "title": "U.S. prodigy Sullivan 'blown away' by Man City star Cherki's endorsement",
-      "summary": "U.S. men's national team attacker Cavan Sullivan said getting his goal celebration noticed by Manchester City's Rayan Cherki \"sort of blew my mind.\"",
-      "source": "ESPN Soccer",
-      "sourceType": "league",
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/147498/buffalo-bills-and-new-england-patriots-lbs-fined-for-week-13-play",
+      "team": "bills",
+      "title": "Buffalo Bills and New England Patriots LBs fined for Week 13 play",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-12T09:06:56.000Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50754657/cavan-sullivan-usa-soccer-man-city-rayan-cherki"
+      "publishedAt": "2026-12-13T00:45:57.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-news/147498/buffalo-bills-and-new-england-patriots-lbs-fined-for-week-13-play"
     },
     {
-      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50752467/usmnt-leeds-brenden-aaronson-3-months-foot-surgery",
-      "team": "usmnt",
-      "title": "USMNT's Brenden Aaronson out for 3 months after foot surgery",
-      "summary": "United States midfielder Brenden Aaronson has had foot surgery, Leeds coach Daniel Farke said Friday, and will miss three months of Premier League games.",
-      "source": "ESPN Soccer",
-      "sourceType": "league",
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/147336/bills-news-previewing-the-packers",
+      "team": "bills",
+      "title": "Bills news: Previewing the Packers",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-12T09:06:56.000Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50752467/usmnt-leeds-brenden-aaronson-3-months-foot-surgery"
+      "publishedAt": "2026-12-13T00:44:53.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-news/147336/bills-news-previewing-the-packers"
     },
     {
-      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50751964/mauricio-pochettino-man-united-dinner-meeting",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267770-bills-are-4-0-in-primetime/",
+      "team": "bills",
+      "title": "Bills are 4-0 in Primetime",
+      "summary": "and Allen has played reasonably well in those games minus the Chiefs game due to weather\n\n\n\n\t \n\n\n\n\tEvery single one of those teams have a winning record too…Lions 9 wins, Vikings 10 wins, Rams 7 wins, Chiefs 9 wins\n\n\n\n\t \n\n\n\n\tRecord aside, I have a much better feeling about this game than last week. The Packers can’t run nor stop the run, that rarely bodes well against a balanced team like the Bills\n\n\n\n\t \n\n\n\n\tDefensively, if there’s no busted coverages like last week…I see no reason why it shouldn’t be 5-0 by midnight",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-13T00:43:27.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267770-bills-are-4-0-in-primetime/"
+    },
+    {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-noah-ostlund-progressing-from-injury-could-start-skating-soon-glut-of-centers-made-ryan-mcleod-expendable/",
+      "team": "sabres",
+      "title": "Sabres’ Noah Ostlund progressing from injury, could start skating soon; Glut of centers made Ryan McLeod expendable",
+      "summary": "BUFFALO – If he keeps progressing, Sabres center Noah Ostlund, who has missed the last six games with a lower-body injury, can start skating again late next week or the week after, coach Lindy Ruff said.\nEven without Ostlund’s services, the Sabres have so many centers they felt comfortable trading the struggling Ryan McLeod to the New York Rangers in exchange for defenseman Braden Schneider.\n“I’ve never had a situation like this when ... Read the full article \nThe post Sabres’ Noah Ostlund progressing from injury, could start skating soon; Glut of centers made Ryan McLeod expendable first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T23:41:13.000Z",
+      "link": "https://www.buffalohockeybeat.com/sabres-noah-ostlund-progressing-from-injury-could-start-skating-soon-glut-of-centers-made-ryan-mcleod-expendable/"
+    },
+    {
+      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/steve-cherundolo-balances-dual-roles-usmnt-jamaica-friendly-2028-olympics/",
       "team": "usmnt",
-      "title": "Poch warns injured United player: Miss a meeting, buy me dinner",
-      "summary": "Mauricio Pochettino has playfully warned one of his injured Manchester United players that he will have to buy him dinner if he misses another team meeting.",
-      "source": "ESPN Soccer",
+      "title": "Steve Cherundolo balances dual roles as USMNT aims to use Jamaica friendly to build toward 2028 Olympics",
+      "summary": "The USMNT's roster for Sunday features plenty of young players earning their first opportunities",
+      "source": "CBS Sports",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-12T09:06:56.000Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50751964/mauricio-pochettino-man-united-dinner-meeting"
+      "publishedAt": "2026-12-12T22:00:23.000Z",
+      "link": "https://www.cbssports.com/soccer/news/steve-cherundolo-balances-dual-roles-usmnt-jamaica-friendly-2028-olympics/"
+    },
+    {
+      "id": "espn-bills::50718091",
+      "team": "bills",
+      "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+      "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+      "source": "ESPN · Anthony Gharib",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T20:47:26Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
+    },
+    {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/in-acquiring-braden-schneider-in-trade-sabres-addressed-their-biggest-need/",
+      "team": "sabres",
+      "title": "In acquiring Braden Schneider in trade, Sabres addressed their biggest need",
+      "summary": "BUFFALO – Long before the New York Rangers traded him to the Sabres, Braden Schneider knew he could be moved. In the offseason, the defenseman received only a one-year contract. On the ice, he could feel things weren’t working well.\n“(A) one-year deal is when you kind of know it’s a do-or-stay kind of thing,” Schneider said following this morning’s pregame skate in KeyBank Center. “… It was one of those things that it ... Read the full article \nThe post In acquiring Braden Schneider in trade, Sabres addressed their biggest need first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T19:58:54.000Z",
+      "link": "https://www.buffalohockeybeat.com/in-acquiring-braden-schneider-in-trade-sabres-addressed-their-biggest-need/"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147486/is-joshua-palmer-the-missing-piece-of-the-buffalo-bills-offense",
+      "team": "bills",
+      "title": "Is Joshua Palmer the missing piece of the Buffalo Bills offense?",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T19:30:58.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147486/is-joshua-palmer-the-missing-piece-of-the-buffalo-bills-offense"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267764-eagles-cut-aj-epenesa/",
+      "team": "bills",
+      "title": "Eagles cut AJ Epenesa",
+      "summary": "",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T19:16:02.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267764-eagles-cut-aj-epenesa/"
+    },
+    {
+      "id": "stars-and-stripes::https://www.starsandstripesfc.com/social-video-twitter/47493/usa-soccercast-episode-207-womens-world-cup-draw-reactions",
+      "team": "usmnt",
+      "title": "USA Soccercast, Episode 207: Women’s World Cup Draw reactions!",
+      "summary": "",
+      "source": "Stars and Stripes FC",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T16:29:02.000Z",
+      "link": "https://www.starsandstripesfc.com/social-video-twitter/47493/usa-soccercast-episode-207-womens-world-cup-draw-reactions"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147426/5-buffalo-bills-to-watch-at-the-green-bay-packers",
+      "team": "bills",
+      "title": "5 Buffalo Bills to watch at the Green Bay Packers",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T14:42:01.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147426/5-buffalo-bills-to-watch-at-the-green-bay-packers"
+    },
+    {
+      "id": "espn-bills::50744251",
+      "team": "bills",
+      "title": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
+      "summary": "Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of championship disappointment.",
+      "source": "ESPN · Mike Kaye",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T12:49:04Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers"
+    },
+    {
+      "id": "espn-sabres::50753750",
+      "team": "sabres",
+      "title": "NHL Tonight: Devils-Bruins, Oilers-Senators, Capitals-Avs highlight massive Saturday slate",
+      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "source": "ESPN · ESPN staff",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T12:24:53Z",
+      "link": "https://www.espn.com/nhl/story/_/id/50753750/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
+      "id": "espn-bills::50753798",
+      "team": "bills",
+      "title": "How fans handle Super Bowl losses",
+      "summary": "Here's how fans from the Bengals, Vikings, Panthers, Bills and Falcons handle rooting for a franchise without a Super Bowl win.",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T11:52:10Z",
+      "link": "https://www.espn.com/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses"
+    },
+    {
+      "id": "espn-bills::50742447",
+      "team": "bills",
+      "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+      "summary": "Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
+      "source": "ESPN · Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T11:40:38Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026"
+    },
+    {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/ryan-mcleods-struggles-made-trade-by-sabres-inevitable/",
+      "team": "sabres",
+      "title": "Ryan McLeod’s struggles made trade by Sabres inevitable",
+      "summary": "BUFFALO – Centers are a precious commodity in the NHL, and in Ryan McLeod, the Sabres traded a speedy, two-way pivot coming off a career-high point total.\nLess than 18 months ago, McLeod signed a four-year, $20 million contract extension following a breakout 20-goal, 53-point campaign in 2024-25.\nLast season, he recorded 40 assists and 54 points, numbers that ranked fourth and third, respectively, on the Sabres. His plus-25 rating ranked third. He scored an ... Read the full article \nThe post Ryan McLeod’s struggles made trade by Sabres inevitable first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-12T05:33:06.000Z",
+      "link": "https://www.buffalohockeybeat.com/ryan-mcleods-struggles-made-trade-by-sabres-inevitable/"
     },
     {
       "id": "espn-sabres::50757009",
@@ -242,39 +385,6 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-injuries/147437/buffalo-bills-to-be-without-greg-rousseau-for-game-vs-green-bay-packers"
     },
     {
-      "id": "espn-nhl-general::https://www.espn.com/nhl/story/_/id/50751445/connor-mcdavid-joins-lemieux-gretzky-rare-scoring-record",
-      "team": "sabres",
-      "title": "McDavid joins Lemieux-Gretzky club, relishes rare win in Buffalo",
-      "summary": "Connor McDavid is the first player with at least 20 goals and 50 assists within his team's first 35 games of a season since 1995-96, joining a club that includes only Mario Lemieux and Wayne Gretzky.",
-      "source": "ESPN NHL",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-12T01:46:29.000Z",
-      "link": "https://www.espn.com/nhl/story/_/id/50751445/connor-mcdavid-joins-lemieux-gretzky-rare-scoring-record"
-    },
-    {
-      "id": "espn-nhl-general::https://www.espn.com/nhl/story/_/id/50748500/sabres-rangers-trade-braden-schneider-ryan-mcleod",
-      "team": "sabres",
-      "title": "Rangers acquire McLeod, ship Schneider to Sabres",
-      "summary": "The Rangers acquired center Ryan McLeod from Buffalo, which got back defenseman Braden Schneider in return.",
-      "source": "ESPN NHL",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-12T01:46:29.000Z",
-      "link": "https://www.espn.com/nhl/story/_/id/50748500/sabres-rangers-trade-braden-schneider-ryan-mcleod"
-    },
-    {
-      "id": "espn-bills::50742950",
-      "team": "bills",
-      "title": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more",
-      "summary": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
-      "source": "ESPN · Ben Solak",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-12T00:08:56Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267759-sam-laporta-re-signed-476m-43m-in-guarantees-kincaid-relevant/",
       "team": "bills",
       "title": "Sam LaPorta re-signed: 4/$76M, $43M in guarantees (Kincaid relevant)",
@@ -295,17 +405,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-11T21:53:35Z",
       "link": "https://www.espn.com/video/clip/_/id/50754977/bills-rule-greg-rousseau-packers"
-    },
-    {
-      "id": "espn-bills::50718091",
-      "team": "bills",
-      "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "source": "ESPN · Anthony Gharib",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T21:34:16Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267757-happy-30th-birthday-to-mrs-allen/",
@@ -429,6 +528,17 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147418/buffalo-bills-trending-up-trending-down-joe-brady-has-to-stop-tipping-his-hand"
     },
     {
+      "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47484/2026-usmnt-kinda-vs-jamaica-sorta-friendly-preview",
+      "team": "usmnt",
+      "title": "2026 USMNT (kinda) vs. Jamaica (sorta) friendly preview",
+      "summary": "",
+      "source": "Stars and Stripes FC",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-11T16:20:35.000Z",
+      "link": "https://www.starsandstripesfc.com/usmnt-news/47484/2026-usmnt-kinda-vs-jamaica-sorta-friendly-preview"
+    },
+    {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147416/deone-walker-is-commanding-more-attention-from-opponents-in-second-season-with-buffalo-bills",
       "team": "bills",
       "title": "Deone Walker is commanding more attention from opponents in second season with Buffalo Bills",
@@ -438,50 +548,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-11T16:16:01.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147416/deone-walker-is-commanding-more-attention-from-opponents-in-second-season-with-buffalo-bills"
-    },
-    {
-      "id": "espn-bills::50741922",
-      "team": "bills",
-      "title": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Patrick Mahomes vs. Joe Burrow? Rams facing the 49ers? Bills visiting Green Bay? We have picks, predictions and more for 14 remaining NFL games this weekend.",
-      "source": "ESPN · NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T15:22:07Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-discussion/147390/new-england-patriots-vs-minnesota-vikings-week-14-tnf-fan-discussion",
-      "team": "bills",
-      "title": "New England Patriots vs. Minnesota Vikings, Week 14 ‘TNF’ fan discussion",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T14:38:24.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-discussion/147390/new-england-patriots-vs-minnesota-vikings-week-14-tnf-fan-discussion"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/147335/bills-news-what-happened-to-buffalos-explosive-playmaking-on-offense",
-      "team": "bills",
-      "title": "Bills news: What happened to Buffalo’s explosive playmaking on offense?",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T14:31:06.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-news/147335/bills-news-what-happened-to-buffalos-explosive-playmaking-on-offense"
-    },
-    {
-      "id": "espn-bills::50709288",
-      "team": "bills",
-      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
-      "source": "ESPN · ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T14:05:46Z",
-      "link": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"
     },
     {
       "id": "espn-sabres::50742928",
@@ -539,37 +605,26 @@
       "link": "https://www.twobillsdrive.com/community/topic/267751-jets-new-kickoff-strategy/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267750-for-those-wondering-if-ja-still-wants-it-quote-from-recent-interview/",
-      "team": "bills",
-      "title": "For those wondering if JA still wants it - quote from recent interview",
-      "summary": "With some wondering if JA still wants it, thought this could be its own thread so it’s not buried in a thread.\n\n\n\n\t \n\n\n\n\tCredit to @YoloinOhio for posting it in the game week thread.\n\t \n\n\n\n\tThis is our QB. He gets it, and in his own words, still wants it.\n\n\n\n\t \n\n\n\n\tLet’s go, Josh, time for a run. Go write “one of the last great sports stories”. Go Bills!",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T04:40:32.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267750-for-those-wondering-if-ja-still-wants-it-quote-from-recent-interview/"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/147406/bills-playoff-picture-afc-east-clinching-scenarios-patriots-loss",
-      "team": "bills",
-      "title": "Bills Playoff Picture: AFC East clinching scenarios helped by Patriots loss",
-      "summary": "",
-      "source": "Buffalo Rumblings",
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/after-loss-to-oilers-sabres-trade-ryan-mcleod-to-rangers-in-exchange-for-braden-schneider/",
+      "team": "sabres",
+      "title": "After loss to Oilers, Sabres trade Ryan McLeod to Rangers in exchange for Braden Schneider",
+      "summary": "BUFFALO – Thirty-one games into the season, the Sabres have a .500 record and no identity night to night. They’ve struggled from the get-go, only occasionally resembling the heavyweight team that won 50 games a year ago.\nRight now, the Sabres are five points out of the Eastern Conference’s second wild card spot. Something had to change, and after Thursday’s 3-1 loss to the Edmonton Oilers, they traded struggling center Ryan McLeod to the New ... Read the full article \nThe post After loss to Oilers, Sabres trade Ryan McLeod to Rangers in exchange for Braden Schneider first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
       "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-11T04:33:50.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/147406/bills-playoff-picture-afc-east-clinching-scenarios-patriots-loss"
+      "publishedAt": "2026-12-11T05:15:56.000Z",
+      "link": "https://www.buffalohockeybeat.com/after-loss-to-oilers-sabres-trade-ryan-mcleod-to-rangers-in-exchange-for-braden-schneider/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267748-are-the-questions-from-sideline-reporters-insightful/",
-      "team": "bills",
-      "title": "Are the questions from sideline reporters insightful?",
-      "summary": "We all know that TV is so important to the NFL... but its so insulting listening to the questions and stories from sideline.\n\n\n\n\t \n\n\n\n\tDoes anyone remember a good question?  Go back as many years as you like",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/before-trade-to-edmonton-devon-levi-considered-calling-gm-to-express-desire-to-stay-with-sabres/",
+      "team": "sabres",
+      "title": "Before trade to Edmonton, Devon Levi considered calling GM to express desire to stay with Sabres",
+      "summary": "BUFFALO – In the offseason, Devon Levi said his agent, Ian Pulver, told him the Sabres planned to trade one of their four goalies.\nIt wasn’t hard to figure out Levi, 24, would likely be the one moved.\nLevi, once the Sabres’ goalie of the future, spent all of last season with the Rochester Americans while Ukko-Pekka Luukkonen, Alex Lyon and newcomer Colten Ellis all shared time and thrived in the NHL.\n“I knew ... Read the full article \nThe post Before trade to Edmonton, Devon Levi considered calling GM to express desire to stay with Sabres first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-11T03:31:38.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267748-are-the-questions-from-sideline-reporters-insightful/"
+      "publishedAt": "2026-12-11T05:04:44.000Z",
+      "link": "https://www.buffalohockeybeat.com/before-trade-to-edmonton-devon-levi-considered-calling-gm-to-express-desire-to-stay-with-sabres/"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt/47456/usa-vs-jamaica-2026-usmnt-friendly-scouting-jamaica",
@@ -594,17 +649,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/267747-tnf-the-viking-marauders-the-powdered-whigs-the-bills-lamp-is-lit/"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-discussion/147111/buffalo-rumblings-community-year-in-review-the-top-commenters-of-2026",
-      "team": "bills",
-      "title": "Buffalo Rumblings community year in review: The top commenters of 2026",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-10T23:50:44.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-discussion/147111/buffalo-rumblings-community-year-in-review-the-top-commenters-of-2026"
-    },
-    {
       "id": "bills-official::https://www.buffalobills.com/news/they-ve-been-explosive-in-every-game-buffalo-prepares-for-a-dynamic-green-bay-packers-squad-in-week-14",
       "team": "bills",
       "title": "'They've been explosive in every game' | Buffalo prepares for a dynamic Green Bay Packers squad in Week 14",
@@ -614,17 +658,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-10T22:05:30.000Z",
       "link": "https://www.buffalobills.com/news/they-ve-been-explosive-in-every-game-buffalo-prepares-for-a-dynamic-green-bay-packers-squad-in-week-14"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/147384/bills-packers-pass-rushers-trending-in-opposite-directions",
-      "team": "bills",
-      "title": "Bills, Packers pass rushers trending in opposite directions",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-10T22:03:45.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-injuries/147384/bills-packers-pass-rushers-trending-in-opposite-directions"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47452/2027-womens-world-cup-draw-time-tv-schedule-streaming-and-match-thread",
@@ -671,6 +704,28 @@
       "link": "https://www.buffalobills.com/news/week-14-afc-playoff-picture-2026-who-bills-fans-should-root-for"
     },
     {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/josh-norris-to-miss-game-versus-oilers-sabres-expected-to-change-lineup/",
+      "team": "sabres",
+      "title": "Josh Norris to miss game versus Oilers; Sabres expected to change lineup",
+      "summary": "BUFFALO – Sabres center Josh Norris skated on his own this morning but will miss tonight’s game against the Edmonton, coach Lindy Ruff said.\nNorris left Sunday’s 5-3 road loss to the Seattle Kraken because he felt ill and missed both of the team’s practices leading up to tonight’s contest.\n“Just sort of coming out of his flu bug he’s got,” Ruff said this morning in KeyBank Center.\n\nMeanwhile, based on the pregame skate, the ... Read the full article \nThe post Josh Norris to miss game versus Oilers; Sabres expected to change lineup first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-10T18:09:05.000Z",
+      "link": "https://www.buffalohockeybeat.com/josh-norris-to-miss-game-versus-oilers-sabres-expected-to-change-lineup/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267740-throwback-thursday-packers-vs-bills-2014/",
+      "team": "bills",
+      "title": "Throwback Thursday- Packers vs Bills 2014",
+      "summary": "Was one of my favorite drought era games.  The defense that day really up a Herculean effort vs Aaron Rodgers and the Packers.  When he was the height of his game",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-10T17:53:18.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267740-throwback-thursday-packers-vs-bills-2014/"
+    },
+    {
       "id": "bills-official::https://www.buffalobills.com/news/dion-dawkins-named-bills-walter-payton-nfl-man-of-the-year-nominee-for-5th-consecutive-year",
       "team": "bills",
       "title": "Dion Dawkins named Bills' Walter Payton NFL Man of the Year \nnominee for 5th consecutive year",
@@ -680,17 +735,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-10T16:30:00.000Z",
       "link": "https://www.buffalobills.com/news/dion-dawkins-named-bills-walter-payton-nfl-man-of-the-year-nominee-for-5th-consecutive-year"
-    },
-    {
-      "id": "espn-sabres::50734273",
-      "team": "sabres",
-      "title": "Wysh List: Preseason bold predictions heat check for all 32 NHL teams",
-      "summary": "Some of these are spot on. Others ... not so much. Here's how each is progressing.",
-      "source": "ESPN · Greg Wyshynski",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-10T15:34:43Z",
-      "link": "https://www.espn.com/nhl/story/_/id/50734273/nhl-2026-27-predictions-picks-playoffs-stats-awards-playoffs-stanley-cup-wysh-list"
     },
     {
       "id": "bandits-official::https://bandits.com/gurts-fast-break-global-lacrosse-games-take-over/",
@@ -803,6 +847,17 @@
       "link": "https://bandits.com/bandits-announce-2026-27-roster/"
     },
     {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/tenacity-smarts-helping-sabres-zach-benson-become-special-scorer/",
+      "team": "sabres",
+      "title": "Tenacity, smarts helping Sabres’ Zach Benson become special scorer",
+      "summary": "BUFFALO – At first glance, Sabres winger Zach Benson’s empty-net goal Friday in Vancouver might look a little fluky.\nAs he skated through the neutral zone, Benson hectored one of the Canucks by sticking his stick out as he tried to pass the puck back to a teammate.\nThe puck deflected 73 feet into the empty net with 40 seconds remaining, sealing the Sabres’ 6-4 win and completing Benson’s splendid two-goal, four-point outing.\nBenson, 21, ... Read the full article \nThe post Tenacity, smarts helping Sabres’ Zach Benson become special scorer first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-10T05:45:19.000Z",
+      "link": "https://www.buffalohockeybeat.com/tenacity-smarts-helping-sabres-zach-benson-become-special-scorer/"
+    },
+    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267736-week-14-bills-v-cheeseheads-predict-the-score/",
       "team": "bills",
       "title": "Week 14, Bills v. Cheeseheads, PREDICT THE SCORE!",
@@ -812,17 +867,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-10T05:24:47.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267736-week-14-bills-v-cheeseheads-predict-the-score/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267735-just-heard-we-can-clinch-this-week/",
-      "team": "bills",
-      "title": "Just heard we can clinch this week",
-      "summary": "I'm watching The Insiders on NFL Network right now and they said the Bills clinch a playoff berth this week with a win and a Bengals and Browns loss. I know we will eventually clinch the division but I thought I would share this since I had no clue we could clinch this week at all",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-10T00:32:49.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267735-just-heard-we-can-clinch-this-week/"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47448/2027-world-cup-draw-previewing-the-uswnts-path-to-another-star",
@@ -880,6 +924,17 @@
       "link": "https://www.buffalobills.com/news/how-the-bills-recognized-native-american-heritage-month-in-november-2026"
     },
     {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/after-trade-caleb-jones-seized-chance-in-rochester-to-earn-recall-from-sabres-hes-a-winner/",
+      "team": "sabres",
+      "title": "After trade, Caleb Jones seized chance in Rochester to earn recall from Sabres: ‘He’s a winner’",
+      "summary": "BUFFALO – Caleb Jones’ nightmare season began well enough. Last year, the Sabres newcomer briefly enjoyed regular duty, playing seven of the Penguins’ first eight games.\nThen on Oct. 23, 2025, the defenseman injured his left ankle when Florida Panthers star Brad Marchand tripped him.\nNo one knew it then, but Jones’ NHL season and career in Pittsburgh had essentially ended.\n\nOn Jan. 14, he injured his right shoulder during the first game of a ... Read the full article \nThe post After trade, Caleb Jones seized chance in Rochester to earn recall from Sabres: ‘He’s a winner’ first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-09T05:03:44.000Z",
+      "link": "https://www.buffalohockeybeat.com/after-trade-caleb-jones-seized-chance-in-rochester-to-earn-recall-from-sabres-hes-a-winner/"
+    },
+    {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/mason-mount-shines-manchester-united-hold-on-champions-league-draw-vs-rb-leipzig/",
       "team": "usmnt",
       "title": "Mason Mount shines as Manchester United hold on for Champions League draw vs. RB Leipzig",
@@ -902,15 +957,15 @@
       "link": "https://www.buffalobills.com/news/buffalo-bills-foundation-announces-2026-community-honors-award-winners"
     },
     {
-      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/emma-hayes-uswnt-insist-team-is-in-development-before-concacaf-w-championship-third-place-match/",
-      "team": "usmnt",
-      "title": "Emma Hayes, USWNT insist team is 'in development' before Concacaf W Championship third-place match",
-      "summary": "The USWNT will face Mexico in Saturday’s third-place match after a surprise loss to Jamaica in the semifinals, the most notable defeat in Emma Hayes’ two-year tenure",
-      "source": "CBS Sports",
-      "sourceType": "league",
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/leaving-the-sabres-to-coach-rochester-buoyed-john-tortorellas-career-moving-down-could-also-help-nathan-paetsch/",
+      "team": "sabres",
+      "title": "Leaving the Sabres to coach Rochester buoyed John Tortorella’s career. Moving down could also help Nathan Paetsch",
+      "summary": "ROCHESTER – Decades apart, John Tortorella and Nathan Paetsch bet on themselves, each taking a risk to pursue their dream of becoming a head coach.\nIn 1995, Tortorella left Buffalo, where he had spent six seasons as an assistant coach with the Sabres, to take over the Americans.\nIn August, Paetsch, a former Sabres defenseman, left his job as an assistant with the Amerks and home in Rochester to become the head coach of the ... Read the full article \nThe post Leaving the Sabres to coach Rochester buoyed John Tortorella’s career. Moving down could also help Nathan Paetsch first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-07T17:14:03.000Z",
-      "link": "https://www.cbssports.com/soccer/news/emma-hayes-uswnt-insist-team-is-in-development-before-concacaf-w-championship-third-place-match/"
+      "publishedAt": "2026-12-07T23:00:22.000Z",
+      "link": "https://www.buffalohockeybeat.com/leaving-the-sabres-to-coach-rochester-buoyed-john-tortorellas-career-moving-down-could-also-help-nathan-paetsch/"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-americans-abroad/47296/usmnt-midweek-viewing-guide-big-week",
@@ -946,15 +1001,15 @@
       "link": "https://www.starsandstripesfc.com/usmnt-news/47422/usmnt-roster-named-for-december-camp-friendly"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267695-the-bills-lost-to-the-pats-because-of-you-superstitionkarma-reasons/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267698-long-before-josh-allen%E2%80%99s-play-dipped-recently-he-lost-his-spark/",
       "team": "bills",
-      "title": "The Bills lost to the Pats because of you... (superstition/karma reasons)",
-      "summary": "How did your actions yesterday cause the Bills to lose?  Something you ate?  Did you change your shirt at halftime?  Kick that annoying friend/relative out of the house? Go to a different Bills bar?  I’ll start…\n\n\n\n\t \n\n\n\n\tI kept my usual routine, no Bills gear, not paying attention to the game, instead playing on my phone. So, this is all on someone else. Fess up fellow posters, so Simon knows who to ban!",
+      "title": "Long before Josh Allen’s play dipped recently, he lost his spark",
+      "summary": "Tl;dr … We are seeing a neutered version of Josh Allen.\n\n\n\n\t \n\n\n\n\tIf you go back and watch older clips of Allen, you see a completely different personality on the field. A player who’s fired up, screaming, signaling first downs with his whole body, talking trash to defensive players, and running onto the field like he’s on top of the world. A guy who looks like he’s ready to run through a brick wall to beat whoever is standing across from him.\n\n\n\n\t \n\n\n\n\tA perfect example is the 2019 game against the Cowboys, when he willed his way to a first down on a quarterback sneak, got up, and threw his entire body into that first-down celebration, pumping up the entire team.\n\n\n\n\t \n\n\n\n\tWe haven’t seen that Josh Allen since Dorsey/Joe Brady took over as coach in 2023. And I don’t mean head coach. I mean offensive coordinator. Since midway through that 2023 season, we’ve seen a much more tempered version of Josh Allen.\n\n\n\n\t \n\n\n\n\tAs many of you know, I’m a huge Josh Allen fan. I defend him a lot. As a huge fan of his, I consume more than the average amount of Josh-Allen coverage. His press conferences, behind-the-scenes footage, pregame speeches, and just about everything else you can find showing his demeanor away from the actual game. And there’s a marked difference.\n\n\n\n\t \n\n\n\n\tFrom the way he carries himself to the way he interacts with teammates, he just doesn’t seem to have that same spark anymore.\n\n\n\n\t \n\n\n\n\tSome of you will say it’s because his play hasn’t been as good recently. But that’s not the case. This change happened well before his play started to decline. In started in 2023.\n\n\n\n\t \n\n\n\n\tGo back to the 13 Seconds game and watch the clips of him on the sideline, screaming, celebrating, and dapping up his teammates. That version of Josh Allen just doesn’t seem to exist anymore. \n\n\n\n\t \n\n\n\n\tI don’t know what it is, and frankly, guessing would be stupid. Some people have suggested it’s because he got married, had a child, he’s older, or simply moved into a different stage of his life. Maybe they’re right. I have no idea. All I know is that he’s different, and it’s in ways that go well beyond his play on the field.\n\n\n\n\t\n\tI started noticing this more than two years ago.\n\n\n\n\t \n\n\n\n\tWhere are you my friend?",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-07T14:04:46.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267695-the-bills-lost-to-the-pats-because-of-you-superstitionkarma-reasons/"
+      "publishedAt": "2026-12-07T14:42:44.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267698-long-before-josh-allen%E2%80%99s-play-dipped-recently-he-lost-his-spark/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267690-game-week-thread-bills-at-packers-snf/",
@@ -968,26 +1023,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/267690-game-week-thread-bills-at-packers-snf/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267687-rousseau-benford-torrence-injuries/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267666-keon-coleman-a-healthy-scratch/",
       "team": "bills",
-      "title": "Rousseau, Benford, Torrence Injuries",
-      "summary": "Rousseau injury is a big one. Like Allen and Cook, there is no one close behind hm.\n\n\n\n\t \n\n\n\n\tBenford? I wish he sat out this game. I don't know a combination of Hairston/White/Walker would do much worse.",
+      "title": "Keon Coleman a healthy scratch",
+      "summary": "Is he hurt or sick? Did we just reach the point where Shavers is playing those blocking snaps plus ST",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-07T04:00:14.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267687-rousseau-benford-torrence-injuries/"
-    },
-    {
-      "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47414/all-that-glitters-isnt-gold-uswnt-lessons-learned-from-the-concacaf-w-championship",
-      "team": "usmnt",
-      "title": "All That Glitters Isn’t Gold: USWNT Lessons Learned from the CONCACAF W Championship",
-      "summary": "",
-      "source": "Stars and Stripes FC",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-07T00:12:48.000Z",
-      "link": "https://www.starsandstripesfc.com/uswnt-news/47414/all-that-glitters-isnt-gold-uswnt-lessons-learned-from-the-concacaf-w-championship"
+      "publishedAt": "2026-12-06T19:58:42.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267666-keon-coleman-a-healthy-scratch/"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/canada-concacaf-w-championship-lopsided-win-over-jamaica-first-title-since-2010/",
@@ -1001,48 +1045,15 @@
       "link": "https://www.cbssports.com/soccer/news/canada-concacaf-w-championship-lopsided-win-over-jamaica-first-title-since-2010/"
     },
     {
-      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/emma-hayes-substitutions-work-mixed-win-over-mexico-questions-linger/",
-      "team": "usmnt",
-      "title": "Emma Hayes' substitutions work in mixed win over Mexico, but questions linger: 'I've enjoyed that pressure'",
-      "summary": "Second-half goals from Evelyn Shores and Ashley Sanchez secured a 3-1 win for the USWNT in the Concacaf W Championship third-place match",
-      "source": "CBS Sports",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-06T00:51:40.000Z",
-      "link": "https://www.cbssports.com/soccer/news/emma-hayes-substitutions-work-mixed-win-over-mexico-questions-linger/"
-    },
-    {
-      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/mauricio-pochettino-earns-first-manchester-united-win-after-fan-protest-training-ground/",
-      "team": "usmnt",
-      "title": "Mauricio Pochettino earns first Manchester United win after fan protest at training ground",
-      "summary": "Man U dispatched Coventry City 3-1 after the game kicked off more than 90 minutes late due to a shocking protest at the Red Devils' training ground",
-      "source": "CBS Sports",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-05T19:48:23.000Z",
-      "link": "https://www.cbssports.com/soccer/news/mauricio-pochettino-earns-first-manchester-united-win-after-fan-protest-training-ground/"
-    },
-    {
-      "id": "stars-and-stripes::https://www.starsandstripesfc.com/soccer/47404/2026-concacaf-w-championship-final-match-thread-and-discussion",
-      "team": "usmnt",
-      "title": "2026 Concacaf W Championship Final: Match thread and discussion",
-      "summary": "",
-      "source": "Stars and Stripes FC",
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/after-losing-mattias-samuelsson-sabres-recall-defenseman-from-rochester/",
+      "team": "sabres",
+      "title": "After losing Mattias Samuelsson, Sabres recall defenseman from Rochester",
+      "summary": "The Buffalo Sabres, having lost Mattias Samuelsson to a lower-body injury, today recalled defenseman Caleb Jones from the Rochester Americans.\nThe Sabres acquired Jones, a left-handed shot, on Oct. 12 from the Pittsburgh Penguins in exchange for the defensemen Ryan Johnson and Daniel Laatsch.\nSamuelsson, the Sabres’ top shutdown defender, is expected to be sidelined at least one month after blocking a shot late in Thursday’s 4-0 win over the Calgary Flames.\n\nJones, 29, last ... Read the full article \nThe post After losing Mattias Samuelsson, Sabres recall defenseman from Rochester first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
       "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-04T23:21:16.000Z",
-      "link": "https://www.starsandstripesfc.com/soccer/47404/2026-concacaf-w-championship-final-match-thread-and-discussion"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267564-the-race-for-the-top-seed-in-the-afc-updated-dec-6/",
-      "team": "bills",
-      "title": "The race for the top seed in the AFC (updated Dec 6)",
-      "summary": "TEAM\n\t\t\t\n\t\t\t\n\t\t\t\tRECORD\n\t\t\t\n\t\t\t\n\t\t\t\tCONF RECORD\n\t\t\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\tBuffalo Bills\n\t\t\t\n\t\t\t\n\t\t\t\t10-2\n\t\t\t\n\t\t\t\n\t\t\t\t7-2\n\t\t\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\tDenver Broncos\n\t\t\t\n\t\t\t\n\t\t\t\t9-3\n\t\t\t\n\t\t\t\n\t\t\t\t5-2\n\t\t\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\tKansas City Chiefs\n\t\t\t\n\t\t\t\n\t\t\t\t9-3\n\t\t\t\n\t\t\t\n\t\t\t\t6-2\n\t\t\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\tCincinnati Bengals\n\t\t\t\n\t\t\t\n\t\t\t\t8-4\n\t\t\t\n\t\t\t\n\t\t\t\t5-3\n\t\t\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\tJax Jaguars\n\t\t\t\n\t\t\t\n\t\t\t\t8-4\n\t\t\t\n\t\t\t\n\t\t\t\t7-2\n\t\t\t\n\t\t\n\t\n\n\n\n\t \n\n\n\n\tOur remaining games are @Packers, vs. Bears, @Broncos, @Dolphins, and vs. Jets\n\n\n\n\t \n\n\n\n\tNFL tiebreaking rules are here: https://www.nfl.com/standings/tie-breaking-procedures\n\n\n\n\t \n\n\n\n\tSimplest way, of course, is to finish 15-2. That guarantees the top seed. Can we do it?",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-28T11:13:06.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267564-the-race-for-the-top-seed-in-the-afc-updated-dec-6/"
+      "publishedAt": "2026-12-05T18:22:40.000Z",
+      "link": "https://www.buffalohockeybeat.com/after-losing-mattias-samuelsson-sabres-recall-defenseman-from-rochester/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267533-dive-right-is-the-perfect-counter-for-snow-plow/",
@@ -1067,26 +1078,37 @@
       "link": "https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267476-the-1-seed-essentially-comes-down-to-the-chiefs-and-broncos-games/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266859-the-nostalgia-thread/",
       "team": "bills",
-      "title": "The #1 seed essentially comes down to the Chiefs and Broncos games",
-      "summary": "I ran 5,000 simulations of the rest of the season to see what will likely decide the AFC 1 seed for us. Short version: it comes down to two games. KC this Thursday and at Denver in Week 16.\n\t \n\n\n\n\tAs it stands today we have an approximately 48% chance for the 1 seed. Second is Denver at about 23%, and third is Cincinnati at about 14%.\n\t \n\n\n\n\tOne game at a time:\n\n\n\n\tKC: win and we're at 63%, lose and we drop to 26%. Yikes... 37-point swing.\n\n\n\n\tAt Denver: win and we're at 70%, lose and we drop to 26%. That's a 44-point swing... the biggest game left.\n\n\n\n\t \n\n\n\n\tOverall likelihood of #1 seed:\n\t \n\n\n\n\tWin both: 88%\n\n\n\n\tBeat KC, lose at DEN: 39%\n\n\n\n\tLose to KC, beat DEN: 44%\n\n\n\n\tLose both: 7%",
+      "title": "The nostalgia thread",
+      "summary": "I’ve started following some accounts that post significant games and memorable Bills plays from the past. They always strike a chord with me and I want to share but don’t know where, so I’m starting this thread. \n\t \n\n\n\n\tok so I cannot believe this game was 5 years ago already. I remember clear as day bc I was off that Monday for Columbus Day and listened to sports radio all day in my glory! Also I remember Spencer brown talking about growing up in the Midwest and sitting in the garage watching and waiting out a storm and I could totally relate having lived in the Midwest now for 30 years.",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-11-23T14:15:56.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267476-the-1-seed-essentially-comes-down-to-the-chiefs-and-broncos-games/"
+      "publishedAt": "2026-10-10T22:21:40.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/266859-the-nostalgia-thread/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266464-tbdyahoo-pick-em-and-survivor-updates-survivor-winner-declared/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266019-sean-mcdermott-the-stalking-your-ex-thread/",
       "team": "bills",
-      "title": "TBD/Yahoo Pick 'Em and Survivor updates (Survivor winner declared)",
-      "summary": "Week 1 results\n\n\n\n\t \n\n\n\n\tPick'em\n\n\n\n\tNot much to report, being its only week one. 74 entries, 11 of those had 12 picks correct, with the overall leader Boater. Teams that hurt people this week were Rams, Chargers, Packers, and Cowboys. \n\n\n\n\t \n\n\n\n\tSurvivor\n\n\n\n\tIt was a bloodbath this week, out of 82 entries, 30 knocked out, 27 of those from the Chargers game alone, two had no pick made in time, one picked the Titans. 52 players remain.",
+      "title": "Sean McDermott: The stalking your ex thread",
+      "summary": "A futile attempt to keep all the McDermott stuff in one place",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-09-15T11:27:25.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/266464-tbdyahoo-pick-em-and-survivor-updates-survivor-winner-declared/"
+      "publishedAt": "2026-08-07T21:23:50.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/266019-sean-mcdermott-the-stalking-your-ex-thread/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/262262-i-have-a-hypothesis-re-allen-that-checks-a-couple-boxes/",
+      "team": "bills",
+      "title": "I have a hypothesis re: Allen that checks a couple boxes",
+      "summary": "Haley is pregnant with their first and Josh is going to spend the next year or so stumbling through life like a stoned Alzheimer's patient.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2025-10-30T19:00:04.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/262262-i-have-a-hypothesis-re-allen-that-checks-a-couple-boxes/"
     }
   ]
 }
