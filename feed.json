@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:50:03.431Z",
+  "generatedAt": "2026-12-18T23:26:08.994Z",
   "sources": [
     {
       "id": "bills-official",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 2,
+      "itemCount": 1,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "id": "cbs-soccer-usmnt",
       "label": "CBS Sports",
       "team": "usmnt",
-      "itemCount": 4,
+      "itemCount": 5,
       "error": null
     },
     {
@@ -176,6 +176,28 @@
   ],
   "stories": [
     {
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/canadiens-reflect-on-game-7-winner-focused-on-matchup-vs-sabres/",
+      "team": "sabres",
+      "title": "Canadiens reflect on Game 7 winner, focused on matchup vs. Sabres",
+      "summary": "Montreal Canadiens players Alex Newhook and Noah Dobson, as well as head coach Martin St. Louis speak to media about the Game 7 victory from last season and focus on their matchup against the Buffalo Sabres.",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T21:35:58.000Z",
+      "link": "https://www.sportsnet.ca/nhl/video/canadiens-reflect-on-game-7-winner-focused-on-matchup-vs-sabres/"
+    },
+    {
+      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/usmnt-roberto-martinez-head-coach-replace-mauricio-pochettino/",
+      "team": "usmnt",
+      "title": "USMNT to hire Roberto Martinez as head coach to replace Mauricio Pochettino, per reports",
+      "summary": "The former Belgium and Portugal coach will be tasked with overseeing the Stars and Stripes' youth movement",
+      "source": "CBS Sports",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T20:18:00.000Z",
+      "link": "https://www.cbssports.com/soccer/news/usmnt-roberto-martinez-head-coach-replace-mauricio-pochettino/"
+    },
+    {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire/",
       "team": "usmnt",
       "title": "USMNT go for flash over substance with Roberto Martinez hire",
@@ -183,8 +205,107 @@
       "source": "CBS Sports",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-18T19:41:33.000Z",
+      "publishedAt": "2026-12-18T20:17:22.000Z",
       "link": "https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/bandits-at-thunderbirds-how-to-watch-lineup-notes-and-storylines/",
+      "team": "bandits",
+      "title": "Bandits at Thunderbirds | How to watch, lineup notes, and storylines",
+      "summary": "The Buffalo Bandits are hitting the road to take on the Halifax Thunderbirds at Scotiabank Centre on Saturday. The Bandits last played lacrosse 20 days ago – a 10-6 loss to the Georgia Swarm at KeyBank Center, where Buffalo was stifled offensively and limited to just two second-half goals. Then came an unprecedented three-week break, […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T20:12:31.000Z",
+      "link": "https://bandits.com/bandits-at-thunderbirds-how-to-watch-lineup-notes-and-storylines/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/gurts-fast-break-back-to-the-boards/",
+      "team": "bandits",
+      "title": "Gurts Fast Break: Back to the Boards",
+      "summary": "For the Love of the Game I must say that the run-and-gun style of Sixes Lacrosse, played last week under the flags of the NLL, PLL, and WLL at the St. James venue in Virginia, was exciting and an appointment viewing. While I missed the NLL’s post-goal celebrations with personal visual expressions, the tight offensive […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T20:11:31.000Z",
+      "link": "https://bandits.com/gurts-fast-break-back-to-the-boards/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/gurts-fast-break-global-lacrosse-games-take-over/",
+      "team": "bandits",
+      "title": "Gurts Fast Break: Global Lacrosse Games Take Over",
+      "summary": "It’s coming on Christmas; they’re cutting down trees, they’re putting up reindeer, and singing songs of joy and peace… Global Lacrosse And here we are, mirrored in an early-December Bandit bye program for the next two weeks, sandwiched around the Nexus Global Lacrosse Games, which take the field December 8 through the 13. Co-promoted with […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T20:10:31.000Z",
+      "link": "https://bandits.com/gurts-fast-break-global-lacrosse-games-take-over/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/tavares-smith-byrne-global-lacrosse-games/",
+      "team": "bandits",
+      "title": "Tavares, Smith, Byrne participating in Global Lacrosse Games",
+      "summary": "Buffalo Bandits forwards Dhane Smith and Josh Byrne and head coach John Tavares are set to participate in the 2026 Lexus Global Lacrosse Games from Dec. 8-13. Smith and Byrne will play for Canada, while Tavares will coach the Haudenosaunee team. Two other nations, the United States and Australia, will join them. This is the […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T20:09:31.000Z",
+      "link": "https://bandits.com/tavares-smith-byrne-global-lacrosse-games/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/gurts-fast-break-bandits-finding-their-stride/",
+      "team": "bandits",
+      "title": "Gurts Fast Break: Bandits Finding Their Stride",
+      "summary": "And Away We Go Deep into the second quarter of Saturday night’s Bandits game, you could sense a rumble of enthusiasm throughout the building, not to compete with the 5.5 shaker in LA earlier that day, but the crowd and players egged each other on to get the action going. From the crowd slapping hands […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T20:08:31.000Z",
+      "link": "https://bandits.com/gurts-fast-break-bandits-finding-their-stride/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/buffalo-bandits-recap-home-opener-swarm/",
+      "team": "bandits",
+      "title": "‘We can’t beat ourselves’ | Penalties stunt Bandits in home opener loss to Swarm",
+      "summary": "The Buffalo Bandits’ 50 shots on goal and Zach Higgins’ 34 saves weren’t enough as the Bandits fell, 10-6, to the Georgia Swarm at KeyBank Center on Saturday. In their first home opener loss since Dec. 3, 2022, the Bandits managed only two second-half goals, while the 2025-26 NLL Cup Semifinalists – and the team […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T20:07:31.000Z",
+      "link": "https://bandits.com/buffalo-bandits-recap-home-opener-swarm/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/game-photos-bandits-vs-swarm/",
+      "team": "bandits",
+      "title": "GAME PHOTOS | Bandits vs. Swarm",
+      "summary": "",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T20:06:31.000Z",
+      "link": "https://bandits.com/game-photos-bandits-vs-swarm/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/gurts-fast-break-bandits-prepare-for-home-opener/",
+      "team": "bandits",
+      "title": "Gurts Fast Break: Bandits Prepare for Home Opener",
+      "summary": "Whew! Well, That Went Well Writing about the Bandits ‘26 training camp, where the group avoided major injuries and left with the usual bumps and bruises and a perfect 3-0 preseason record. “Training camp went as well as it could have; we won all three games and gave all the players trying out an opportunity […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T20:04:31.000Z",
+      "link": "https://bandits.com/gurts-fast-break-bandits-prepare-for-home-opener/"
+    },
+    {
+      "id": "bandits-official::https://bandits.com/season-preview-were-still-here-new-look-bandits-eager-to-prove-themselves/",
+      "team": "bandits",
+      "title": "Season preview | ‘We’re still here’: New-look Bandits eager to prove themselves",
+      "summary": "It’s been a busy summer for the Buffalo Bandits, though not in the way they’re accustomed to. Summers 2023, 2024 and 2025 were filled with festivities as players celebrated World Championships – parading the NLL Cup around their respective hometowns, packing as much into as short a summer you can get. Summer 2026, too, has […]",
+      "source": "Bandits.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T20:03:31.000Z",
+      "link": "https://bandits.com/season-preview-were-still-here-new-look-bandits-eager-to-prove-themselves/"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47546/usmnt-weekend-viewing-guide-crowning-a-champion",
@@ -242,6 +363,17 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-history/147761/james-cook-josh-allen-chase-nfl-records-in-bills-bears-matchup"
     },
     {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147960/buffalo-bills-set-to-take-on-the-mathematics-defying-chicago-bears",
+      "team": "bills",
+      "title": "Buffalo Bills set to take on the mathematics-defying Chicago Bears",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T18:44:24.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147960/buffalo-bills-set-to-take-on-the-mathematics-defying-chicago-bears"
+    },
+    {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148002/bills-playoff-scenarios-trevor-lawrence-injury-could-help-buffalo-clinch-1-seed-on-christmas",
       "team": "bills",
       "title": "Bills playoff scenarios: Trevor Lawrence injury could help Buffalo clinch 1 seed on Christmas",
@@ -273,17 +405,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-18T17:24:27Z",
       "link": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs"
-    },
-    {
-      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/article/defenceman-david-reinbacher-in-lineup-for-canadiens-against-sabres/",
-      "team": "sabres",
-      "title": "Defenceman David Reinbacher in lineup for Canadiens against Sabres",
-      "summary": "",
-      "source": "Sportsnet",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-18T17:16:49.000Z",
-      "link": "https://www.sportsnet.ca/nhl/article/defenceman-david-reinbacher-in-lineup-for-canadiens-against-sabres/"
     },
     {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/injury-updates-on-noah-ostlund-and-mattias-samuelsson-sabres-expected-to-make-lineup-change/",
@@ -339,17 +460,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-18T15:12:46.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-news/147735/bills-news-previewing-the-bears"
-    },
-    {
-      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/article/friday-four-burning-questions-to-be-answered-for-wild-and-quinn-hughes/",
-      "team": "sabres",
-      "title": "Friday Four: Burning questions to be answered for Wild and Quinn Hughes",
-      "summary": "Will he stay or will he go? \nThere are plenty of things to consider when it comes to Quinn Hughes and the Wild. Michael Amato breaks them down.",
-      "source": "Sportsnet",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-18T15:11:03.000Z",
-      "link": "https://www.sportsnet.ca/nhl/article/friday-four-burning-questions-to-be-answered-for-wild-and-quinn-hughes/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267865-sort-of-ot-miamis-last-playoff-win/",
@@ -671,17 +781,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/267854-autopsy-on-aj-browns-season-which-is-now-over/"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/147893/buffalo-bills-sign-former-patriots-safety",
-      "team": "bills",
-      "title": "Buffalo Bills sign former Patriots safety to practice squad",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 2,
-      "publishedAt": "2026-12-17T16:57:35.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-news/147893/buffalo-bills-sign-former-patriots-safety"
-    },
-    {
       "id": "espn-sabres::50800552",
       "team": "sabres",
       "title": "NHL Tonight: Keys to Devils-Maple Leafs, Thursday's seven other games",
@@ -691,6 +790,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-17T16:43:34Z",
       "link": "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/bills-sign-former-patriots-safety-dell-pettus-to-practice-squad",
+      "team": "bills",
+      "title": "Bills sign former Patriots safety Dell Pettus to practice squad",
+      "summary": "Pettus has plenty of experience as a defensive back and special teams player in three NFL seasons",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T16:29:13.000Z",
+      "link": "https://www.buffalobills.com/news/bills-sign-former-patriots-safety-dell-pettus-to-practice-squad"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47537/emma-hayes-reveals-uswnt-january-camp-roster",
@@ -713,28 +823,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-17T14:56:02.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147880/buffalo-bills-trending-up-trending-down-beating-the-nfls-best-third-down-defense-starts-with-these-bills"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/147875/oddsmakers-expect-plenty-of-scoring-in-buffalo-bills-primetime-matchup-with-bears-in-week-15",
-      "team": "bills",
-      "title": "Oddsmakers expect plenty of scoring in Buffalo Bills primetime matchup with Bears in Week 15",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T12:47:55.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-news/147875/oddsmakers-expect-plenty-of-scoring-in-buffalo-bills-primetime-matchup-with-bears-in-week-15"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267848-id-rest-everyone-even-slightly-injured-this-game-doesnt-mean-much-denver-is-for-the-1-seed/",
-      "team": "bills",
-      "title": "I'd rest everyone even slightly injured ; This game doesn't mean much , Denver is for the 1 seed",
-      "summary": "Pretty simple, Win or lose on Saturday, assuming Denver wins their next 3 , which they'll be heavy favorites and Bills beat Mia/NYJ , this Bears game has no impact on the 1 seed..\n\n\n\n\t \n\n\n\n\tNow obviously anything can happen, Denver could lose to LV NE or LAC but will be favorites and Bills will be favorites vs Mia and the Jets \n\n\n\n\t \n\n\n\n\tBasically, if we win or lose Saturday, it doesn't matter if we lose to Denver and finished with the same record... \n\n\n\n\t \n\n\n\n\tThe only advantage i guess would be the ability to rest starters vs the Jets, but do we want to rest them missing 2 weeks??\n\n\n\n\t \n\n\n\n\tI want to win vs Da Bears but it really has no impact if we lose to Denver and they handle business. So rest any guys banged up even slightly and have them close to 100% for the Denver game\n\n\n\n\t \n\n\n\n\tIf we lose Saturday and beat Den, we still control the 1 seed\n\n\n\n\t \n\n\n\n\tIf we win Saturday and lose to Den, they control the 1 seed (assuming they beat LV)",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T08:53:06.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267848-id-rest-everyone-even-slightly-injured-this-game-doesnt-mean-much-denver-is-for-the-1-seed/"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47529/2027-womens-world-cup-an-initial-look-at-group-h",
@@ -781,114 +869,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/267839-jim-kubiak-bn-allen-excels-getting-back-to-basics/"
     },
     {
-      "id": "bandits-official::https://bandits.com/gurts-fast-break-back-to-the-boards/",
-      "team": "bandits",
-      "title": "Gurts Fast Break: Back to the Boards",
-      "summary": "For the Love of the Game I must say that the run-and-gun style of Sixes Lacrosse, played last week under the flags of the NLL, PLL, and WLL at the St. James venue in Virginia, was exciting and an appointment viewing. While I missed the NLL’s post-goal celebrations with personal visual expressions, the tight offensive […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267837-quick-peek-at-offseason-wr-ufa%E2%80%99s/",
+      "team": "bills",
+      "title": "Quick Peek at Offseason WR UFA’s",
+      "summary": "Houston had an interesting situation coming up this offseason.  Collins and Harrison are under contract but Dell, Boutte and Hutchinson are all UFA’s. Can’t imagine they would try to sign all of them. Maybe none of them. I think any of the three would be a nice fit here and wouldn’t break the bank. Dell especially.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-16T15:08:52.000Z",
-      "link": "https://bandits.com/gurts-fast-break-back-to-the-boards/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/gurts-fast-break-global-lacrosse-games-take-over/",
-      "team": "bandits",
-      "title": "Gurts Fast Break: Global Lacrosse Games Take Over",
-      "summary": "It’s coming on Christmas; they’re cutting down trees, they’re putting up reindeer, and singing songs of joy and peace… Global Lacrosse And here we are, mirrored in an early-December Bandit bye program for the next two weeks, sandwiched around the Nexus Global Lacrosse Games, which take the field December 8 through the 13. Co-promoted with […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T15:07:52.000Z",
-      "link": "https://bandits.com/gurts-fast-break-global-lacrosse-games-take-over/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/tavares-smith-byrne-global-lacrosse-games/",
-      "team": "bandits",
-      "title": "Tavares, Smith, Byrne participating in Global Lacrosse Games",
-      "summary": "Buffalo Bandits forwards Dhane Smith and Josh Byrne and head coach John Tavares are set to participate in the 2026 Lexus Global Lacrosse Games from Dec. 8-13. Smith and Byrne will play for Canada, while Tavares will coach the Haudenosaunee team. Two other nations, the United States and Australia, will join them. This is the […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T15:06:52.000Z",
-      "link": "https://bandits.com/tavares-smith-byrne-global-lacrosse-games/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/gurts-fast-break-bandits-finding-their-stride/",
-      "team": "bandits",
-      "title": "Gurts Fast Break: Bandits Finding Their Stride",
-      "summary": "And Away We Go Deep into the second quarter of Saturday night’s Bandits game, you could sense a rumble of enthusiasm throughout the building, not to compete with the 5.5 shaker in LA earlier that day, but the crowd and players egged each other on to get the action going. From the crowd slapping hands […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T15:05:52.000Z",
-      "link": "https://bandits.com/gurts-fast-break-bandits-finding-their-stride/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/buffalo-bandits-recap-home-opener-swarm/",
-      "team": "bandits",
-      "title": "‘We can’t beat ourselves’ | Penalties stunt Bandits in home opener loss to Swarm",
-      "summary": "The Buffalo Bandits’ 50 shots on goal and Zach Higgins’ 34 saves weren’t enough as the Bandits fell, 10-6, to the Georgia Swarm at KeyBank Center on Saturday. In their first home opener loss since Dec. 3, 2022, the Bandits managed only two second-half goals, while the 2025-26 NLL Cup Semifinalists – and the team […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T15:04:52.000Z",
-      "link": "https://bandits.com/buffalo-bandits-recap-home-opener-swarm/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/game-photos-bandits-vs-swarm/",
-      "team": "bandits",
-      "title": "GAME PHOTOS | Bandits vs. Swarm",
-      "summary": "",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T15:03:52.000Z",
-      "link": "https://bandits.com/game-photos-bandits-vs-swarm/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/bandits-vs-swarm-how-to-watch-lineup-notes-and-storylines-2/",
-      "team": "bandits",
-      "title": "Bandits vs. Swarm | How to watch, lineup notes, and storylines",
-      "summary": "Seven months since having their season ended in the first round of the NLL Playoffs by the Georgia Swarm, the Buffalo Bandits will take on that very same team to christen the 2026-27 season on Saturday. Buffalo’s home opener comes after one of the most competitive training camps coach John Tavares has experienced, and will […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T15:02:52.000Z",
-      "link": "https://bandits.com/bandits-vs-swarm-how-to-watch-lineup-notes-and-storylines-2/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/gurts-fast-break-bandits-prepare-for-home-opener/",
-      "team": "bandits",
-      "title": "Gurts Fast Break: Bandits Prepare for Home Opener",
-      "summary": "Whew! Well, That Went Well Writing about the Bandits ‘26 training camp, where the group avoided major injuries and left with the usual bumps and bruises and a perfect 3-0 preseason record. “Training camp went as well as it could have; we won all three games and gave all the players trying out an opportunity […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T15:01:52.000Z",
-      "link": "https://bandits.com/gurts-fast-break-bandits-prepare-for-home-opener/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/season-preview-were-still-here-new-look-bandits-eager-to-prove-themselves/",
-      "team": "bandits",
-      "title": "Season preview | ‘We’re still here’: New-look Bandits eager to prove themselves",
-      "summary": "It’s been a busy summer for the Buffalo Bandits, though not in the way they’re accustomed to. Summers 2023, 2024 and 2025 were filled with festivities as players celebrated World Championships – parading the NLL Cup around their respective hometowns, packing as much into as short a summer you can get. Summer 2026, too, has […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T15:00:52.000Z",
-      "link": "https://bandits.com/season-preview-were-still-here-new-look-bandits-eager-to-prove-themselves/"
-    },
-    {
-      "id": "bandits-official::https://bandits.com/bandits-announce-2026-27-roster/",
-      "team": "bandits",
-      "title": "Bandits announce 2026-27 roster",
-      "summary": "The Buffalo Bandits have announced their roster for the 2026-27 season. NLL teams were required to submit their 21-man rosters on Monday. The Bandits additionally announced two players who are on injured reserve and one player on the PUP List. Buffalo opens the season at home this Saturday, Nov. 28, against the Georgia Swarm – […]",
-      "source": "Bandits.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T14:59:52.000Z",
-      "link": "https://bandits.com/bandits-announce-2026-27-roster/"
+      "publishedAt": "2026-12-16T14:18:06.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267837-quick-peek-at-offseason-wr-ufa%E2%80%99s/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267836-who-to-root-for-this-weekend-update-lawrence-out-this-weekend/",
@@ -1122,15 +1111,15 @@
       "link": "https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267207-bills-release-cjgj-update-he-finally-speaks-out/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267427-anyone-else-following-the-joe-buck-troy-aikman-divorce/",
       "team": "bills",
-      "title": "Bills release CJGJ (update: he finally speaks out)",
-      "summary": "",
+      "title": "Anyone else following the Joe Buck - Troy Aikman divorce?",
+      "summary": "It’s pretty great, if you’re into that sort of thing. Troy just keeps slinging.\n\n\n\n\t\n\tNew today…",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-11-03T21:16:38.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267207-bills-release-cjgj-update-he-finally-speaks-out/"
+      "publishedAt": "2026-11-19T17:45:35.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267427-anyone-else-following-the-joe-buck-troy-aikman-divorce/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267022-tre-white-is-back/",
