@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:19:10.698Z",
+  "generatedAt": "2026-12-18T15:13:56.865Z",
   "sources": [
     {
       "id": "bills-official",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 0,
+      "itemCount": 1,
       "error": null
     },
     {
@@ -82,7 +82,7 @@
       "id": "espn-nhl-general",
       "label": "ESPN NHL",
       "team": "sabres",
-      "itemCount": 1,
+      "itemCount": 0,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "id": "espn-soccer-usmnt",
       "label": "ESPN Soccer",
       "team": "usmnt",
-      "itemCount": 1,
+      "itemCount": 0,
       "error": null
     },
     {
@@ -176,6 +176,149 @@
   ],
   "stories": [
     {
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/article/friday-four-burning-questions-to-be-answered-for-wild-and-quinn-hughes/",
+      "team": "sabres",
+      "title": "Friday Four: Burning questions to be answered for Wild and Quinn Hughes",
+      "summary": "Will he stay or will he go? \nThere are plenty of things to consider when it comes to Quinn Hughes and the Wild. Michael Amato breaks them down.",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T15:11:03.000Z",
+      "link": "https://www.sportsnet.ca/nhl/article/friday-four-burning-questions-to-be-answered-for-wild-and-quinn-hughes/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267865-sort-of-ot-miamis-last-playoff-win/",
+      "team": "bills",
+      "title": "(sort of) OT: Miami's last playoff win...",
+      "summary": "Saw this crazy stat today...since Miami's last playoff win there have been TWO HUNDRED AND EIGHTY SEVEN (edit: 296) playoff games played.\n\n\n\n\t \n\n\n\n\tFor perspective, there have only been 60 Super Bowls.\n\n\n\n\t \n\n\n\n\tThat's some insane ineptitude.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T14:35:15.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267865-sort-of-ot-miamis-last-playoff-win/"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/what-bills-fans-can-expect-at-highmark-stadium-for-week-15-vs-bears",
+      "team": "bills",
+      "title": "What Bills fans can expect at Highmark Stadium for Week 15 vs. Bears",
+      "summary": "Everything going on at Highmark Stadium for Week 15 vs. Chicago Bears",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T14:29:50.000Z",
+      "link": "https://www.buffalobills.com/news/what-bills-fans-can-expect-at-highmark-stadium-for-week-15-vs-bears"
+    },
+    {
+      "id": "espn-bills::50803269",
+      "team": "bills",
+      "title": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "summary": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+      "source": "ESPN · NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T14:13:43Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/147735/bills-news-previewing-the-bears",
+      "team": "bills",
+      "title": "Bills news: Previewing the Bears",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T14:01:05.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-news/147735/bills-news-previewing-the-bears"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/week-15-afc-playoff-picture-2026-who-bills-fans-should-root-for",
+      "team": "bills",
+      "title": "Week 15 AFC Playoff Picture 2026 & who Bills fans should root for",
+      "summary": "There are two scenarios in Week 15 where the Bills can officially clinch the AFC East",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T13:00:49.000Z",
+      "link": "https://www.buffalobills.com/news/week-15-afc-playoff-picture-2026-who-bills-fans-should-root-for"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/buffalo-bills-squishys-now-available-at-wegmans",
+      "team": "bills",
+      "title": "Buffalo Bills Squishys now available at Wegmans",
+      "summary": "The stretchable, squeezable toy comes in two variants - a mini football featuring the iconic Charging Buffalo logo and the Bills beloved mascot, Billy Buffalo.",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T12:59:49.000Z",
+      "link": "https://www.buffalobills.com/news/buffalo-bills-squishys-now-available-at-wegmans"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147981/should-the-buffalo-bills-play-greg-rousseau-vs-chicago-bears",
+      "team": "bills",
+      "title": "Should the Buffalo Bills play Greg Rousseau vs. Chicago Bears?",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T12:02:43.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147981/should-the-buffalo-bills-play-greg-rousseau-vs-chicago-bears"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-discussion/147931/san-francisco-49ers-at-los-angeles-chargers-week-15-tnf-fan-discussion",
+      "team": "bills",
+      "title": "San Francisco 49ers at Los Angeles Chargers, Week 15 ‘TNF’ fan discussion",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T11:35:48.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-discussion/147931/san-francisco-49ers-at-los-angeles-chargers-week-15-tnf-fan-discussion"
+    },
+    {
+      "id": "espn-bills::50811996",
+      "team": "bills",
+      "title": "A look at Week 15's biggest games through the Next Gen lens",
+      "summary": "Here's an advanced metrics look at Browns vs. Giants, Bears vs. Bills and Patriots vs. Chiefs.",
+      "source": "ESPN · Marc Raimondi",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T11:00:24Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50811996/next-gen-bears-bills-chiefs-patriots-browns-giants"
+    },
+    {
+      "id": "espn-sabres::50810183",
+      "team": "sabres",
+      "title": "NHL Tonight: Hurricanes-Avalanche highlights Friday's eight-game schedule",
+      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "source": "ESPN · ESPN staff",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T10:48:00Z",
+      "link": "https://www.espn.com/nhl/story/_/id/50810183/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
+      "id": "espn-sabres::50810555",
+      "team": "sabres",
+      "title": "NHL Power Rankings: A lucky or unlucky player for all 32 teams",
+      "summary": "Which players are due for a rebound -- or a downturn? Here's one for each club, plus the new 1-32 poll.",
+      "source": "ESPN · Sean Allen and Victoria Matiash",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T10:43:00Z",
+      "link": "https://www.espn.com/nhl/story/_/id/50810555/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections"
+    },
+    {
+      "id": "espn-sabres::50816651",
+      "team": "sabres",
+      "title": "Colorado takes on Carolina after Roy's hat trick",
+      "summary": "Carolina Hurricanes (26-5-3, in the Metropolitan Division) vs. Colorado Avalanche (21-9-4, in the Central Division)",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T09:10:45Z",
+      "link": "http://www.espn.com/nhl/preview?gameId=401892959"
+    },
+    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267864-brady-has-a-legit-shot-at-the-sb-imo/",
       "team": "bills",
       "title": "Brady has a legit shot at the SB IMO",
@@ -207,6 +350,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-18T06:15:32Z",
       "link": "http://www.espn.com/nhl/recap?gameId=401892953"
+    },
+    {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-coach-lindy-ruff-showing-trust-in-goalies-colten-ellis-and-ukko-pekka-luukkonen-during-rotation/",
+      "team": "sabres",
+      "title": "Sabres coach Lindy Ruff showing trust in goalies Colten Ellis and Ukko-Pekka Luukkonen during rotation",
+      "summary": "BUFFALO – When the Sabres fell behind 2-0 less than seven minutes into Monday’s game in Ottawa, coach Lindy Ruff said he never considered yanking goalie Colten Ellis.\nThe Sabres’ atrocious start that afternoon couldn’t be pinned on Ellis, mind you. Still, coaches sometimes make a goaltending change to ignite their struggling team.\nRuff stuck with Ellis, who rewarded his faith by stopping 14 of the final 15 shots he faced during the Sabres’ come-from-behind ... Read the full article \nThe post Sabres coach Lindy Ruff showing trust in goalies Colten Ellis and Ukko-Pekka Luukkonen during rotation first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-18T05:35:05.000Z",
+      "link": "https://www.buffalohockeybeat.com/sabres-coach-lindy-ruff-showing-trust-in-goalies-colten-ellis-and-ukko-pekka-luukkonen-during-rotation/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267862-short-clip-of-a-marv-levy-interview/",
@@ -253,15 +407,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/267861-hunters-hope-passing-the-torch-auction/"
     },
     {
-      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
-      "team": "usmnt",
-      "title": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
-      "summary": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
-      "source": "ESPN Soccer",
-      "sourceType": "league",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267860-happy-12-17-day/",
+      "team": "bills",
+      "title": "Happy 12-17 Day!",
+      "summary": "Credit to BILLS MAFIA page on Facebook.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-18T01:16:52.000Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban"
+      "publishedAt": "2026-12-18T01:05:14.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267860-happy-12-17-day/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267859-week-15-around-the-nfl-no-bills-talk-please/",
@@ -275,17 +429,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/267859-week-15-around-the-nfl-no-bills-talk-please/"
     },
     {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-coach-lindy-ruff-showing-trust-in-goalies-colten-ellis-and-ukko-pekka-luukkonen-during-rotation/",
-      "team": "sabres",
-      "title": "Sabres coach Lindy Ruff showing trust in goalies Colten Ellis and Ukko-Pekka Luukkonen during rotation",
-      "summary": "BUFFALO – When the Sabres fell behind 2-0 less than seven minutes into Monday’s game in Ottawa, coach Lindy Ruff said he never considered yanking goalie Colten Ellis.\nThe Sabres’ atrocious start that afternoon couldn’t be pinned on Ellis, mind you. Still, coaches sometimes make a goaltending change to ignite their struggling team.\nRuff stuck with Ellis, who rewarded his faith by stopping 14 of the final 15 shots he faced during the Sabres’ come-from-behind ... Read the full article \nThe post Sabres coach Lindy Ruff showing trust in goalies Colten Ellis and Ukko-Pekka Luukkonen during rotation first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-18T00:35:05.000Z",
-      "link": "https://www.buffalohockeybeat.com/sabres-coach-lindy-ruff-showing-trust-in-goalies-colten-ellis-and-ukko-pekka-luukkonen-during-rotation/"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267858-smash-mouth-playing-halftime-of-billsbears-game/",
       "team": "bills",
       "title": "Smash Mouth Playing Halftime of Bills/Bears Game",
@@ -295,17 +438,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-18T00:29:58.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267858-smash-mouth-playing-halftime-of-billsbears-game/"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-discussion/147931/san-francisco-49ers-at-los-angeles-chargers-week-15-tnf-fan-discussion",
-      "team": "bills",
-      "title": "San Francisco 49ers at Los Angeles Chargers, Week 15 ‘TNF’ fan discussion",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T22:25:21.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-discussion/147931/san-francisco-49ers-at-los-angeles-chargers-week-15-tnf-fan-discussion"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/147924/buffalo-bills-wr-dj-moore-lands-on-injury-report-thursday",
@@ -339,17 +471,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-17T21:35:28.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267857-hypothetical-bills-super-bowl-question-on-wgr-today/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267856-fantasy-matchup-85-bears-vs-90-bills/",
-      "team": "bills",
-      "title": "Fantasy Matchup: 85 Bears v.s. 90 Bills",
-      "summary": "I normally hate these type of questions but seeing as there is only a 5 year difference between the teams and in the same era I think it's a reasonable fantasy discussion\n\n\n\n\tArguably the two best teams in each franchise's history.  How would that game play out between the vaunted 85 Bears Defense and the innovative K-Gun Bills Offense?\n\n\n\n\t \n\n\n\n\tI have so much respect for the 85 Bears Defense but pretty sure they didn't see any Offenses on the level of the 90 Bills during that season.  Also think the skill level of Chicago's Offense and Bills Defense back then would be comparable. Would have been a Hell of a game to watch",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T21:17:41.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267856-fantasy-matchup-85-bears-vs-90-bills/"
     },
     {
       "id": "bills-official::https://www.buffalobills.com/news/bills-vs-bears-breakdown-what-advanced-stats-say-about-the-primetime-week-15-matchup",
@@ -440,17 +561,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/267854-autopsy-on-aj-browns-season-which-is-now-over/"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147788/have-the-buffalo-bills-josh-allen-silenced-doubters-ahead-of-week-15",
-      "team": "bills",
-      "title": "Have the Buffalo Bills & Josh Allen silenced doubters ahead of Week 15?",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T17:00:58.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147788/have-the-buffalo-bills-josh-allen-silenced-doubters-ahead-of-week-15"
-    },
-    {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/147893/buffalo-bills-sign-former-patriots-safety",
       "team": "bills",
       "title": "Buffalo Bills sign former Patriots safety to practice squad",
@@ -482,28 +592,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-17T16:21:51.000Z",
       "link": "https://www.starsandstripesfc.com/uswnt-news/47537/emma-hayes-reveals-uswnt-january-camp-roster"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267852-any-idea-when-we-will-know-when-the-jets-game-will-be-played/",
-      "team": "bills",
-      "title": "Any idea when we will know when the Jets game will be played?",
-      "summary": "Trying to secure travel plans for the Jets game, Do we have any idea when the NFL will  finalize the last week of the regular season? I went to NFL.com and all games are \"TBD\"",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T15:19:40.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267852-any-idea-when-we-will-know-when-the-jets-game-will-be-played/"
-    },
-    {
-      "id": "espn-nhl-general::https://www.espn.com/nhl/story/_/id/50803676/nhl-2026-27-quinn-hughes-minnesota-wild-trade-rumors-contract-future",
-      "team": "sabres",
-      "title": "Wysh List: Will the Minnesota Wild keep Quinn Hughes?",
-      "summary": "Just over one year since the elite defenseman's trade from Vancouver, Hughes' future team beyond 2026-27 remains uncertain.",
-      "source": "ESPN NHL",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T15:17:21.000Z",
-      "link": "https://www.espn.com/nhl/story/_/id/50803676/nhl-2026-27-quinn-hughes-minnesota-wild-trade-rumors-contract-future"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147880/buffalo-bills-trending-up-trending-down-beating-the-nfls-best-third-down-defense-starts-with-these-bills",
@@ -583,6 +671,17 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147840/buffalo-bills-week-15-rooting-interests-time-to-take-the-afc-east"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267848-id-rest-everyone-even-slightly-injured-this-game-doesnt-mean-much-denver-is-for-the-1-seed/",
+      "team": "bills",
+      "title": "I'd rest everyone even slightly injured ; This game doesn't mean much , Denver is for the 1 seed",
+      "summary": "Pretty simple, Win or lose on Saturday, assuming Denver wins their next 3 , which they'll be heavy favorites and Bills beat Mia/NYJ , this Bears game has no impact on the 1 seed..\n\n\n\n\t \n\n\n\n\tNow obviously anything can happen, Denver could lose to LV NE or LAC but will be favorites and Bills will be favorites vs Mia and the Jets \n\n\n\n\t \n\n\n\n\tBasically, if we win or lose Saturday, it doesn't matter if we lose to Denver and finished with the same record... \n\n\n\n\t \n\n\n\n\tThe only advantage i guess would be the ability to rest starters vs the Jets, but do we want to rest them missing 2 weeks??\n\n\n\n\t \n\n\n\n\tI want to win vs Da Bears but it really has no impact if we lose to Denver and they handle business. So rest any guys banged up even slightly and have them close to 100% for the Denver game\n\n\n\n\t \n\n\n\n\tIf we lose Saturday and beat Den, we still control the 1 seed\n\n\n\n\t \n\n\n\n\tIf we win Saturday and lose to Den, they control the 1 seed (assuming they beat LV)",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-17T08:53:06.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267848-id-rest-everyone-even-slightly-injured-this-game-doesnt-mean-much-denver-is-for-the-1-seed/"
+    },
+    {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47529/2027-womens-world-cup-an-initial-look-at-group-h",
       "team": "usmnt",
       "title": "2027 Women’s World Cup: An initial look at Group H",
@@ -616,17 +715,6 @@
       "link": "https://www.starsandstripesfc.com/athletes-in-focus/47507/ssfc-spotlight-jordan-silkowitz-pushing-for-uswnt-spot"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/147860/bills-bears-each-add-a-defender-to-wednesdays-injury-report",
-      "team": "bills",
-      "title": "Bills, Bears each add a defender to Wednesday’s injury report",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T22:36:07.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-injuries/147860/bills-bears-each-add-a-defender-to-wednesdays-injury-report"
-    },
-    {
       "id": "bills-official::https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15",
       "team": "bills",
       "title": "Top Storylines for Bills vs. Bears | Week 15",
@@ -636,61 +724,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-16T21:07:14.000Z",
       "link": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-bears-week-15"
-    },
-    {
-      "id": "espn-sabres::50801137",
-      "team": "sabres",
-      "title": "Hurricanes visit the Mammoth after Blake's 2-goal game",
-      "summary": "Carolina Hurricanes (26-4-3, in the Metropolitan Division) vs. Utah Mammoth (19-13-4, in the Central Division)",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T19:22:34Z",
-      "link": "http://www.espn.com/nhl/preview?gameId=401892953"
-    },
-    {
-      "id": "bills-official::https://www.buffalobills.com/news/josh-allen-earns-afc-offensive-player-of-the-week-week-14-2026",
-      "team": "bills",
-      "title": "Josh Allen earns AFC Offensive Player of the Week | Week 14 2026",
-      "summary": "Josh Allen earns AFC Offensive Player of the Week honors for the 20th time in his career",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T16:59:38.000Z",
-      "link": "https://www.buffalobills.com/news/josh-allen-earns-afc-offensive-player-of-the-week-week-14-2026"
-    },
-    {
-      "id": "bills-official::https://www.buffalobills.com/news/it-wasn-t-the-standard-why-the-bills-defense-is-motivated-to-bounce-back-in-home-matchup-versus-bears",
-      "team": "bills",
-      "title": "'It wasn't the standard' | Why the Bills defense is motivated to bounce back in home matchup versus Bears",
-      "summary": "Buffalo begins its game preparation by learning from last week's struggles defensively",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T16:43:41.000Z",
-      "link": "https://www.buffalobills.com/news/it-wasn-t-the-standard-why-the-bills-defense-is-motivated-to-bounce-back-in-home-matchup-versus-bears"
-    },
-    {
-      "id": "espn-bills::50792623",
-      "team": "bills",
-      "title": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
-      "summary": "With the College Football Playoff on deck, Field Yates is projecting which NFL draft prospects could go in Round 1 -- including four QBs in the top 10.",
-      "source": "ESPN · Field Yates",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T16:14:04Z",
-      "link": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions"
-    },
-    {
-      "id": "espn-bills::50799593",
-      "team": "bills",
-      "title": "Why Stephen A. says Bears-Bills game is more important for Chicago",
-      "summary": "Why Stephen A. says Bears-Bills game is more important for Chicago",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T15:43:24Z",
-      "link": "https://www.espn.com/video/clip/_/id/50799593/why-stephen-says-bears-bills-game-more-important-chicago"
     },
     {
       "id": "bandits-official::https://bandits.com/gurts-fast-break-back-to-the-boards/",
@@ -803,17 +836,6 @@
       "link": "https://bandits.com/bandits-announce-2026-27-roster/"
     },
     {
-      "id": "espn-sabres::50790133",
-      "team": "sabres",
-      "title": "NHL Tonight: What to watch in Flyers-Rangers, Wednesday's other three games",
-      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-      "source": "ESPN · ESPN staff",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T11:08:18Z",
-      "link": "https://www.espn.com/nhl/story/_/id/50790133/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/after-late-hiccups-tage-thompsons-ot-heroics-helps-sabres-extend-win-streak/",
       "team": "sabres",
       "title": "After late hiccups, Tage Thompson’s OT heroics helps Sabres extend win streak",
@@ -847,37 +869,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/267832-bucky-irving-what-is-going-on-the-latest/"
     },
     {
-      "id": "espn-sabres::50794749",
-      "team": "sabres",
-      "title": "Blake, Stankoven lead Hurricanes past Blue Jackets 8-2 for fifth straight win",
-      "summary": "— Jackson Blake scored twice and added two assists as the Carolina Hurricanes beat Columbus 8-2 on Tuesday night for their fifth straight win.",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-16T02:49:32Z",
-      "link": "http://www.espn.com/nhl/recap?gameId=401892936"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267830-week-15-dabears-v-dabills-predict-the-score/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267824-are-nickel-city-unis-out-for-bears-game-update-yes/",
       "team": "bills",
-      "title": "Week 15, DaBears v. DaBills, PREDICT THE SCORE!",
-      "summary": "DaBears come into Highmark Saturday night to take on DaBills.  The Bills are coming off the big win at \"the frozen tundra of Lambeau Field\", while DaBears squeaked by the hapless Fish.  Will Josh continue where he left off last week?  Will Rome Odunze have his way with the Bills DBs?\n\n\n\n\t \n\n\n\n\tI say Yes and Yes.  DaBears are the real deal.  Rome Odunze will get his, but Josh will shine here.  His ability to break down a defense is simply amazing.  This is December Josh (albeit a week late).  I just think that Josh at his best is the best QB of all-time.  This is a close one, but the Bills pull away and put up a Scorigami:\n\t \n\n\n\n\tDaBears - 31\n\n\n\n\tBeews - 40\n\n\n\n\t \n\n\n\n\tPrevious winners:\n\n\n\n\t \n\n\n\n\tWeek 1 - @colin\n\n\n\n\tWeek 2 - @Freddie's Dead, @HappyDays, @Big Turk\n\n\n\n\tWeek 3 - @Robert Paulson\n\n\n\n\tWeek 4 - @RiotAct\n\n\n\n\tWeek 5 - @Sojourner\n\n\n\n\tWeek 6 - @Reks Ryan, @SydneyBillsFan\n\n\n\n\tWeek 7 - BYE\n\n\n\n\tWeek 8 - @Ridgewaycynic2013, @Ray Stonada\n\n\n\n\tWeek 9 - @BontitaBills\n\n\n\n\tWeek 10 - @agilen, @BigdaddyinOrlando, @eball\n\n\n\n\tWeek 11 - @Dr.Sack\n\n\n\n\tWeek 12 - @27yankees\n\n\n\n\tWeek 13 - @Virgil\n\n\n\n\tWeek 14 - @Freddie's Dead, @gjv\n\n\n\n\t \n\n\n\n\tI've been kicking around this idea ever since I won PREDICT THE SCORE in week 2 against the Lions.  With my win last week against the Cheeseheads, I've come up with the season-long PREDICT THE SCORE contest.  For every week, I hand out points, 3 for gold, 2 for silver, 1 for bronze, with a bonus point for the perfecto.  With that in mind, I just tabulated all the scores from week 1, so here it is (ow, just dislocated my shoulder patting myself on the back):\n\n\n\n\t \n\n\n\n\t@Freddie's Dead - 9 \n\t@gjv - 5 \n\t@BontitaBills - 5 \n\t@Ridgewaycynic2013 - 5 \n\t@RiotAct - 5 \n\t@agilen - 4 \n\t@Big Turk - 4 \n\t@HappyDays - 4 \n\t@Reks Ryan - 4 \n\t@Sojourner - 4 \n\t@SunDSolar - 4 \n\t@SydneyBillsFan - 4 \n\t@Virgil - 4 \n\t@27yankees - 4 \n\t@colin - 3 \n\t@eball - 3 \n\t@frostbitmic - 3 \n\t@BigdaddyinOrlando - 3 \n\t@CSBill - 3 \n\t@Dr.Sack - 3 \n\t@Ray Stonada - 3 \n\t@Robert Paulson - 3 \n\t@behind a post WMS69 - 2 \n\t@sfbillsfan - 2 \n\t@stuvian - 2 \n\t@Brianmoorman4jesus  - 2  \n\t@BuffaloBillies - 2  \n\t@BuffaloBillyG - 2  \n\t@BuffaloMatt - 2  \n\t@Chicharito - 2  \n\t@CircleTheWagons99 - 2  \n\t@DrBob806 - 2  \n\t@Gregg - 2  \n\t@Nephilim17 - 2  \n\t@Puckman5 - 2  \n\t@RobbRiddick - 2  \n\t@f0neguy - 1  \n\t@gonzo1105 - 1  \n\t@ticketssince61 - 1  \n\t@zow2 - 1  \n\t@Behindenemylines - 1  \n\t@Captain Quint - 1  \n\t@HOUSE - 1  \n\t@LyndonvilleBill - 1  \n\t@MarkyMannn - 1  \n\t@Nuncha - 1  \n\t@QLBillsFan - 1",
+      "title": "Are Nickel City unis OUT for Bears game? (Update: Yes!)",
+      "summary": "",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-16T01:56:15.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267830-week-15-dabears-v-dabills-predict-the-score/"
-    },
-    {
-      "id": "bills-official::https://www.buffalobills.com/news/top-media-reactions-to-bills-comeback-win-at-lambeau-against-packers",
-      "team": "bills",
-      "title": "Top media reactions to Bills' comeback win at Lambeau against Packers",
-      "summary": "Social media praise for Josh Allen, James Cook and Joe Brady",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-15T17:59:00.000Z",
-      "link": "https://www.buffalobills.com/news/top-media-reactions-to-bills-comeback-win-at-lambeau-against-packers"
+      "publishedAt": "2026-12-15T17:47:26.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267824-are-nickel-city-unis-out-for-bears-game-update-yes/"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/latest-news/47516/us-soccer-names-nominees-for-end-of-the-year-awards",
@@ -889,6 +889,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-14T18:52:08.000Z",
       "link": "https://www.starsandstripesfc.com/latest-news/47516/us-soccer-names-nominees-for-end-of-the-year-awards"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267804-pats-release-barmore/",
+      "team": "bills",
+      "title": "Pats release Barmore",
+      "summary": "",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-14T18:26:22.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267804-pats-release-barmore/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267802-game-week-thread-bears-at-bills-satnf/",
@@ -1001,17 +1012,6 @@
       "link": "https://www.buffalohockeybeat.com/sabres-noah-ostlund-progressing-from-injury-could-start-skating-soon-glut-of-centers-made-ryan-mcleod-expendable/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267767-bills-at-green-bay-12132026-post-game-thread-820-pm-kickoff/",
-      "team": "bills",
-      "title": "Bills at Green Bay 12/13/2026 Post Game Thread - 8:20 PM Kickoff",
-      "summary": "Go Bills!\n\n\n\n\t \n\n\n\n\tPost your thoughts following the game here.\n\n\n\n\t \n\n\n\n\tThread opened at end of the game.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-12T20:13:32.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267767-bills-at-green-bay-12132026-post-game-thread-820-pm-kickoff/"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/in-acquiring-braden-schneider-in-trade-sabres-addressed-their-biggest-need/",
       "team": "sabres",
       "title": "In acquiring Braden Schneider in trade, Sabres addressed their biggest need",
@@ -1043,17 +1043,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-12T05:33:06.000Z",
       "link": "https://www.buffalohockeybeat.com/ryan-mcleods-struggles-made-trade-by-sabres-inevitable/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267756-we-lose-1-more-game-this-season/",
-      "team": "bills",
-      "title": "**WE LOSE 1 MORE GAME THIS SEASON**",
-      "summary": "-Call me crazy, call me a homer, whatever—I’m planting my flag right now. We lose at most ONE game from here on out. And honestly, the only exception to that is if we already have the 1-seed locked up and we’re resting starters in the final week of the regular season.\n\n\n\n\tThink about the sheer amount of bulletin board material this team has been fed lately. Everyone has had something to say:\n\n\n\n\tDoubting the coaching staff\n\n\n\n\tQuestioning JA17\n\n\n\n\tWriting off the wide receivers\n\n\n\n\tActing like this defense isn't built to hold up\n\n\n\n\tEnough is enough. This team is going to come out guns blazing. The offense is about to come back full force, find its rhythm, and remind the entire league what happens when Josh Allen is locked in. Meanwhile, this defense is the real deal—they're hungry, they're physical, and they are about to crank up the heat on opposing QBs down the stretch.\n\n\n\n\tLet the talking heads keep doubting. They just woke a sleeping giant.\n\n\n\n\tThis is it. Super Bowl year. Go Bills! 🦬🔴🔵",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-11T19:50:37.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267756-we-lose-1-more-game-this-season/"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47483/uswnt-to-face-philippines-ireland-and-sweden-in-2027-womens-world-cup-group-stage",
@@ -1122,15 +1111,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/267207-bills-release-cjgj-update-he-finally-speaks-out/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266859-the-nostalgia-thread/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/265529-aj-brown-to-pats-for-2028-1st-2027-5th/",
       "team": "bills",
-      "title": "The nostalgia thread",
-      "summary": "I’ve started following some accounts that post significant games and memorable Bills plays from the past. They always strike a chord with me and I want to share but don’t know where, so I’m starting this thread. \n\t \n\n\n\n\tok so I cannot believe this game was 5 years ago already. I remember clear as day bc I was off that Monday for Columbus Day and listened to sports radio all day in my glory! Also I remember Spencer brown talking about growing up in the Midwest and sitting in the garage watching and waiting out a storm and I could totally relate having lived in the Midwest now for 30 years.",
+      "title": "AJ Brown to Pats for 2028 1st & 2027 5th",
+      "summary": "There it is. I was hoping that it was a 2027 1st round pick going out.  I’m still not scared at all of the Pats.",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-10-10T22:21:40.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/266859-the-nostalgia-thread/"
+      "publishedAt": "2026-06-01T20:25:49.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/265529-aj-brown-to-pats-for-2028-1st-2027-5th/"
     }
   ]
 }
