@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:30:11.412Z",
+  "generatedAt": "2026-12-19T08:29:08.314Z",
   "sources": [
     {
       "id": "bills-official",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 2,
+      "itemCount": 4,
       "error": null
     },
     {
@@ -151,9 +151,9 @@
     },
     {
       "team": "sabres",
-      "state": "live",
-      "headline": "1 - 2",
-      "detail": "vs MTL · P3"
+      "state": "final",
+      "headline": "Final · W 4-3",
+      "detail": "vs MTL"
     },
     {
       "team": "bandits",
@@ -176,15 +176,59 @@
   ],
   "stories": [
     {
-      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/canadiens-suzuki-opens-scoring-against-sabres-in-second-period/",
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/nhl-highlights-islanders-3-golden-knights-2-ot/",
       "team": "sabres",
-      "title": "Canadiens’ Suzuki opens scoring against Sabres in second period",
-      "summary": "Nick Suzuki gets the Canadiens on the board with a second-period goal against the Buffalo Sabres, giving Montreal the early lead.",
+      "title": "NHL Highlights: Islanders 3, Golden Knights 2 (OT)",
+      "summary": "Quinn Finley scored his first NHL goal, adding an assist, while Matthew Barzal scored the overtime winner, as the New York Islanders took down the Vegas Golden Knights 3-2.",
       "source": "Sportsnet",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-19T01:54:37.000Z",
-      "link": "https://www.sportsnet.ca/nhl/video/canadiens-suzuki-opens-scoring-against-sabres-in-second-period/"
+      "publishedAt": "2026-12-19T06:08:53.000Z",
+      "link": "https://www.sportsnet.ca/nhl/video/nhl-highlights-islanders-3-golden-knights-2-ot/"
+    },
+    {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/zach-benson-seals-win-as-sabres-beat-canadiens-set-nhl-ot-record-jason-zucker-leaves-game-injured/",
+      "team": "sabres",
+      "title": "Zach Benson seals win as Sabres beat Canadiens, set NHL OT record; Jason Zucker leaves game injured",
+      "summary": "BUFFALO – Seven months after they hosted the Montreal Canadiens in Game 7 of the Eastern Conference semifinal, the Sabres find themselves trying to climb into a playoff spot.\nFor more than two months, each time they seemed to find a groove and earn a victory that felt like it could transform their season, they took a step back.\nBut now, things finally appear to be changing.\n\nTo wit: on Friday, the Sabres roared back ... Read the full article \nThe post Zach Benson seals win as Sabres beat Canadiens, set NHL OT record; Jason Zucker leaves game injured first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-19T05:28:34.000Z",
+      "link": "https://www.buffalohockeybeat.com/zach-benson-seals-win-as-sabres-beat-canadiens-set-nhl-ot-record-jason-zucker-leaves-game-injured/"
+    },
+    {
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/article/canadiens-blow-playoff-like-game-in-loss-to-sabres/",
+      "team": "sabres",
+      "title": "Canadiens blow playoff-like game in loss to Sabres",
+      "summary": "Big game, huge loss for the Montreal Canadiens, who led the Buffalo Sabres 3-1 approaching the halfway point of the third period and ended up losing 4-3 just seconds into overtime.",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-19T04:44:41.000Z",
+      "link": "https://www.sportsnet.ca/nhl/article/canadiens-blow-playoff-like-game-in-loss-to-sabres/"
+    },
+    {
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/nhl-highlights-sabres-4-canadiens-3-ot/",
+      "team": "sabres",
+      "title": "NHL Highlights: Sabres 4, Canadiens 3 (OT)",
+      "summary": "Zach Benson scores the overtime winner to lift the Buffalo Sabres past the Montreal Canadiens, while Tage Thompson records a three-point night with a goal and two assists.",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-19T03:46:04.000Z",
+      "link": "https://www.sportsnet.ca/nhl/video/nhl-highlights-sabres-4-canadiens-3-ot/"
+    },
+    {
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/article/canadiens-blow-late-lead-to-sabres-fall-in-ot/",
+      "team": "sabres",
+      "title": "Sabres set NHL record with overtime wins in four straight games",
+      "summary": "The Buffalo Sabres became the first team in NHL history to win in overtime in four consecutive games Friday night.",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-19T03:38:03.000Z",
+      "link": "https://www.sportsnet.ca/nhl/article/canadiens-blow-late-lead-to-sabres-fall-in-ot/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267868-college-football-playoff-thread/",
@@ -198,15 +242,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/267868-college-football-playoff-thread/"
     },
     {
-      "id": "sportsnet-nhl::sportsnet.ca/hockey/nhl/games/3934ad24-fe68-441b-9852-c01e68e128b5",
-      "team": "sabres",
-      "title": "Canadiens Live Tracker: Montreal vs. Buffalo",
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147910/buffalo-bills-vs-chicago-bears-week-15-qa",
+      "team": "bills",
+      "title": "Buffalo Bills vs. Chicago Bears Week 15 Q&A",
       "summary": "",
-      "source": "Sportsnet",
-      "sourceType": "league",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-19T00:21:18.000Z",
-      "link": "sportsnet.ca/hockey/nhl/games/3934ad24-fe68-441b-9852-c01e68e128b5"
+      "publishedAt": "2026-12-19T00:11:27.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147910/buffalo-bills-vs-chicago-bears-week-15-qa"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/usmnt-roberto-martinez-head-coach-replace-mauricio-pochettino/",
@@ -383,17 +427,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-18T18:47:13.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-history/147761/james-cook-josh-allen-chase-nfl-records-in-bills-bears-matchup"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147960/buffalo-bills-set-to-take-on-the-mathematics-defying-chicago-bears",
-      "team": "bills",
-      "title": "Buffalo Bills set to take on the mathematics-defying Chicago Bears",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-18T18:44:24.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147960/buffalo-bills-set-to-take-on-the-mathematics-defying-chicago-bears"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148002/bills-playoff-scenarios-trevor-lawrence-injury-could-help-buffalo-clinch-1-seed-on-christmas",
@@ -726,17 +759,6 @@
       "link": "https://www.buffalobills.com/news/bills-and-argonauts-surprise-toronto-flag-football-coach-with-tickets-to-super-bowl-lxi"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147912/james-cook-didnt-see-as-many-heavy-boxes-as-usual-in-buffalo-bills-win-over-packers",
-      "team": "bills",
-      "title": "James Cook didn’t see as many heavy boxes as usual in Buffalo Bills win over Packers",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T18:37:32.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147912/james-cook-didnt-see-as-many-heavy-boxes-as-usual-in-buffalo-bills-win-over-packers"
-    },
-    {
       "id": "bills-official::https://www.buffalobills.com/news/buffalo-bills-announce-2026-inspire-change-changemaker-and-grants",
       "team": "bills",
       "title": "Buffalo Bills announce 2026 Inspire Change Changemaker and Grants",
@@ -781,17 +803,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/267855-cole-beasley-is-watching/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267854-autopsy-on-aj-browns-season-which-is-now-over/",
-      "team": "bills",
-      "title": "autopsy on AJ Brown's season, which is now over",
-      "summary": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/a-j-browns-season-ends-with-11-catches-and-the-highest-drop-rate-in-the-nfl",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T17:05:48.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267854-autopsy-on-aj-browns-season-which-is-now-over/"
-    },
-    {
       "id": "espn-sabres::50800552",
       "team": "sabres",
       "title": "NHL Tonight: Keys to Devils-Maple Leafs, Thursday's seven other games",
@@ -825,15 +836,15 @@
       "link": "https://www.starsandstripesfc.com/uswnt-news/47537/emma-hayes-reveals-uswnt-january-camp-roster"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/147880/buffalo-bills-trending-up-trending-down-beating-the-nfls-best-third-down-defense-starts-with-these-bills",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267850-lamp-gender-reveal-during-bills-bears-game/",
       "team": "bills",
-      "title": "Buffalo Bills trending up, trending down: Beating the NFL’s best third-down defense starts with these Bills",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
+      "title": "(LAMP) Gender Reveal During Bills Bears Game",
+      "summary": "The wife and I are going to the game on Saturday. We were given an envelope with the gender of our baby after this past ultrasound and we don’t know the gender. (she’s 20 weeks) \n\n\n\n\t \n\n\n\n\tOur plan is to get there at 6:15 when the gates open and get one of the players to do the reveal for us. I saw a video on Matt Bove’s instagram that another couple did this and it gave us the idea! \n\n\n\n\t \n\n\n\n\tWe should know by kickoff what the gender is. Our seats are right near the field so when you’re watching Saturday you’ll see us in the left corner end zone near the charge bar with a big sign revealing the gender (fun way to tell the family too) . It’s visible from the tv broadcast (whichever team is going right to left at any given point)\n\n\n\n\t \n\n\n\n\tAny tips or suggestions?\n\t \n\n\n\n\tGo Bills",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-17T14:56:02.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/147880/buffalo-bills-trending-up-trending-down-beating-the-nfls-best-third-down-defense-starts-with-these-bills"
+      "publishedAt": "2026-12-17T13:36:26.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267850-lamp-gender-reveal-during-bills-bears-game/"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47529/2027-womens-world-cup-an-initial-look-at-group-h",
@@ -1098,17 +1109,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-12T16:29:02.000Z",
       "link": "https://www.starsandstripesfc.com/social-video-twitter/47493/usa-soccercast-episode-207-womens-world-cup-draw-reactions"
-    },
-    {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/ryan-mcleods-struggles-made-trade-by-sabres-inevitable/",
-      "team": "sabres",
-      "title": "Ryan McLeod’s struggles made trade by Sabres inevitable",
-      "summary": "BUFFALO – Centers are a precious commodity in the NHL, and in Ryan McLeod, the Sabres traded a speedy, two-way pivot coming off a career-high point total.\nLess than 18 months ago, McLeod signed a four-year, $20 million contract extension following a breakout 20-goal, 53-point campaign in 2024-25.\nLast season, he recorded 40 assists and 54 points, numbers that ranked fourth and third, respectively, on the Sabres. His plus-25 rating ranked third. He scored an ... Read the full article \nThe post Ryan McLeod’s struggles made trade by Sabres inevitable first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-12T05:33:06.000Z",
-      "link": "https://www.buffalohockeybeat.com/ryan-mcleods-struggles-made-trade-by-sabres-inevitable/"
     },
     {
       "id": "cbs-nhl::https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/",
