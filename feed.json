@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:26:08.994Z",
+  "generatedAt": "2026-12-19T02:30:11.412Z",
   "sources": [
     {
       "id": "bills-official",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 1,
+      "itemCount": 2,
       "error": null
     },
     {
@@ -151,9 +151,9 @@
     },
     {
       "team": "sabres",
-      "state": "final",
-      "headline": "Final · W 4-3",
-      "detail": "vs CGY"
+      "state": "live",
+      "headline": "1 - 2",
+      "detail": "vs MTL · P3"
     },
     {
       "team": "bandits",
@@ -176,15 +176,37 @@
   ],
   "stories": [
     {
-      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/canadiens-reflect-on-game-7-winner-focused-on-matchup-vs-sabres/",
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/canadiens-suzuki-opens-scoring-against-sabres-in-second-period/",
       "team": "sabres",
-      "title": "Canadiens reflect on Game 7 winner, focused on matchup vs. Sabres",
-      "summary": "Montreal Canadiens players Alex Newhook and Noah Dobson, as well as head coach Martin St. Louis speak to media about the Game 7 victory from last season and focus on their matchup against the Buffalo Sabres.",
+      "title": "Canadiens’ Suzuki opens scoring against Sabres in second period",
+      "summary": "Nick Suzuki gets the Canadiens on the board with a second-period goal against the Buffalo Sabres, giving Montreal the early lead.",
       "source": "Sportsnet",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-18T21:35:58.000Z",
-      "link": "https://www.sportsnet.ca/nhl/video/canadiens-reflect-on-game-7-winner-focused-on-matchup-vs-sabres/"
+      "publishedAt": "2026-12-19T01:54:37.000Z",
+      "link": "https://www.sportsnet.ca/nhl/video/canadiens-suzuki-opens-scoring-against-sabres-in-second-period/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267868-college-football-playoff-thread/",
+      "team": "bills",
+      "title": "College Football Playoff Thread",
+      "summary": "Feel free to talk about games you're watching in this thread, but please keep Bills stuff out of here. 🤙",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-19T01:23:26.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267868-college-football-playoff-thread/"
+    },
+    {
+      "id": "sportsnet-nhl::sportsnet.ca/hockey/nhl/games/3934ad24-fe68-441b-9852-c01e68e128b5",
+      "team": "sabres",
+      "title": "Canadiens Live Tracker: Montreal vs. Buffalo",
+      "summary": "",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-19T00:21:18.000Z",
+      "link": "sportsnet.ca/hockey/nhl/games/3934ad24-fe68-441b-9852-c01e68e128b5"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/usmnt-roberto-martinez-head-coach-replace-mauricio-pochettino/",
@@ -410,7 +432,7 @@
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/injury-updates-on-noah-ostlund-and-mattias-samuelsson-sabres-expected-to-make-lineup-change/",
       "team": "sabres",
       "title": "Injury updates on Noah Ostlund and Mattias Samuelsson; Sabres expected to make lineup change",
-      "summary": "BUFFALO – Sabres center Noah Ostlund and defenseman Mattias Samuelsson, both of whom are sidelined with lower-body injuries, could soon resume skating soon, coach Lindy Ruff said this morning.\nRuff said Ostlund, who has missed the last nine games, is “real close to skating.”\nMeanwhile, Ruff said Samuelsson, who has missed the last six contests, could be on the ice in seven to 10 days.\n\n“I haven’t really checked on it, but that’s my guess,” ... Read the full article \nThe post Injury updates on Noah Ostlund and Mattias Samuelsson; Sabres expected to make lineup change first appeared on Buffalo Hockey Beat.",
+      "summary": "BUFFALO – Sabres center Noah Ostlund and defenseman Mattias Samuelsson, both of whom are sidelined with lower-body injuries, could resume skating soon, coach Lindy Ruff said this morning.\nRuff said Ostlund, who has missed the last nine games, is “real close to skating.”\nMeanwhile, Ruff said Samuelsson, who has missed the last six contests, could be on the ice in seven to 10 days.\n\n“I haven’t really checked on it, but that’s my guess,” he ... Read the full article \nThe post Injury updates on Noah Ostlund and Mattias Samuelsson; Sabres expected to make lineup change first appeared on Buffalo Hockey Beat.",
       "source": "Buffalo Hockey Beat",
       "sourceType": "blog",
       "sourceCount": 1,
@@ -671,17 +693,6 @@
       "link": "http://www.espn.com/nfl/preview?gameId=401873126"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267857-hypothetical-bills-super-bowl-question-on-wgr-today/",
-      "team": "bills",
-      "title": "Hypothetical Bills Super Bowl question on WGR today",
-      "summary": "This hypothetical was posed on WGR today, and I thought it was a good one:\n\t\n\tIf you could guarantee a Bills Super Bowl appearance against the 49ers this season, and could guarantee that they'd score exactly 31 points....but it would mean Josh Allen would NEVER reach the Super Bowl again....\n\t\n\t...would you take that deal?",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T21:35:28.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267857-hypothetical-bills-super-bowl-question-on-wgr-today/"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267856-fantasy-matchup-85-bears-vs-90-bills/",
       "team": "bills",
       "title": "Fantasy Matchup: 85 Bears v.s. 90 Bills",
@@ -836,17 +847,6 @@
       "link": "https://www.starsandstripesfc.com/uswnt-news/47529/2027-womens-world-cup-an-initial-look-at-group-h"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267847-bills-stats-trivia/",
-      "team": "bills",
-      "title": "Bills stats trivia",
-      "summary": "Guess what this stat is (Bills related obviously)\n\n\n\n\t \n\n\n\n\t1st quarter: 20\n\n\n\n\t2nd quarter: 45\n\n\n\n\t3rd quarter: 23\n\n\n\n\t4th quarter: 18\n\n\n\n\t \n\n\n\n\tWinner gets a big ataboy!",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-17T01:15:41.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267847-bills-stats-trivia/"
-    },
-    {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/athletes-in-focus/47507/ssfc-spotlight-jordan-silkowitz-pushing-for-uswnt-spot",
       "team": "usmnt",
       "title": "SSFC Spotlight: Jordan Silkowitz pushing for USWNT spot",
@@ -922,6 +922,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-16T03:11:31.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267832-bucky-irving-what-is-going-on-the-latest/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267830-week-15-dabears-v-dabills-predict-the-score/",
+      "team": "bills",
+      "title": "Week 15, DaBears v. DaBills, PREDICT THE SCORE!",
+      "summary": "DaBears come into Highmark Saturday night to take on DaBills.  The Bills are coming off the big win at \"the frozen tundra of Lambeau Field\", while DaBears squeaked by the hapless Fish.  Will Josh continue where he left off last week?  Will Rome Odunze have his way with the Bills DBs?\n\n\n\n\t \n\n\n\n\tI say Yes and Yes.  DaBears are the real deal.  Rome Odunze will get his, but Josh will shine here.  His ability to break down a defense is simply amazing.  This is December Josh (albeit a week late).  I just think that Josh at his best is the best QB of all-time.  This is a close one, but the Bills pull away and put up a Scorigami:\n\t \n\n\n\n\tDaBears - 31\n\n\n\n\tBeews - 40\n\n\n\n\t \n\n\n\n\tPrevious winners:\n\n\n\n\t \n\n\n\n\tWeek 1 - @colin\n\n\n\n\tWeek 2 - @Freddie's Dead, @HappyDays, @Big Turk\n\n\n\n\tWeek 3 - @Robert Paulson\n\n\n\n\tWeek 4 - @RiotAct\n\n\n\n\tWeek 5 - @Sojourner\n\n\n\n\tWeek 6 - @Reks Ryan, @SydneyBillsFan\n\n\n\n\tWeek 7 - BYE\n\n\n\n\tWeek 8 - @Ridgewaycynic2013, @Ray Stonada\n\n\n\n\tWeek 9 - @BontitaBills\n\n\n\n\tWeek 10 - @agilen, @BigdaddyinOrlando, @eball\n\n\n\n\tWeek 11 - @Dr.Sack\n\n\n\n\tWeek 12 - @27yankees\n\n\n\n\tWeek 13 - @Virgil\n\n\n\n\tWeek 14 - @Freddie's Dead, @gjv\n\n\n\n\t \n\n\n\n\tI've been kicking around this idea ever since I won PREDICT THE SCORE in week 2 against the Lions.  With my win last week against the Cheeseheads, I've come up with the season-long PREDICT THE SCORE contest.  For every week, I hand out points, 3 for gold, 2 for silver, 1 for bronze, with a bonus point for the perfecto.  With that in mind, I just tabulated all the scores from week 1, so here it is (ow, just dislocated my shoulder patting myself on the back):\n\n\n\n\t \n\n\n\n\t@Freddie's Dead - 9 \n\t@gjv - 5 \n\t@BontitaBills - 5 \n\t@Ridgewaycynic2013 - 5 \n\t@RiotAct - 5 \n\t@agilen - 4 \n\t@Big Turk - 4 \n\t@HappyDays - 4 \n\t@Reks Ryan - 4 \n\t@Sojourner - 4 \n\t@SunDSolar - 4 \n\t@SydneyBillsFan - 4 \n\t@Virgil - 4 \n\t@27yankees - 4 \n\t@colin - 3 \n\t@eball - 3 \n\t@frostbitmic - 3 \n\t@BigdaddyinOrlando - 3 \n\t@CSBill - 3 \n\t@Dr.Sack - 3 \n\t@Ray Stonada - 3 \n\t@Robert Paulson - 3 \n\t@behind a post WMS69 - 2 \n\t@sfbillsfan - 2 \n\t@stuvian - 2 \n\t@Brianmoorman4jesus  - 2  \n\t@BuffaloBillies - 2  \n\t@BuffaloBillyG - 2  \n\t@BuffaloMatt - 2  \n\t@Chicharito - 2  \n\t@CircleTheWagons99 - 2  \n\t@DrBob806 - 2  \n\t@Gregg - 2  \n\t@Nephilim17 - 2  \n\t@Puckman5 - 2  \n\t@RobbRiddick - 2  \n\t@f0neguy - 1  \n\t@gonzo1105 - 1  \n\t@ticketssince61 - 1  \n\t@zow2 - 1  \n\t@Behindenemylines - 1  \n\t@Captain Quint - 1  \n\t@HOUSE - 1  \n\t@LyndonvilleBill - 1  \n\t@MarkyMannn - 1  \n\t@Nuncha - 1  \n\t@QLBillsFan - 1",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-16T01:56:15.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267830-week-15-dabears-v-dabills-predict-the-score/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267818-trevor-lawrence-in-concussion-protocol-now-officially-ruled-out-vs-houston/",
