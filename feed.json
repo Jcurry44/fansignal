@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:30:25.315Z",
+  "generatedAt": "2026-12-24T20:52:35.478Z",
   "sources": [
     {
       "id": "bills-official",
@@ -62,7 +62,7 @@
       "label": "Buffalo Hockey Beat",
       "team": "sabres",
       "itemCount": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403"
     },
     {
       "id": "sportsnet-nhl",
@@ -110,7 +110,7 @@
       "id": "espn-soccer-usmnt",
       "label": "ESPN Soccer",
       "team": "usmnt",
-      "itemCount": 0,
+      "itemCount": 3,
       "error": null
     },
     {
@@ -176,15 +176,114 @@
   ],
   "stories": [
     {
-      "id": "espn-bills::50869763",
-      "team": "bills",
-      "title": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
-      "summary": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
-      "source": "ESPN · Jeff Legwold",
+      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "team": "usmnt",
+      "title": "Pochettino demands 'warriors' in Man United January transfer push",
+      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+      "source": "ESPN Soccer",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-24T14:05:09Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
+      "publishedAt": "2026-12-24T20:31:59.000Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267970-is-it-me-or-netflix-the-worst-streaming-interface-for-nfl-games/",
+      "team": "bills",
+      "title": "Is it me or Netflix the worst streaming interface for NFL games?",
+      "summary": "Every time I watch a game on Netflix, I realize how clunky the interface is especially if you are watching it recorded or just behind “real time”. Additionally, starting to watch the game late at any point and the interface shows you the current score. That’s really annoying to me as I typically start watching 30 mins to an hour after kickoff. It’s also very slow in responding to anything you do.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T19:42:03.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267970-is-it-me-or-netflix-the-worst-streaming-interface-for-nfl-games/"
+    },
+    {
+      "id": "espn-bills::50871444",
+      "team": "bills",
+      "title": "Best bets and top prop plays for Bills-Broncos on Christmas Day",
+      "summary": "Odds, analysis and picks to help you bet Bills-Broncos on Friday afternoon.",
+      "source": "ESPN · Eric Moody",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T19:20:46Z",
+      "link": "https://www.espn.com/espn/betting/story/_/id/50871444/nfl-week-16-odds-bills-broncos-christmas-preview-bets"
+    },
+    {
+      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
+      "team": "usmnt",
+      "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
+      "summary": "Former Liverpool forward Darwin Núñez is an option for Manchester United in the January transfer window. Transfer Talk has the latest.",
+      "source": "ESPN Soccer",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T18:56:56.000Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/148584/report-broncos-leading-tackler-undergoes-procedure-on-ankle-out-for-game-vs-buffalo-bills",
+      "team": "bills",
+      "title": "Report: Broncos leading tackler undergoes procedure on ankle, out for game vs. Buffalo Bills",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T18:13:38.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-news/148584/report-broncos-leading-tackler-undergoes-procedure-on-ankle-out-for-game-vs-buffalo-bills"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/148504/how-do-you-really-feel-about-the-buffalo-bills-playing-on-christmas-day",
+      "team": "bills",
+      "title": "How do you really feel about the Buffalo Bills playing on Christmas Day?",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T17:56:41.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/148504/how-do-you-really-feel-about-the-buffalo-bills-playing-on-christmas-day"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267969-how-do-you-pass-the-time-between-big-games/",
+      "team": "bills",
+      "title": "How do you pass the time between big games?",
+      "summary": "The weeks are going by so slow, and then the Bills games are on and three hours pass in a flash… and it’s back to the interminably slow pace?\n\t \n\n\n\n\tBack in the 90s when I was in high school, I had the same issue. I told my best friend I’d like to take a pill that would put me in a coma from Tuesday morning to Friday morning lol.\n\n\n\n\t \n\n\n\n\tIs this some kind of unhealthy addiction? Anyone else feel this way?",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T17:17:21.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267969-how-do-you-pass-the-time-between-big-games/"
+    },
+    {
+      "id": "espn-bills::50874204",
+      "team": "bills",
+      "title": "A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again",
+      "summary": "— Heading into the Christmas Day showdown with Josh Allen and the Buffalo Bills, Denver Broncos quarterback Bo Nix finally looks like he's all the...",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T17:06:33Z",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873142"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/148548/can-buffalo-bills-outpace-the-denver-broncos",
+      "team": "bills",
+      "title": "Can Buffalo Bills outpace the Denver Broncos?",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T16:36:28.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/148548/can-buffalo-bills-outpace-the-denver-broncos"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/148555/buffalo-bills-trending-up-trending-down-the-bills-who-can-take-the-no-1-seed-out-of-denver",
+      "team": "bills",
+      "title": "Buffalo Bills trending up, trending down: The Bills who can take the No. 1 seed out of Denver",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T16:34:02.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/148555/buffalo-bills-trending-up-trending-down-the-bills-who-can-take-the-no-1-seed-out-of-denver"
     },
     {
       "id": "espn-bills::50872839",
@@ -194,8 +293,19 @@
       "source": "ESPN",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-24T14:02:14Z",
+      "publishedAt": "2026-12-24T15:05:40Z",
       "link": "https://www.espn.com/video/clip/_/id/50872839/why-louis-riddick-expects-bills-represent-afc-super-bowl"
+    },
+    {
+      "id": "espn-bills::50869763",
+      "team": "bills",
+      "title": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+      "summary": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+      "source": "ESPN · Jeff Legwold",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T14:05:09Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
     },
     {
       "id": "bills-official::https://www.buffalobills.com/news/playing-on-christmas-giving-back-at-home-how-bills-players-are-making-the-holidays-brighter-in-buffalo",
@@ -319,17 +429,6 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/148463/5-buffalo-bills-to-watch-at-the-denver-broncos"
     },
     {
-      "id": "espn-bills::50858076",
-      "team": "bills",
-      "title": "NFL Week 16 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-      "summary": "Do the Denver comebacks point to clutchness or playoff concern? Will Drake Maye return for the Pats -- and when? And what's the latest on the coaching carousel?",
-      "source": "ESPN · Jeremy Fowler, Dan Graziano and Cameron Wolfe",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T20:31:15Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026"
-    },
-    {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire/",
       "team": "usmnt",
       "title": "USMNT go for flash over substance with Roberto Martinez hire",
@@ -407,17 +506,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/267952-fastest-in-game-pass-catcher-khalil-shakir-bills/"
     },
     {
-      "id": "espn-bills::50866534",
-      "team": "bills",
-      "title": "What will be the key in the Bills-Broncos showdown?",
-      "summary": "What will be the key in the Bills-Broncos showdown?",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T15:09:33Z",
-      "link": "https://www.espn.com/video/clip/_/id/50866534/what-key-bills-broncos-showdown"
-    },
-    {
       "id": "espn-sabres::50862846",
       "team": "sabres",
       "title": "Wysh List: One gift for all 32 NHL teams at the holiday break",
@@ -449,39 +537,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-23T14:08:27.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/148460/5-denver-broncos-to-watch-vs-the-buffalo-bills"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/148477/comparing-fourth-quarter-performance-of-buffalo-bills-and-denver-broncos",
-      "team": "bills",
-      "title": "Comparing fourth-quarter performance of Buffalo Bills and Denver Broncos",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T23:58:26.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/148477/comparing-fourth-quarter-performance-of-buffalo-bills-and-denver-broncos"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/148478/buffalo-bills-and-denver-broncos-face-personnel-concerns-on-a-short-week",
-      "team": "bills",
-      "title": "Buffalo Bills and Denver Broncos face personnel concerns on a short week",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T23:22:51.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-injuries/148478/buffalo-bills-and-denver-broncos-face-personnel-concerns-on-a-short-week"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-history/148373/buffalo-bills-vs-denver-broncos-comebacks-championships-and-redemption",
-      "team": "bills",
-      "title": "Buffalo Bills vs. Denver Broncos: Comebacks, championships, and redemption",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T22:38:52.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-history/148373/buffalo-bills-vs-denver-broncos-comebacks-championships-and-redemption"
     },
     {
       "id": "bandits-official::https://bandits.com/gurts-fast-break-the-bandits-look-ahead/",
@@ -583,17 +638,6 @@
       "link": "https://bandits.com/game-photos-bandits-vs-swarm/"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/148456/buffalo-bills-have-gotten-back-to-early-down-passing-ways",
-      "team": "bills",
-      "title": "Buffalo Bills have gotten back to early-down passing ways",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T18:44:42.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/148456/buffalo-bills-have-gotten-back-to-early-down-passing-ways"
-    },
-    {
       "id": "bills-official::https://www.buffalobills.com/news/top-storylines-for-bills-vs-broncos-week-16",
       "team": "bills",
       "title": "Top Storylines for Bills vs. Broncos | Week 16",
@@ -625,17 +669,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-22T16:34:27.000Z",
       "link": "https://www.buffalobills.com/news/a-cool-thing-to-be-a-part-of-bills-focused-on-the-present-not-past-ahead-of-christmas-day-showdown-with-broncos"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267941-the-playoffs-are-almost-upon-usso-it-is-a-great-time-to-talk-about-the-2027-schedule/",
-      "team": "bills",
-      "title": "The playoffs are almost upon us...so it is a great time to talk about the 2027 schedule",
-      "summary": "It is hard to believe, but we are almost all set.\n\n\n\n\t \n\n\n\n\tThe Bills will play the NFC East division and NFC South champion, along with the AFC South division and the two other AFC division champions.\n\n\n\n\t \n\n\n\n\tTherefore, as of now and quite likely it is:\n\n\n\n\t \n\n\n\n\tPats (2)\n\n\n\n\tPhins (2)\n\n\n\n\tJets (2)\n\n\n\n\tJags\n\n\n\n\tColts\n\n\n\n\tTexans\n\n\n\n\tTitans\n\n\n\n\tBengals\n\n\n\n\tBroncos\n\n\n\n\tCowboys\n\n\n\n\tEagles\n\n\n\n\tGiants\n\n\n\n\tCommanders\n\n\n\n\tPanthers\n\n\n\n\t \n\n\n\n\tFor the first time this decade we will not be playing the Chiefs.\n\n\n\n\t \n\n\n\n\tThat's their fault, not ours.  \n\n\n\n\t \n\n\n\n\tGo Bills, this year, next year and forever!",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T15:50:08.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267941-the-playoffs-are-almost-upon-usso-it-is-a-great-time-to-talk-about-the-2027-schedule/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267940-a-chip-in-the-ball-monday-night-football-revelation/",
@@ -682,6 +715,17 @@
       "link": "https://www.espn.com/nhl/story/_/id/50850157/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
     },
     {
+      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
+      "team": "usmnt",
+      "title": "How Roberto Martinez will be different to Mauricio Pochettino for the USMNT",
+      "summary": "Hiring Martinez is mainly about reaching World Cup quarterfinals. Can he improve on Poch's foundations?",
+      "source": "ESPN Soccer",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-22T08:10:49.000Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup"
+    },
+    {
       "id": "espn-sabres::50855393",
       "team": "sabres",
       "title": "Carolina Hurricanes vs. Vegas Golden Knights: Game Highlights",
@@ -691,28 +735,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-22T05:50:52Z",
       "link": "https://www.espn.com/video/clip/_/id/50855393/game-highlights"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267931-week-16-bills-v-horseys-predict-the-score/",
-      "team": "bills",
-      "title": "Week 16, Bills v. Horseys, PREDICT THE SCORE!",
-      "summary": "The Bills go on the road to Mile High Stadium to take on the Broncos.  Will Josh continue his lights out performance?  Will Bo Nix mount the 4th QTR game-winning drive?\n\n\n\n\t \n\n\n\n\tI say Yes and No.  This week, we show the Broncos who we are.  We are superior, and the Broncos will find that out.  This one won't be close enough for Nix to mount a 4th quarter comeback.  Josh goes nuts again, and lights it up both throwing and rushing.  Bills win big:\n\t \n\n\n\n\tBeews - 38\n\n\n\n\tHorseys - 27\n\n\n\n\t \n\n\n\n\tMerry Christmas and a Happy New Year to you and yours!\n\n\n\n\t \n\n\n\n\tPrevious winners:\n\n\n\n\t \n\n\n\n\tWeek 1 - @colin\n\n\n\n\tWeek 2 - @Freddie's Dead, @HappyDays, @Big Turk\n\n\n\n\tWeek 3 - @Robert Paulson\n\n\n\n\tWeek 4 - @RiotAct\n\n\n\n\tWeek 5 - @Sojourner\n\n\n\n\tWeek 6 - @Reks Ryan, @SydneyBillsFan\n\n\n\n\tWeek 7 - BYE\n\n\n\n\tWeek 8 - @Ridgewaycynic2013, @Ray Stonada\n\n\n\n\tWeek 9 - @BontitaBills\n\n\n\n\tWeek 10 - @agilen, @BigdaddyinOrlando, @eball\n\n\n\n\tWeek 11 - @Dr.Sack\n\n\n\n\tWeek 12 - @27yankees\n\n\n\n\tWeek 13 - @Virgil\n\n\n\n\tWeek 14 - @Freddie's Dead, @gjv\n\n\n\n\tWeek 15 - @Goin Breakdown\n\n\n\n\t \n\n\n\n\tSeason standings:\n\n\n\n\t \n\n\n\n\t@Freddie's Dead - 9 \n\t@gjv - 5 \n\t@BontitaBills - 5 \n\t@Ridgewaycynic2013 - 5 \n\t@RiotAct - 5 \n\t@agilen - 4 \n\t@Big Turk - 4\n\n\n\n\t@Goin Breakdown - 4\n\t@HappyDays - 4 \n\t@Reks Ryan - 4 \n\t@Sojourner - 4 \n\t@SunDSolar - 4 \n\t@SydneyBillsFan - 4 \n\t@Virgil - 4 \n\t@27yankees - 4 \n\t@colin - 3 \n\t@eball - 3 \n\t@frostbitmic - 3 \n\t@BigdaddyinOrlando - 3 \n\t@CSBill - 3 \n\t@Dr.Sack - 3 \n\t@Ray Stonada - 3 \n\t@Robert Paulson - 3 \n\t@behind a post WMS69 - 2 \n\t@sfbillsfan - 2 \n\t@stuvian - 2\n\n\n\n\t@ticketssince61 - 2  \n\t@Brianmoorman4jesus  - 2  \n\t@BuffaloBillies - 2  \n\t@BuffaloBillyG - 2  \n\t@BuffaloMatt - 2  \n\t@Chicharito - 2  \n\t@CircleTheWagons99 - 2  \n\n\n\n\t@Don Otreply - 2\n\t@DrBob806 - 2  \n\t@Gregg - 2  \n\t@Nephilim17 - 2  \n\t@Puckman5 - 2  \n\t@RobbRiddick - 2  \n\t@f0neguy - 1  \n\t@gonzo1105 - 1  \n\t@zow2 - 1  \n\t@Behindenemylines - 1  \n\t@Captain Quint - 1  \n\t@HOUSE - 1  \n\t@LyndonvilleBill - 1  \n\t@MarkyMannn - 1  \n\t@Nuncha - 1  \n\t@QLBillsFan - 1\n\n\n\n\t@Rad Likes The Bills - 1",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T03:43:28.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267931-week-16-bills-v-horseys-predict-the-score/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267928-denver-deep-dive/",
-      "team": "bills",
-      "title": "Denver Deep Dive",
-      "summary": "The below are models I have built in Claude. It's based on EPA, but uses roster strength at the time a match up occurred for the SOS component. So it will account for a team without a starting QB as far as how good that team is. Then it also has a \"This Week\" which reflects the injuries on a team and rating for that specific week.  \n\n\n\n\t \n\n\n\n\tYou can see Denver is 9th in this rating system (10th in DVOA)\n\n\n\n\tCompared to the Bills 2nd in this rating system (3rd in DVOA).\n\n\n\n\t \n\n\n\n\tIt is VERY fair to say Buffalo is not only better than Denver, but a decent amount better. About 3 points on a neutral field.  It's also fair to say that while Denver appears fraudulent at times, they're in fact a very good team. \n\n\n\n\t \n\n\n\n\t\n\n\n\n\t \n\n\n\n\tClose game killers\n\n\n\n\t \n\n\n\n\tSince 2025 Denver is an insane 20-3 in one score games. In 2024 they went 1-6 in such games. Most people want to call this luck and yes, some it is. But since 2024 Denver has been +2.6, +3.1, and +3.3 in the 4th quarter. So even the year they went 1-6 in close games in 2024, they have been nearly a FG better each season in that quarter for 3 straight years. \n\n\n\n\t \n\n\n\n\tA lot of people want to point to Bo Nix as the reason why. Not that simple. Look above in the rankings and you will see Denver's defense worth about 2.63 points of advantage, which is 3rd in the NFL. We also know that it was an elite unit last year. Within that, Denver's defense in the first 3 quarters is just a tick above average and it has been that way for several years now. -.01  to -.04 EPA in the first 3 quarters dating back to 2024, then in the 4th quarter? -.10 to -.14. That's a huge difference and the pattern has held up for 3 consecutive seasons now. \n\n\n\n\t \n\n\n\n\tSpeaking of Bo Nix, yes, he also contributes to this late game surge. .05 EPA is about league average which he shows for 3 quarters until it basically doubles in the 4th quarter. In the 4th quarter of a close game? His EPA this year is .14, nearly 3X his production in the rest of the game. Mind you, league wide, the average QB reduces efficiency in the 4th quarter. So increasing output and to this level is uncommon. \n\n\n\n\t \n\n\n\n\t2024-2026 Bo Nix\n\n\n\n\t \n\n\n\n\t \n\n\n\n\t \n\n\n\n\tHistorically, Denver certainly takes advantage of the weak fish (as they should).\n\n\n\n\t \n\n\n\n\tIf we use the same rating system above and categorize teams by Weak, Average, and Strong since 2024 Denver has the following record:\n\n\n\n\t \n\n\n\n\tWeak: 15-0   +10.7 PPG   (9-6 ATS)\n\n\n\n\tMiddle: 11-7   +4.2 PPG   (8-9 ATS)\n\n\n\n\tStrong: 10-8   -1 PPG       (12-6 ATS)\n\n\n\n\t \n\n\n\n\tThe ATS is notable against strong teams because while Denver is just a tick above .500 in such situations, they still outperform the expectations a good deal in these match ups. \n\n\n\n\t \n\n\n\n\tSo how do we win? \n\n\n\n\t \n\n\n\n\tDenver EPA per play 2025-2026\n\n\n\n\t \n\n\n\n\t\n\n\n\n\t \n\n\n\n\tDenver's stats in wins and losses since 2025\n\n\n\n\t \n\n\n\n\t\n\n\n\n\t \n\n\n\n\tKeys to the game:\n\n\n\n\t \n\n\n\n\tRUN THE BALL\n\n\n\n\t \n\n\n\n\tDenver has one of the best pass defenses in football. They're average in run defense. The more you expose Allen, the more a big play can work against you. Denver will create problems in the passing game with pressure if we can't remain balanced. \n\n\n\n\t \n\n\n\n\t \n\n\n\n\t \n\n\n\n\tIn wins Denver is generating 3X as many Turnovers as in losses. We need to play a clean game. Playing a clean game is limiting risk with Josh. I'm also not sure how much we can get traditional screens going given how strong Denver is at defending. Hopefully Brady recognizes these plays are likely not the best path. \n\n\n\n\t \n\n\n\n\t \n\n\n\n\t \n\n\n\n\tPRESSURE NIX\n\n\n\n\t \n\n\n\n\tNix has regressed facing the Blitz this year -.08 EPA vs not Blitzed .07 EPA. His non Blitz EPA has been stable for 3 years now. If you don't blitz him, it's three straight years. .08, .08, and .07 EPA. Where in 2026 he has his worst production of his career facing the Blitz.  He's also fumbled 9 times this year, 3x what he did in 2024, and 2x what he did in 2025. It's been a problem for him, but it's not easy getting pressure. Denver is sacked among the fewest times in football. If we can even get slivers of what Pittsburgh was able to do on Thanksgiving it's a big path to mistakes from Nix and a game plan falling apart for the Broncos. \n\n\n\n\t \n\n\n\n\tSTART FAST AND BUILD A LEAD\n\n\n\n\t \n\n\n\n\tThis sort of goes without saying. We are both great 4th quarter teams. We don't want to be in a comeback position like we have been a lot of late or how we were last year. In all these 4th quarter comebacks Denver has had, you see opposing offenses just disappear. That will not happen to the Bills, but we are at serious risk of a slow start. If we can't start strong we put ourselves at risk of a unfavorable game script. We can't run like we want. We get invited into the elite Denver pass defense. Mistakes will happen. This is not the team we can afford to sleep walk with for 2 quarters. In my eyes a strong start and this is our game. We can control it start to finish. If it's one score in the 4th quarter we are looking at a coin flip.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T00:02:18.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267928-denver-deep-dive/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267927-our-d-is-terrible-against-decent-qbs-any-reason-to-hope-that-might-change-come-playoff-time/",
@@ -792,17 +814,6 @@
       "link": "https://www.espn.com/nhl/story/_/id/50836914/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267919-revisiting-the-dj-moore-trade-scrutiny/",
-      "team": "bills",
-      "title": "Revisiting the DJ Moore trade scrutiny",
-      "summary": "",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-21T07:29:23.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267919-revisiting-the-dj-moore-trade-scrutiny/"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267914-is-brady-a-likely-coach-of-the-year-candidate-should-he-be/",
       "team": "bills",
       "title": "Is Brady a likely coach of the year candidate?  Should he be?",
@@ -856,6 +867,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-20T18:26:50.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267905-the-bills-beat-the-bears-because-of-you-superstitionkarma-reasons/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267900-bills-defense-by-the-numbers-through-14-games-%E2%80%94-squarely-average/",
+      "team": "bills",
+      "title": "Bills defense by the numbers through 14 games — squarely average",
+      "summary": "Through 14 games, the Bills D is 14th in points allowed, 17th in yards allowed, 15th in points per drive, 15th in yards per drive, and 21st in forced turnovers. Basically, like almost all average defenses, they can stop weaker offenses but get rolled by better offenses. Chicago has an excellent offense and GB has a good one (overall; their passing game more than compensates for their weak running game). Since Caleb Williams came back from injury, the Bears have scored, in sequence, 31, 30, 27, 34, 21, 39, 27, 29, and 28 (vs the Bills). Basically, the Bears had an average performance because they faced an average defense. \n\t \n\n\n\n\tLook, I’m not thrilled with this defense, but this is hardly a Bengals 2025 unit. It’s OK enough to not lose games for the offense. (And frankly, the two losses came because of failures on final offensive possessions vs NE.) I just hope they continue to stay relatively healthy and improve enough to not be an albatross in the playoffs.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-20T15:53:22.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267900-bills-defense-by-the-numbers-through-14-games-%E2%80%94-squarely-average/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267893-how-is-the-new-stadium-in-terms-of-game-atmosphere/",
@@ -990,15 +1012,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/267497-aaron-rodgers-benched-and-released/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266859-the-nostalgia-thread/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267231-igb-starting-to-separate-and-making-a-name-for-himself/",
       "team": "bills",
-      "title": "The nostalgia thread",
-      "summary": "I’ve started following some accounts that post significant games and memorable Bills plays from the past. They always strike a chord with me and I want to share but don’t know where, so I’m starting this thread. \n\t \n\n\n\n\tok so I cannot believe this game was 5 years ago already. I remember clear as day bc I was off that Monday for Columbus Day and listened to sports radio all day in my glory! Also I remember Spencer brown talking about growing up in the Midwest and sitting in the garage watching and waiting out a storm and I could totally relate having lived in the Midwest now for 30 years.",
+      "title": "IGB starting to separate and making a name for himself.",
+      "summary": "IGB has earned the trust of his coaches and is now the starting CB2 on this Bills defense.  Besides that he is also leading all the other rookie CBs across the league.  \n\t\n\thttps://www.si.com/nfl/bills/onsi/rookies-key-metric-shows-bills-davison-igbinosun-separating-himself\n\n\n\n\t \n\n\n\n\tWe have 3 of the 4 in the backfield better than average players.  Can we fix the 4th spot with an incoming safety",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-10-10T22:21:40.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/266859-the-nostalgia-thread/"
+      "publishedAt": "2026-11-06T08:28:20.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267231-igb-starting-to-separate-and-making-a-name-for-himself/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/256128-josh-allen-vs-patrick-mahomes-the-changing-of-the-guard/",
@@ -1021,6 +1043,17 @@
       "sourceCount": 1,
       "publishedAt": "2023-09-08T22:44:09.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/249137-random-talking-head-says-something-about-the-bills/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/243189-show-off-your-bills-collection-thread/",
+      "team": "bills",
+      "title": "Show off your Bills collection thread",
+      "summary": "Thought this could be a fun thread to show off the Bills stuff you've collected over the years and other cool Bills stuff you do.\n\n\n\n\t \n\n\n\n\tI'll start.\n\n\n\n\t \n\n\n\n\tRandom memorabilia including Flutie Flakes, a game-worn John Brown jersey, and a signed Jim Kelly helmet. Not pictured: Signed Josh Allen jersey.\n\n\n\n\t \n\n\n\n\t\n\n\n\n\t \n\n\n\n\t\n\n\n\n\t \n\n\n\n\t\n\n\n\n\t \n\n\n\n\t \n\n\n\n\tAnd these are my holiday decorations (sometimes people stop by and take photos in front of the giant Go Bills sign). If you have seen the sign, feel free to post your pic from it! I'd realllyyyy like to add a giant lombardi trophy next to it. There are other Bills fans on my street and I love seeing their decorations too.\n\n\n\n\t \n\n\n\n\t\n\n\n\n\t \n\n\n\n\t\n\n\n\n\t \n\n\n\n\tPerson for scale:\n\n\n\n\t \n\n\n\n\t\n\n\n\n\t \n\n\n\n\tYour turn. I look forward to seeing your collection!\n\n\n\n\t \n\n\n\n\tGo Bills.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2022-10-27T20:39:46.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/243189-show-off-your-bills-collection-thread/"
     }
   ]
 }
