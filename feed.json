@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:54:07.326Z",
+  "generatedAt": "2026-12-24T15:30:25.315Z",
   "sources": [
     {
       "id": "bills-official",
@@ -61,8 +61,8 @@
       "id": "buffalo-hockey-beat",
       "label": "Buffalo Hockey Beat",
       "team": "sabres",
-      "itemCount": 10,
-      "error": null
+      "itemCount": 0,
+      "error": "fetch failed"
     },
     {
       "id": "sportsnet-nhl",
@@ -176,6 +176,50 @@
   ],
   "stories": [
     {
+      "id": "espn-bills::50869763",
+      "team": "bills",
+      "title": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+      "summary": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+      "source": "ESPN · Jeff Legwold",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T14:05:09Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
+    },
+    {
+      "id": "espn-bills::50872839",
+      "team": "bills",
+      "title": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
+      "summary": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T14:02:14Z",
+      "link": "https://www.espn.com/video/clip/_/id/50872839/why-louis-riddick-expects-bills-represent-afc-super-bowl"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/playing-on-christmas-giving-back-at-home-how-bills-players-are-making-the-holidays-brighter-in-buffalo",
+      "team": "bills",
+      "title": "Playing on Christmas, giving back at home | How Bills players are making the holidays brighter in Buffalo",
+      "summary": "Through partnerships with five local organizations, Bills players are fulfilling Christmas wishes for families, children and teenagers throughout Western New York.",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T13:00:24.000Z",
+      "link": "https://www.buffalobills.com/news/playing-on-christmas-giving-back-at-home-how-bills-players-are-making-the-holidays-brighter-in-buffalo"
+    },
+    {
+      "id": "espn-bills::50725352",
+      "team": "bills",
+      "title": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-24T11:10:04Z",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267962-have-we-seen-james-cook-in-real-altitude-yet/",
       "team": "bills",
       "title": "Have we seen James Cook in real altitude yet?",
@@ -231,17 +275,6 @@
       "link": "https://www.starsandstripesfc.com/usmnt-news/47562/roberto-martinez-is-the-next-usmnt-head-coach"
     },
     {
-      "id": "espn-bills::50869763",
-      "team": "bills",
-      "title": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
-      "summary": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
-      "source": "ESPN · Jeff Legwold",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-24T00:26:37Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267960-according-to-purdy-nfl-qbs-dont-see-their-target-on-40-of-throws/",
       "team": "bills",
       "title": "According to Purdy NFL QBs don't see their target on 40% of throws",
@@ -286,17 +319,6 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/148463/5-buffalo-bills-to-watch-at-the-denver-broncos"
     },
     {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/before-sabres-josh-doan-broke-out-of-slump-coach-lindy-ruff-showed-belief-in-winger/",
-      "team": "sabres",
-      "title": "Before Sabres’ Josh Doan broke out of slump, coach Lindy Ruff showed belief in winger",
-      "summary": "PITTSBURGH – As his goal-scoring woes dragged on, Josh Doan said he felt good about his game and laughed about his inability to put one in the net. When the Buffalo Sabres winger ended his eight-game drought, he joked he’s probably a goalie’s favorite player to face.\nKidding aside, the affable Doan, 24, has kept himself in a pretty good place this season, the first year of his seven-year, $48.65 million contract.\nHe has struggled ... Read the full article \nThe post Before Sabres’ Josh Doan broke out of slump, coach Lindy Ruff showed belief in winger first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T21:31:23.000Z",
-      "link": "https://www.buffalohockeybeat.com/before-sabres-josh-doan-broke-out-of-slump-coach-lindy-ruff-showed-belief-in-winger/"
-    },
-    {
       "id": "espn-bills::50858076",
       "team": "bills",
       "title": "NFL Week 16 latest intel, buzz questions, news, fantasy tips: What we're hearing",
@@ -306,28 +328,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-23T20:31:15Z",
       "link": "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267957-have-we-seen-james-cook-in-real-snow-yet/",
-      "team": "bills",
-      "title": "Have we seen James Cook in real snow yet?",
-      "summary": "I have the memory of a goldfish and can't recall seeing Cook run in heavy snow. He tends to run and cut on the side of his feet a lot and I wonder if that might make him less effective on a snowy field.\n\n\n\n\tYou can never tell for sure with lake effect, but fierce winds and scattered bands of heavy snow on Friday afternoon/evening might end up being the first legitimate test of the new stadium's ability to handle winter weather.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T19:20:38.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267957-have-we-seen-james-cook-in-real-snow-yet/"
-    },
-    {
-      "id": "espn-bills::50725352",
-      "team": "bills",
-      "title": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T19:05:25Z",
-      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire/",
@@ -361,17 +361,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-23T17:27:23.000Z",
       "link": "https://www.cbssports.com/soccer/news/roberto-martinez-takes-usmnt-job-puzzle-of-american-soccer-we-want-to-take-risks/"
-    },
-    {
-      "id": "espn-bills::50860461",
-      "team": "bills",
-      "title": "Best NFL players at 107 different skills: Top QB, WR, CB, more in specific traits",
-      "summary": "We named the NFL's best players in 107 specific skill areas. Where do Jordan Love, Darnell Washington, Fred Warner and others really stand out?",
-      "source": "ESPN · Matt Bowen",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T16:44:27Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50860461/best-nfl-players-107-different-skills-top-traits-stats-2026"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267955-go-ahead-torch-me-but-i-want-the-pats-in-the-playoffs/",
@@ -460,28 +449,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-23T14:08:27.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/148460/5-denver-broncos-to-watch-vs-the-buffalo-bills"
-    },
-    {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/mr-clutch-zach-benson-scores-another-winner-as-sabres-notch-sixth-straight-victory-jason-polin-scores-in-debut/",
-      "team": "sabres",
-      "title": "Mr. Clutch: Zach Benson scores another winner as Sabres notch sixth straight victory; Jason Polin scores in debut",
-      "summary": "PITTSBURGH – For more than 40 minutes Tuesday against the Penguins, Zach Benson was unusually quiet. In morphing into one of the NHL’s hottest scorers over the past five weeks, the Buffalo Sabres winger has dazzled nearly every night, often showcasing clutch exploits.\nSo it felt like only a matter of when, not if, Benson would make his presence known in before the crowd of 18,103 fans in PPG Paints Arena.\nSure enough, with the ... Read the full article \nThe post Mr. Clutch: Zach Benson scores another winner as Sabres notch sixth straight victory; Jason Polin scores in debut first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T05:48:58.000Z",
-      "link": "https://www.buffalohockeybeat.com/mr-clutch-zach-benson-scores-another-winner-as-sabres-notch-sixth-straight-victory-jason-polin-scores-in-debut/"
-    },
-    {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/after-injuries-and-sitting-out-as-healthy-scratch-sabres-justin-danforth-playing-winning-hockey/",
-      "team": "sabres",
-      "title": "After injuries and sitting out as healthy scratch, Sabres’ Justin Danforth playing ‘winning hockey’",
-      "summary": "PITTSBURGH – In the waning minutes of Sunday’s 5-2 win, with the Los Angeles Kings fighting to tie the game and their net empty, Buffalo Sabres coach Lindy Ruff turned to a forward he had scratched the previous eight games, Justin Danforth.\nIn just his 13th appearance over the last two seasons, Danforth, 33, rewarded Ruff’s faith.\nWhen the puck moved inside the Buffalo blue line along the right wall, Danforth got strong positioning ... Read the full article \nThe post After injuries and sitting out as healthy scratch, Sabres’ Justin Danforth playing ‘winning hockey’ first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T05:08:58.000Z",
-      "link": "https://www.buffalohockeybeat.com/after-injuries-and-sitting-out-as-healthy-scratch-sabres-justin-danforth-playing-winning-hockey/"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/148477/comparing-fourth-quarter-performance-of-buffalo-bills-and-denver-broncos",
@@ -638,28 +605,6 @@
       "link": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-broncos-week-16"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267943-play-vision-computer-vision-project-that-reads-nfl-plays-as-the-film-plays/",
-      "team": "bills",
-      "title": "Play Vision - \"Computer vision project that reads NFL plays as the film plays\"",
-      "summary": "Stumbled across this on LinkedIn and figured some here might find it interesting, especially since a couple Bills plays were a focus in the video. Pretty neat application of AI and computer vision to football film. It appears it has the ability to identify coverage schemes, open receivers, passing windows, and soft spots in a defense as a play develops.\n\n\n\n\t \n\n\n\n\tNot sure how accurate or sophisticated it is at this stage, and I don't have much in the way of analysis to offer, but the concept and potential applications seem interesting and I simply wanted to share.\n\n\n\n\t \n\n\n\n\thttps://lnkd.in/p/gjkAhyEH",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T18:32:48.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267943-play-vision-computer-vision-project-that-reads-nfl-plays-as-the-film-plays/"
-    },
-    {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/injured-sabres-jiri-kulich-ukko-pekka-luukkonen-could-miss-one-game-jason-polin-to-make-debut/",
-      "team": "sabres",
-      "title": "Injured Sabres Jiri Kulich, Ukko-Pekka Luukkonen could miss one game; Jason Polin to make debut",
-      "summary": "PITTSBURGH – Sabres center Jiri Kulich and goalie Ukko-Pekka Luukkonen will both miss tonight’s game against the Penguins with lower-body injuries, coach Lindy Ruff said this morning.\nThe good news? Ruff said they’re both day to day and could be sidelined just one game.\nFollowing tonight’s contest, the Sabres have a three-day Christmas break. They host the New Jersey Devils on Saturday.\n\nLuukkonen, who stopped 26 shots in Sunday’s 5-2 win over the Los Angeles ... Read the full article \nThe post Injured Sabres Jiri Kulich, Ukko-Pekka Luukkonen could miss one game; Jason Polin to make debut first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T17:33:33.000Z",
-      "link": "https://www.buffalohockeybeat.com/injured-sabres-jiri-kulich-ukko-pekka-luukkonen-could-miss-one-game-jason-polin-to-make-debut/"
-    },
-    {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/manchester-united-considering-saudi-pro-league-january-transfer-window-relegation-battle/",
       "team": "usmnt",
       "title": "Manchester United considering Saudi Pro League options in January transfer window amid relegation battle",
@@ -748,17 +693,6 @@
       "link": "https://www.espn.com/video/clip/_/id/50855393/game-highlights"
     },
     {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/after-trade-braden-schneider-boosting-sabres-blue-line/",
-      "team": "sabres",
-      "title": "After trade, Braden Schneider boosting Sabres’ blue line",
-      "summary": "PITTSBURGH – Newcomer Branden Schneider has settled in pretty nicely with the Buffalo Sabres, don’t you think?\nTo wit: since they acquired him Dec. 10, the Sabres have rattled off five consecutive wins and own the Eastern Conference’s second wild card spot entering tonight’s game against the Penguins at PPG Paints Arena.\nThe right-shot defenseman has played a crucial role in their recent success, skating 21 minutes, 27 seconds per outing – two minutes more ... Read the full article \nThe post After trade, Braden Schneider boosting Sabres’ blue line first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T05:48:33.000Z",
-      "link": "https://www.buffalohockeybeat.com/after-trade-braden-schneider-boosting-sabres-blue-line/"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267931-week-16-bills-v-horseys-predict-the-score/",
       "team": "bills",
       "title": "Week 16, Bills v. Horseys, PREDICT THE SCORE!",
@@ -836,6 +770,17 @@
       "link": "https://www.starsandstripesfc.com/usmnt-americans-abroad/47511/usmnt-midweek-viewing-guide-christmas-week"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267925-mnf-ne-kc-the-bills-lamp-is-lit/",
+      "team": "bills",
+      "title": "MNF - NE @ KC (the Bills lamp is lit)",
+      "summary": "btw, shouldn't hemorrhoids be called assterrhoids?",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-21T14:17:54.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267925-mnf-ne-kc-the-bills-lamp-is-lit/"
+    },
+    {
       "id": "espn-sabres::50836914",
       "team": "sabres",
       "title": "NHL Tonight: Canes-Knights Cup Final rematch highlights five-game Monday schedule",
@@ -856,17 +801,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-21T07:29:23.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267919-revisiting-the-dj-moore-trade-scrutiny/"
-    },
-    {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/zach-benson-dominant-against-kings-leads-sabres-to-fifth-consecutive-win-jiri-kulich-leaves-game-injured/",
-      "team": "sabres",
-      "title": "Zach Benson ‘dominant’ against Kings, leads Sabres to fifth consecutive win; Jiri Kulich leaves game injured",
-      "summary": "BUFFALO – Let’s start with the slick play that made plenty of jaws drop, the between-the-legs, no-look pass Sabres winger Zach Benson sent to linemate Josh Doan early in Sunday’s 5-2 win over the Los Angeles Kings.\nWhen the puck bounced off the end boards into the right circle almost four minutes into the game, Benson did not hesitate, deftly backhanding it to Doan – “He sees me there,” he said – who quickly converted ... Read the full article \nThe post Zach Benson ‘dominant’ against Kings, leads Sabres to fifth consecutive win; Jiri Kulich leaves game injured first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-21T05:00:07.000Z",
-      "link": "https://www.buffalohockeybeat.com/zach-benson-dominant-against-kings-leads-sabres-to-fifth-consecutive-win-jiri-kulich-leaves-game-injured/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267914-is-brady-a-likely-coach-of-the-year-candidate-should-he-be/",
@@ -924,17 +858,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/267905-the-bills-beat-the-bears-because-of-you-superstitionkarma-reasons/"
     },
     {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-give-injury-update-on-veteran-jason-zucker-buffalo-makes-recall/",
-      "team": "sabres",
-      "title": "Sabres give injury update on veteran Jason Zucker; Buffalo makes recall",
-      "summary": "BUFFALO – Winger Jason Zucker is week to week with an upper-body injury he suffered Friday, the Sabres announced this morning.\nZucker left the Sabres’ 4-3 overtime win against the Montreal Canadiens after Josh Anderson knocked him into the end boards about 12 minutes into the second period. His left shoulder appeared to take most of the impact.\nThe veteran quickly got up, skated off the ice and did not return to the game.\n\nZucker, ... Read the full article \nThe post Sabres give injury update on veteran Jason Zucker; Buffalo makes recall first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-20T16:01:05.000Z",
-      "link": "https://www.buffalohockeybeat.com/sabres-give-injury-update-on-veteran-jason-zucker-buffalo-makes-recall/"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267893-how-is-the-new-stadium-in-terms-of-game-atmosphere/",
       "team": "bills",
       "title": "How is the new stadium in terms of game atmosphere?",
@@ -946,17 +869,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/267893-how-is-the-new-stadium-in-terms-of-game-atmosphere/"
     },
     {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/after-bad-read-sabres-captain-rasmus-dahlin-redeems-himself/",
-      "team": "sabres",
-      "title": "After bad read, Sabres captain Rasmus Dahlin redeems himself",
-      "summary": "BUFFALO – Perhaps the worst outing of Sabres captain Rasmus Dahlin’s season quickly became one of the most rewarding.\nFor much of Friday’s thrilling come-from-behind 4-3 overtime victory, Dahlin, well, wasn’t very good.\nThe slick defenseman struggled, compiling a minus-3 rating against the Montreal Canadiens.\nAfter making an incorrect read in the neutral zone in the third period, Dahlin trailed the play, giving Oliver Kapanen time and space in the slot to put the Canadiens ... Read the full article \nThe post After bad read, Sabres captain Rasmus Dahlin redeems himself first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-20T05:52:33.000Z",
-      "link": "https://www.buffalohockeybeat.com/after-bad-read-sabres-captain-rasmus-dahlin-redeems-himself/"
-    },
-    {
       "id": "bills-official::https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights",
       "team": "bills",
       "title": "Bills 34, Bears 28 | Final Score, recap + highlights",
@@ -966,39 +878,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-20T05:18:23.000Z",
       "link": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
-    },
-    {
-      "id": "bills-official::https://www.buffalobills.com/news/buffalo-bills-clinch-2026-afc-east-title",
-      "team": "bills",
-      "title": "Buffalo Bills clinch 2026 AFC East title",
-      "summary": "With their 34-28 victory over the Bears on Saturday night, Buffalo has earned another AFC East title.",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-20T04:37:32.000Z",
-      "link": "https://www.buffalobills.com/news/buffalo-bills-clinch-2026-afc-east-title"
-    },
-    {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/rookie-konsta-helenius-morphing-into-one-of-sabres-top-forwards/",
-      "team": "sabres",
-      "title": "Rookie Konsta Helenius morphing into one of Sabres’ top forwards",
-      "summary": "BUFFALO – When rookie Konsta Helenius suffered an upper-body injury Oct. 27, he said the Sabres asked him what type of player he wanted to be when he recovered.\nThe 5-foot-11, 194-pound Helenius, 20, said “faster and stronger.”\nThe Finn still had healthy legs, so he used the five weeks on the sideline to his advantage.\n\n“When you have an upper-body injury, you can do a little bit more for the lower body, and that’s ... Read the full article \nThe post Rookie Konsta Helenius morphing into one of Sabres’ top forwards first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-19T05:33:49.000Z",
-      "link": "https://www.buffalohockeybeat.com/rookie-konsta-helenius-morphing-into-one-of-sabres-top-forwards/"
-    },
-    {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/zach-benson-seals-win-as-sabres-beat-canadiens-set-nhl-ot-record-jason-zucker-leaves-game-injured/",
-      "team": "sabres",
-      "title": "Zach Benson seals win as Sabres beat Canadiens, set NHL OT record; Jason Zucker leaves game injured",
-      "summary": "BUFFALO – Seven months after they hosted the Montreal Canadiens in Game 7 of the Eastern Conference semifinal, the Sabres find themselves trying to climb into a playoff spot.\nFor more than two months, each time they seemed to find a groove and earn a victory that felt like it could transform their season, they took a step back.\nBut now, things finally appear to be changing.\n\nTo wit: on Friday, the Sabres roared back ... Read the full article \nThe post Zach Benson seals win as Sabres beat Canadiens, set NHL OT record; Jason Zucker leaves game injured first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-19T05:28:34.000Z",
-      "link": "https://www.buffalohockeybeat.com/zach-benson-seals-win-as-sabres-beat-canadiens-set-nhl-ot-record-jason-zucker-leaves-game-injured/"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47546/usmnt-weekend-viewing-guide-crowning-a-champion",
@@ -1098,6 +977,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-25T14:30:33.000Z",
       "link": "https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267497-aaron-rodgers-benched-and-released/",
+      "team": "bills",
+      "title": "Aaron Rodgers Benched and Released",
+      "summary": "…might be done forever.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-25T04:27:23.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267497-aaron-rodgers-benched-and-released/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266859-the-nostalgia-thread/",
