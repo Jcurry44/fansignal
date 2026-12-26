@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:37:36.969Z",
+  "generatedAt": "2026-12-26T00:37:18.741Z",
   "sources": [
     {
       "id": "bills-official",
@@ -110,7 +110,7 @@
       "id": "espn-soccer-usmnt",
       "label": "ESPN Soccer",
       "team": "usmnt",
-      "itemCount": 0,
+      "itemCount": 2,
       "error": null
     },
     {
@@ -146,8 +146,8 @@
     {
       "team": "bills",
       "state": "upcoming",
-      "headline": "Fri 4:30 PM",
-      "detail": "at DEN"
+      "headline": "Sun 1:00 PM",
+      "detail": "at MIA"
     },
     {
       "team": "sabres",
@@ -176,6 +176,17 @@
   ],
   "stories": [
     {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/148678/buffalo-bills-wr-dj-moore-suffers-knee-injury-against-denver-broncos",
+      "team": "bills",
+      "title": "Buffalo Bills WR DJ Moore suffers knee injury against Denver Broncos",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-25T23:57:30.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-injuries/148678/buffalo-bills-wr-dj-moore-suffers-knee-injury-against-denver-broncos"
+    },
+    {
       "id": "espn-bills::50875482",
       "team": "bills",
       "title": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
@@ -183,8 +194,41 @@
       "source": "ESPN · ESPN Staff",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-25T20:22:01Z",
+      "publishedAt": "2026-12-25T23:39:44Z",
       "link": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
+      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "team": "usmnt",
+      "title": "Pochettino demands 'warriors' in Man United January transfer push",
+      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+      "source": "ESPN Soccer",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-25T22:48:22.000Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
+    },
+    {
+      "id": "espn-bills::50725352",
+      "team": "bills",
+      "title": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-25T22:40:01Z",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+      "id": "espn-bills::50860890",
+      "team": "bills",
+      "title": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "source": "ESPN · Anthony Gharib",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-25T21:35:38Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/148630/buffalo-bills-week-16-inactives-at-the-denver-broncos",
@@ -297,6 +341,17 @@
       "link": "https://www.buffalobills.com/news/playing-on-christmas-giving-back-at-home-how-bills-players-are-making-the-holidays-brighter-in-buffalo"
     },
     {
+      "id": "espn-soccer-usmnt::https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+      "team": "usmnt",
+      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+      "source": "ESPN Soccer",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-25T12:47:28.000Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
+    },
+    {
       "id": "espn-bills::49794361",
       "team": "bills",
       "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
@@ -306,17 +361,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-25T11:39:26Z",
       "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-      "id": "espn-bills::50725352",
-      "team": "bills",
-      "title": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-25T11:38:18Z",
-      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
     },
     {
       "id": "espn-bills::50867345",
@@ -341,15 +385,15 @@
       "link": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267977-122526-bills-at-broncos-1st-half-game-thread/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267978-122526-bills-at-broncos-2nd-half-game-thread/",
       "team": "bills",
-      "title": "12/25/26 Bills at Broncos 1st Half Game Thread",
-      "summary": "Go Bills!!!\n\n\n\n\t \n\n\n\n\tPost your 1st half game thoughts here.\n\n\n\n\t \n\n\n\n\tThread set to automatically open at 4:29 PM. Thread will be locked and unpinned during the half.\n\n\n\n\t \n\n\n\n\tMay the Bills lock up the #1 seed!!!",
+      "title": "12/25/26 Bills at Broncos 2nd Half Game Thread",
+      "summary": "Go Bills!!!\n\n\n\n\t \n\n\n\n\tBills 10 Broncos 6\n\n\n\n\t \n\n\n\n\tThe Bills!!! will receive the kick to open the half.\n\n\n\n\t \n\n\n\n\tPost your second half game thoughts here.\n\n\n\n\t \n\n\n\n\tThread opened during the half and locked at the end of the game.",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-25T10:44:53.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267977-122526-bills-at-broncos-1st-half-game-thread/"
+      "publishedAt": "2026-12-25T10:49:55.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267978-122526-bills-at-broncos-2nd-half-game-thread/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267976-gameday-122526-week-16-bills-broncos-430pm-gameday-thread/",
@@ -374,17 +418,6 @@
       "link": "http://www.espn.com/nhl/preview?gameId=401892999"
     },
     {
-      "id": "espn-bills::50860890",
-      "team": "bills",
-      "title": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
-      "source": "ESPN · Anthony Gharib",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-25T03:04:19Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267973-if-buffalo-plays-cincinnati-in-the-playoffs/",
       "team": "bills",
       "title": "If Buffalo plays Cincinnati in the playoffs",
@@ -405,17 +438,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-24T21:32:40.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267972-merry-christmas-everyone/"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-tailgating/148473/buffalo-bills-game-day-food-thomas-jasper-cake",
-      "team": "bills",
-      "title": "Buffalo Bills game-day food: Thomas Jasper Cake",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-24T21:20:44.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-tailgating/148473/buffalo-bills-game-day-food-thomas-jasper-cake"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/148604/bills-broncos-injury-report-greg-rousseau-mike-mcglinchey-questionable",
@@ -548,17 +570,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-23T17:27:23.000Z",
       "link": "https://www.cbssports.com/soccer/news/roberto-martinez-takes-usmnt-job-puzzle-of-american-soccer-we-want-to-take-risks/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267955-go-ahead-torch-me-but-i-want-the-pats-in-the-playoffs/",
-      "team": "bills",
-      "title": "Go ahead, torch me, but I want the Pats in the playoffs",
-      "summary": "In personal text threads I am getting ripped by friends (I have a couple) for saying/writing this, but I will question any man's...manlihood who doesn't want this.\n\n\n\n\t \n\n\n\n\tThis, my Bills folk, this is the hill that I will die on.\n\n\n\n\t \n\n\n\n\t\"So you won't accept being Super Bowl Champs because we didn't play New England?!\"\n\n\n\n\t \n\n\n\n\tDon't be an idiot.  I said no such thing.   \n\n\n\n\t \n\n\n\n\tHowever, if I had my druthers, and I so dig my druthers, I want them and this as badly as Bing-Bong wanted to get Joy out of the Memory Dump to save Riley.\n\n\n\n\t \n\n\n\n\tIt doesn't sit right with me our cherished Bills winning a championship and our hated rivals walking around saying, \"who's your daddy.\"\n\n\n\n\t \n\n\n\n\tI want them.  I want to beat the tar out of them...and I want the Bills to be able to say, \"We beat every team we faced in 2026 on our way to our first Super Bowl Championship.\"\n\n\n\n\t \n\n\n\n\tI will not disrespect any of you who think otherwise and wish to avoid New England.  I don't mind at all that you have a pee bucket or pee pads at the ready, pre fetal position on the floor.\n\n\n\n\t \n\n\n\n\tHowever, those of you who stand with me on this day forward shall forever be my brother, and the rest of you think themselves accursed and hold their manhoods cheap while any speaks that fought with us (Saint Crispin's Day speech quota: covered).\n\n\n\n\t \n\n\n\n\t...and I am looking at you, sad-sack Chiefs, somewhere on the menu if it should work itself out that way.\n\n\n\n\t \n\n\n\n\tBuffalo Bills: yesterday, today, forever!\n\n\n\n\t \n\n\n\n\tFootnote:  For those of you who crawl in with your \"this talk is way too early, you jinx,\" why don't you take a sweet-a$$ guess what category I am going to put you cowards in right off the bat?",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T16:20:44.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267955-go-ahead-torch-me-but-i-want-the-pats-in-the-playoffs/"
     },
     {
       "id": "cbs-nhl::https://www.cbssports.com/nhl/news/nhl-power-rankings-sabres-zach-benson-christmas-2026/",
@@ -759,6 +770,17 @@
       "link": "https://www.espn.com/video/clip/_/id/50855393/game-highlights"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267931-week-16-bills-v-horseys-predict-the-score/",
+      "team": "bills",
+      "title": "Week 16, Bills v. Horseys, PREDICT THE SCORE!",
+      "summary": "The Bills go on the road to Mile High Stadium to take on the Broncos.  Will Josh continue his lights out performance?  Will Bo Nix mount the 4th QTR game-winning drive?\n\n\n\n\t \n\n\n\n\tI say Yes and No.  This week, we show the Broncos who we are.  We are superior, and the Broncos will find that out.  This one won't be close enough for Nix to mount a 4th quarter comeback.  Josh goes nuts again, and lights it up both throwing and rushing.  Bills win big:\n\t \n\n\n\n\tBeews - 38\n\n\n\n\tHorseys - 27\n\n\n\n\t \n\n\n\n\tMerry Christmas and a Happy New Year to you and yours!\n\n\n\n\t \n\n\n\n\tPrevious winners:\n\n\n\n\t \n\n\n\n\tWeek 1 - @colin\n\n\n\n\tWeek 2 - @Freddie's Dead, @HappyDays, @Big Turk\n\n\n\n\tWeek 3 - @Robert Paulson\n\n\n\n\tWeek 4 - @RiotAct\n\n\n\n\tWeek 5 - @Sojourner\n\n\n\n\tWeek 6 - @Reks Ryan, @SydneyBillsFan\n\n\n\n\tWeek 7 - BYE\n\n\n\n\tWeek 8 - @Ridgewaycynic2013, @Ray Stonada\n\n\n\n\tWeek 9 - @BontitaBills\n\n\n\n\tWeek 10 - @agilen, @BigdaddyinOrlando, @eball\n\n\n\n\tWeek 11 - @Dr.Sack\n\n\n\n\tWeek 12 - @27yankees\n\n\n\n\tWeek 13 - @Virgil\n\n\n\n\tWeek 14 - @Freddie's Dead, @gjv\n\n\n\n\tWeek 15 - @Goin Breakdown\n\n\n\n\t \n\n\n\n\tSeason standings:\n\n\n\n\t \n\n\n\n\t@Freddie's Dead - 9 \n\t@gjv - 5 \n\t@BontitaBills - 5 \n\t@Ridgewaycynic2013 - 5 \n\t@RiotAct - 5 \n\t@agilen - 4 \n\t@Big Turk - 4\n\n\n\n\t@Goin Breakdown - 4\n\t@HappyDays - 4 \n\t@Reks Ryan - 4 \n\t@Sojourner - 4 \n\t@SunDSolar - 4 \n\t@SydneyBillsFan - 4 \n\t@Virgil - 4 \n\t@27yankees - 4 \n\t@colin - 3 \n\t@eball - 3 \n\t@frostbitmic - 3 \n\t@BigdaddyinOrlando - 3 \n\t@CSBill - 3 \n\t@Dr.Sack - 3 \n\t@Ray Stonada - 3 \n\t@Robert Paulson - 3 \n\t@behind a post WMS69 - 2 \n\t@sfbillsfan - 2 \n\t@stuvian - 2\n\n\n\n\t@ticketssince61 - 2  \n\t@Brianmoorman4jesus  - 2  \n\t@BuffaloBillies - 2  \n\t@BuffaloBillyG - 2  \n\t@BuffaloMatt - 2  \n\t@Chicharito - 2  \n\t@CircleTheWagons99 - 2  \n\n\n\n\t@Don Otreply - 2\n\t@DrBob806 - 2  \n\t@Gregg - 2  \n\t@Nephilim17 - 2  \n\t@Puckman5 - 2  \n\t@RobbRiddick - 2  \n\t@f0neguy - 1  \n\t@gonzo1105 - 1  \n\t@zow2 - 1  \n\t@Behindenemylines - 1  \n\t@Captain Quint - 1  \n\t@HOUSE - 1  \n\t@LyndonvilleBill - 1  \n\t@MarkyMannn - 1  \n\t@Nuncha - 1  \n\t@QLBillsFan - 1\n\n\n\n\t@Rad Likes The Bills - 1",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-22T03:43:28.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267931-week-16-bills-v-horseys-predict-the-score/"
+    },
+    {
       "id": "bills-official::https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-vs-bears-week-15",
       "team": "bills",
       "title": "Top 3 things we learned from Bills vs. Bears | Week 15",
@@ -834,17 +856,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-20T21:52:25.000Z",
       "link": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267902-allen-tush-push/",
-      "team": "bills",
-      "title": "Allen & tush push",
-      "summary": "If I was Terry Pegula I would call Brady into my office and order him to stop with the constant play calls calling for JA slamming into the D line. I need this QB to stay healthy and play 10 more years. It’s not like this is automatic anymore, it has failed in numerous crucial situations re: KC playoff game, recent Pats loss and last night. I expect from an offensive “genius” to be a bit more creative than slamming the most important player on the team into 300+ pound D lineman. Biggest concern - health & longevity. Allen has been injured doing this. Any bozo off the street can constantly call for the tush push. I expect more from a highly paid NFL coach. How many times does Andy Reid have Mahomes slam into the line like that? The tush push should be the exception, not the rule, for the sake of Allen’s health & longevity. Can we be a little more creative with our offensive schemes?",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-20T16:19:07.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267902-allen-tush-push/"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47546/usmnt-weekend-viewing-guide-crowning-a-champion",
@@ -935,17 +946,6 @@
       "link": "https://www.starsandstripesfc.com/usmnt-news/47497/usmnt-vs-jamaica-2026-friendly-time-tv-schedule-streaming-and-match-thread"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267564-the-race-for-the-top-seed-in-the-afc-updated-dec-22/",
-      "team": "bills",
-      "title": "The race for the top seed in the AFC (updated Dec 22)",
-      "summary": "TEAM\n\t\t\t\n\t\t\t\n\t\t\t\tRECORD\n\t\t\t\n\t\t\t\n\t\t\t\tCONF RECORD\n\t\t\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\tBuffalo Bills\n\t\t\t\n\t\t\t\n\t\t\t\t12-2\n\t\t\t\n\t\t\t\n\t\t\t\t7-2\n\t\t\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\tDenver Broncos\n\t\t\t\n\t\t\t\n\t\t\t\t11-3\n\t\t\t\n\t\t\t\n\t\t\t\t7-2\n\t\t\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\tJax Jaguars\n\t\t\t\n\t\t\t\n\t\t\t\t10-4\n\t\t\t\n\t\t\t\n\t\t\t\t9-2\n\t\t\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\tCincinnati Bengals\n\t\t\t\n\t\t\t\n\t\t\t\t9-5\n\t\t\t\n\t\t\t\n\t\t\t\t6-3\n\t\t\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\tKansas City Chiefs\n\t\t\t\n\t\t\t\n\t\t\t\t9-5\n\t\t\t\n\t\t\t\n\t\t\t\t6-4\n\t\t\t\n\t\t\n\t\n\n\n\n\t \n\n\n\n\tRemaining games: \n\n\n\n\t \n\n\n\n\tBILLS: @Broncos, @Dolphins, and vs. Jets\n\n\n\n\tBRONCOS: vs. Bills, @Patriots, vs. Chargers\n\n\n\n\tCHIEFS: vs. 49ers, @Chargers, vs. Raiders\n\n\n\n\tBENGALS: @Colts, vs. Ravens, vs. Browns\n\n\n\n\tJAGUARS: @Cowboys, vs. Commanders, @Colts\n\n\n\n\t \n\n\n\n\tNFL tiebreaking rules are here: https://www.nfl.com/standings/tie-breaking-procedures",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-28T11:13:06.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267564-the-race-for-the-top-seed-in-the-afc-updated-dec-22/"
-    },
-    {
       "id": "cbs-nhl::https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/",
       "team": "sabres",
       "title": "NHL Power Rankings: Wild fans thankful for Quinn Hughes, Blackhawks fans thankful for other viewing options",
@@ -988,6 +988,17 @@
       "sourceCount": 1,
       "publishedAt": "2024-09-24T02:31:10.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/256128-josh-allen-vs-patrick-mahomes-the-changing-of-the-guard/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/249137-random-talking-head-says-something-about-the-bills/",
+      "team": "bills",
+      "title": "Random talking head says something about the Bills",
+      "summary": "Since we don't need a new thread every time some random media personality says something about the Bills, I'm just creating this thread to have a place to drop them.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2023-09-08T22:44:09.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/249137-random-talking-head-says-something-about-the-bills/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/243189-show-off-your-bills-collection-thread/",
