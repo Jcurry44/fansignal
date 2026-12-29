@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:41:54.013Z",
+  "generatedAt": "2026-12-29T15:58:12.402Z",
   "sources": [
     {
       "id": "bills-official",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 1,
+      "itemCount": 0,
       "error": null
     },
     {
@@ -176,15 +176,70 @@
   ],
   "stories": [
     {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-look-sloppy-against-red-wings-as-win-streak-ends-josh-norris-to-miss-at-least-one-month/",
-      "team": "sabres",
-      "title": "Sabres look sloppy against Red Wings as win streak ends; Josh Norris to miss at least one month",
-      "summary": "BUFFALO – There are no bad NHL teams, Lindy Ruff said following the Sabres’ 6-2 loss to the Detroit Red Wings, repeating a phrase coaches keep in their back pocket for, say, a four-goal setback to an opponent 12 points below you in the standings.\nOf course, in the modern NHL, parity rules, and the difference between, say, the Sabres, who carried a seven-game win streak into Tuesday’s game, and the Red Wings, who rank ... Read the full article \nThe post Sabres look sloppy against Red Wings as win streak ends; Josh Norris to miss at least one month first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
+      "id": "espn-bills::50901579",
+      "team": "bills",
+      "title": "Week 17 odds for every game: Bears early favorites over Lions",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
+      "source": "ESPN · ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T15:18:17Z",
+      "link": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268059-tj-parker-mic%E2%80%99d-up-against-broncos/",
+      "team": "bills",
+      "title": "TJ Parker Mic’d Up Against Broncos",
+      "summary": "“We’re the best in the world!”",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T15:02:20.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268059-tj-parker-mic%E2%80%99d-up-against-broncos/"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-scores-results/148837/buffalo-bills-week-16-snap-counts-dj-moore-and-khalil-shakir-see-more-playing-time-while-james-cooks-workload-dips",
+      "team": "bills",
+      "title": "Buffalo Bills Week 16 snap counts: DJ Moore and Khalil Shakir see more playing time while James Cook’s workload dips",
+      "summary": "",
+      "source": "Buffalo Rumblings",
       "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-29T04:51:26.000Z",
-      "link": "https://www.buffalohockeybeat.com/sabres-look-sloppy-against-red-wings-as-win-streak-ends-josh-norris-to-miss-at-least-one-month/"
+      "publishedAt": "2026-12-29T14:10:54.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-scores-results/148837/buffalo-bills-week-16-snap-counts-dj-moore-and-khalil-shakir-see-more-playing-time-while-james-cooks-workload-dips"
+    },
+    {
+      "id": "espn-bills::50902966",
+      "team": "bills",
+      "title": "Seven things Solak thinks for NFL Week 17: Takes on Bowers, Chiefs, Simmons, more",
+      "summary": "Let's kick off Week 17 with takes on impressive seasons from Brock Bowers and Jeffery Simmons, the Chiefs' Super Bowl defense and Drake Maye's eventual return.",
+      "source": "ESPN · Ben Solak",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T13:59:14Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears"
+    },
+    {
+      "id": "espn-bills::50902208",
+      "team": "bills",
+      "title": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
+      "summary": "How does every NFL team stack up with two weeks left? We made our 1-32 ranking and picked each roster's best rookie this season.",
+      "source": "ESPN · NFL Nation",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T11:59:38Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+    },
+    {
+      "id": "espn-bills::49794361",
+      "team": "bills",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 16",
+      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
+      "source": "ESPN · ESPN staff",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T11:43:03Z",
+      "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
     {
       "id": "espn-bills::50725352",
@@ -194,8 +249,52 @@
       "source": "ESPN",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-29T04:31:58Z",
+      "publishedAt": "2026-12-29T11:42:15Z",
       "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+      "id": "espn-sabres::50902066",
+      "team": "sabres",
+      "title": "NHL Tonight: Your guide to all 11 games on Tuesday",
+      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "source": "ESPN · ESPN staff",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T11:14:14Z",
+      "link": "https://www.espn.com/nhl/story/_/id/50902066/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
+      "id": "espn-sabres::50907949",
+      "team": "sabres",
+      "title": "Pittsburgh hosts Carolina in Metropolitan Division play",
+      "summary": "Carolina Hurricanes (29-6-3, in the Metropolitan Division) vs. Pittsburgh Penguins (15-20-3, in the Metropolitan Division)",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T09:11:34Z",
+      "link": "http://www.espn.com/nhl/preview?gameId=401893023"
+    },
+    {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-look-sloppy-against-red-wings-as-win-streak-ends-josh-norris-to-miss-at-least-one-month/",
+      "team": "sabres",
+      "title": "Sabres look sloppy against Red Wings as win streak ends; Josh Norris to miss at least one month",
+      "summary": "BUFFALO – There are no bad NHL teams, Lindy Ruff said following the Sabres’ 6-2 loss to the Detroit Red Wings, repeating a phrase coaches keep in their back pocket for, say, a four-goal setback to an opponent 12 points below you in the standings.\nOf course, in the modern NHL, parity rules, and the difference between, say, the Sabres, who carried a seven-game win streak into Tuesday’s game, and the Red Wings, who rank ... Read the full article \nThe post Sabres look sloppy against Red Wings as win streak ends; Josh Norris to miss at least one month first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T05:51:26.000Z",
+      "link": "https://www.buffalohockeybeat.com/sabres-look-sloppy-against-red-wings-as-win-streak-ends-josh-norris-to-miss-at-least-one-month/"
+    },
+    {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-notes-injuries-give-tyson-kozak-others-extra-ice-time-jason-zucker-close-to-playing/",
+      "team": "sabres",
+      "title": "Sabres notes: Injuries give Tyson Kozak, others extra ice time; Jason Zucker close to playing",
+      "summary": "BUFFALO – In each of the last two games entering Monday’s contest, Sabres forward Tyson Kozak skated more than 15 minutes, the first time in his three-year career he eclipsed that mark in back-to-back outings.\nThe speedy Kozak, who turns 24 today, has earned coach Lindy Ruff’s trust over the last season and a half, and in the past two months, he has solidified himself on the fourth line.\n“I feel like I’ve been skating ... Read the full article \nThe post Sabres notes: Injuries give Tyson Kozak, others extra ice time; Jason Zucker close to playing first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T05:18:16.000Z",
+      "link": "https://www.buffalohockeybeat.com/sabres-notes-injuries-give-tyson-kozak-others-extra-ice-time-jason-zucker-close-to-playing/"
     },
     {
       "id": "espn-sabres::50905830",
@@ -207,17 +306,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-29T04:02:14Z",
       "link": "https://www.espn.com/nhl/story/_/id/50905830/tampa-bay-lightning-forward-jake-guentzel-exits-injury"
-    },
-    {
-      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/article/sabres-josh-norris-out-at-least-a-month/",
-      "team": "sabres",
-      "title": "Sabres’ Josh Norris out at least a month",
-      "summary": "",
-      "source": "Sportsnet",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-29T03:26:12.000Z",
-      "link": "https://www.sportsnet.ca/nhl/article/sabres-josh-norris-out-at-least-a-month/"
     },
     {
       "id": "espn-sabres::50906007",
@@ -240,17 +328,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-29T02:50:33Z",
       "link": "https://www.espn.com/video/clip/_/id/50905945/game-highlights"
-    },
-    {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-notes-injuries-give-tyson-kozak-others-extra-ice-time-jason-zucker-close-to-playing/",
-      "team": "sabres",
-      "title": "Sabres notes: Injuries give Tyson Kozak, others extra ice time; Jason Zucker close to playing",
-      "summary": "BUFFALO – In each of the last two games entering Monday’s contest, Sabres forward Tyson Kozak skated more than 15 minutes, the first time in his three-year career he eclipsed that mark in back-to-back outings.\nThe speedy Kozak, who turns 24 on Tuesday, has earned coach Lindy Ruff’s trust over the last season and a half, and in the past two months, he has solidified himself on the fourth line.\n“I feel like I’ve been ... Read the full article \nThe post Sabres notes: Injuries give Tyson Kozak, others extra ice time; Jason Zucker close to playing first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-29T02:18:16.000Z",
-      "link": "https://www.buffalohockeybeat.com/sabres-notes-injuries-give-tyson-kozak-others-extra-ice-time-jason-zucker-close-to-playing/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268053-what-was-your-favorite-catch-or-touchdown-catch-in-bills-history/",
@@ -374,17 +451,6 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-injuries/148848/joe-brady-provides-injury-update-on-dj-moore-and-dalton-kincaid"
     },
     {
-      "id": "espn-bills::50901579",
-      "team": "bills",
-      "title": "Week 17 odds for every game: Bears early favorites over Lions",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
-      "source": "ESPN · ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-28T19:19:34Z",
-      "link": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
-    },
-    {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/148835/one-of-key-differences-between-joe-brady-buffalo-bills-and-sean-mcdermott-teams",
       "team": "bills",
       "title": "One of the key differences between Joe Brady Buffalo Bills and Sean McDermott teams",
@@ -416,17 +482,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-28T17:20:21.000Z",
       "link": "https://www.starsandstripesfc.com/hot-takes/47579/new-usmnt-manager-roberto-martinez-inherits-mauricio-pochettinos-biggest-challenge"
-    },
-    {
-      "id": "espn-bills::50901559",
-      "team": "bills",
-      "title": "Michael Irvin: Nobody's beating Josh Allen and the Bills",
-      "summary": "Michael Irvin: Nobody's beating Josh Allen and the Bills",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-28T16:43:40Z",
-      "link": "https://www.espn.com/video/clip/_/id/50901559/beating-josh-allen-bills"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268049-how-would-you-managerest-the-bills-starters-and-key-players-heading-into-the-playoffs/",
@@ -462,26 +517,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/268048-coaching-hire-fire-thread/"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-scores-results/148825/buffalo-bills-week-16-game-balls-resilience-and-redemption-on-christmas-day-in-denver",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268047-can-james-cook-go-back-to-back-as-nfl-rushing-yards-king/",
       "team": "bills",
-      "title": "Buffalo Bills week 16 game balls: Resilience and redemption on Christmas Day in Denver",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-28T14:29:21.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-scores-results/148825/buffalo-bills-week-16-game-balls-resilience-and-redemption-on-christmas-day-in-denver"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268046-bills-playoff-discussion-w-2-weeks-to-go%E2%80%A6/",
-      "team": "bills",
-      "title": "Bills playoff discussion w/ 2 weeks to go…",
-      "summary": "Looking at the AFC, I think most would agree it’s a 5-team race (BUF, DEN, JAX, CIN, KC) and nobody really cares about or fears PIT, CLE, and NE***.\n\n\n\n\t \n\n\n\n\tSo, for the Bills to reach their goal of a Super Bowl they’re going to realistically have to face 2 out of those 4 teams.\n\n\n\n\t \n\n\n\n\tRight now the 2-5 are DEN, JAX, CIN, KC, which means if those positions hold the Broncos play the 7, Jags the 6, and we get another CIN/KC battle. With both Denver and Jacksonville likely to be prohibitive favorites in their games, it means our divisional opponent will be the Bengals or Chiefs. Who do we want?\n\n\n\n\t \n\n\n\n\tI’m torn. Cinci’s offense frightens me but their defense is still very “meh.” KC’s defense is legit, and you never know when Mahomes will pull a rabbit out of his hat.\n\n\n\n\t \n\n\n\n\tWhat say you?",
+      "title": "Can James Cook go Back to Back as NFL Rushing Yards King?",
+      "summary": "Something I don't see being discussed. Right now, Cook is leading the race for the NFL Rushing title, again with 1,497 yards. Chubba Hubbard is second with 1,478 yards. Gibbs is third with 1,470 yards despite playing two less games than Cook and Hubbard (impressive). \n\n\n\n\t \n\n\n\n\tCarolina and Detroit are still playing for seeding. We know we will likely need to go all out this week against the Dolphins, then probably have a final week against the Jets where our starters don't see the field much. \n\n\n\n\t \n\n\n\n\tBrady kind of screwed the pooch with Cook's consecutive game Rush TD record. Would be a nice token to help him get the rushing crown again. \n\n\n\n\t \n\n\n\n\tMiami is 16th against the rush, however they are 5th in YPC against at just 3.7 yards per carry. I think Cook would have to have a huge game this week to hang onto the lead after the final week. I also see a run heavy approach this week to try and shorten the game and get out with as few bumps and bruises as possible. \n\n\n\n\t \n\n\n\n\tI predict he will fall a bit short because he won't play much in the final game. But what say you?",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-28T13:36:02.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268046-bills-playoff-discussion-w-2-weeks-to-go%E2%80%A6/"
+      "publishedAt": "2026-12-28T14:16:04.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268047-can-james-cook-go-back-to-back-as-nfl-rushing-yards-king/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268045-nfl-kicking-mechanics%E2%80%94-taking-a-divot/",
@@ -517,17 +561,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/268043-the-difference-is-brady/"
     },
     {
-      "id": "espn-bills::49794361",
-      "team": "bills",
-      "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
-      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 in Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
-      "source": "ESPN · ESPN staff",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-28T11:00:14Z",
-      "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268040-game-week-thread-bills-at-dolphins/",
       "team": "bills",
       "title": "Game week thread - Bills at Dolphins",
@@ -559,17 +592,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-28T05:15:44.000Z",
       "link": "https://www.buffalohockeybeat.com/sabres-josh-norris-expected-to-miss-some-time-with-leg-injury/"
-    },
-    {
-      "id": "espn-bills::40994229",
-      "team": "bills",
-      "title": "What are the longest field goals in NFL history?",
-      "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
-      "source": "ESPN · ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-28T05:05:37Z",
-      "link": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history"
     },
     {
       "id": "bandits-official::https://bandits.com/couldnt-ask-for-a-better-team-win-scoring-depth-stout-defense-drive-bandits-to-first-victory/",
@@ -682,15 +704,15 @@
       "link": "https://www.starsandstripesfc.com/usmnt-americans-abroad/47560/usmnt-midweek-viewing-guide-richards-vs-adams"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268036-snf-thread-jaguars-cowboys-the-bills-lamp-is-lit/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268034-bills-players-with-incentives-going-into-the-rest-of-the-games/",
       "team": "bills",
-      "title": "SNF thread - Jaguars @ Cowboys (The Bills lamp is lit)",
-      "summary": "Some Bills discussion is OK because it is inevitable and I don't want to suspend 25 people.",
+      "title": "Bills Players with incentives going into the rest of the games",
+      "summary": "Greg from cover 1 put this together. \n\n\n\n\t \n\n\n\n\t\n\n\n\n\tFull text for those that don't want to click...\n\n\n\n\t \n\n\n\n\tBuffalo Bills players with incentives in play the last 2 games (last one is the best one )\n\n\n\n\t \n\n\n\n\tGregory Rousseau - already hit $1M in incentives for 12 sacks\n\n\n\n\t \n\n\n\n\tKhalil Shakir - currently at 963 yds & 5 TDs; has already hit $150K for 900 yards and $150K for 5 TDs; can get $150K more for 1K yds, 1100 yds, 1200 yds; also $150K for 6 TDs, 8 TDs; also $150K for 90 catches (unlikely as he's now at 67) - 137 yds & 1 TD worth $450K to Khalil\n\n\n\n\t \n\n\n\n\tAlec Anderson - 91.1% of offensive snaps; $500K for staying above 90% of offensive snaps\n\n\n\n\t \n\n\n\n\tAmani Hooker - 5 INTs, already hit $250K for 4 INT, another $250K in play for 6th INT\n\n\n\n\t \n\n\n\n\tTy Johnson - 331 receiving yds; Already hit $125K for 300 receiving yds; another $125K if he can get 169 more to make it to 500 receiving yds\n\n\n\n\t \n\n\n\n\tTyler Bass - 93.8% FG 132 pts - $500K for staying above 90% FG% and $500K for 135 pts\n\n\n\n\t \n\n\n\n\tSpencer Brown - $500K for a Pro Bowl\n\n\n\n\t \n\n\n\n\tBradley Chubb - Currently 66% playing time - needs 72% playing time (and bills make playoffs) - Very unlikely, but technically possible\n\n\n\n\t \n\n\n\n\tJosh Allen - $500K for a Superbowl Win\n\n\n\n\t \n\n\n\n\tShoutout to the awesome guys at http://OverTheCap.com for their support in researching this, especially\n\n\n\n\t@TexansCap\n\n\n\n\t \n\n\n\n\t \n\n\n\n\tHopefully Josh gets his remaining incentive!",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-28T00:38:47.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268036-snf-thread-jaguars-cowboys-the-bills-lamp-is-lit/"
+      "publishedAt": "2026-12-27T22:55:04.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268034-bills-players-with-incentives-going-into-the-rest-of-the-games/"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win/",
@@ -704,50 +726,6 @@
       "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win/"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268033-who-do-you-predict-isare-legends-of-the-game-for-the-divisional-round/",
-      "team": "bills",
-      "title": "Who do you predict is/are legend(s) of the game for the Divisional Round?",
-      "summary": "Kyle was the legend in 2025 Wild Card Round & Fitz was legend in the 2025 Divisional Round. Kelly/Thomas double-teamed for the 2022 Wild Card Round.\n\n\n\n\t \n\n\n\n\tBills are going to capture the #1 seed and who do you predict will be legend(s) of the game for the Divisional Round?",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-27T19:31:12.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268033-who-do-you-predict-isare-legends-of-the-game-for-the-divisional-round/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268029-anyone-thinking-about-going-to-the-dolphins-game-now/",
-      "team": "bills",
-      "title": "Anyone thinking about going to the Dolphins game now?",
-      "summary": "With the potential of clinching the one seed at Miami, if the Jags don’t lose their next two games, anyone thinking about heading down to Miami next Sunday?",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-27T15:47:12.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268029-anyone-thinking-about-going-to-the-dolphins-game-now/"
-    },
-    {
-      "id": "espn-sabres::50886371",
-      "team": "sabres",
-      "title": "NHL Tonight: The feast of seven showdowns? What to watch in each matchup",
-      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-      "source": "ESPN · ESPN staff",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-27T12:18:32Z",
-      "link": "https://www.espn.com/nhl/story/_/id/50886371/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-      "id": "espn-sabres::50890097",
-      "team": "sabres",
-      "title": "Tampa Bay brings losing streak into game against Carolina",
-      "summary": "Tampa Bay Lightning (20-13-5, in the Atlantic Division) vs. Carolina Hurricanes (28-6-3, in the Metropolitan Division)",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-27T09:11:37Z",
-      "link": "http://www.espn.com/nhl/preview?gameId=401893016"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/josh-doan-tage-thompson-each-score-twice-as-sabres-throttle-devils-extend-win-streak-josh-norris-leaves-injured/",
       "team": "sabres",
       "title": "Josh Doan, Tage Thompson each score twice as Sabres throttle Devils, extend win streak; Josh Norris leaves injured",
@@ -757,28 +735,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-27T05:33:21.000Z",
       "link": "https://www.buffalohockeybeat.com/josh-doan-tage-thompson-each-score-twice-as-sabres-throttle-devils-extend-win-streak-josh-norris-leaves-injured/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268026-the-bills-beat-the-broncos-because-of-you-superstitionkarma-reasons/",
-      "team": "bills",
-      "title": "The Bills beat the Broncos because of you... (superstition/karma reasons)",
-      "summary": "How did your actions yesterday help the Bills win?  Something you ate?  Did you change your shirt at halftime?  Kick that annoying friend/relative out of the house? Get a new Bills ugly sweater to wear on Christmas Day?  I’ll start…\n\n\n\n\t \n\n\n\n\tI tempted fate, was given a new Bills sweater, so I was wearing it all day and during the game. I did stick with my usual routine of not paying 100% attention on the game (until the last two minutes), but I was really worried that the new gear I had on was going to be bad luck. Not sure if I'll continue with it next week, we will have to see how the rest of the games this weekend go.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-27T03:25:17.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268026-the-bills-beat-the-broncos-because-of-you-superstitionkarma-reasons/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268020-what-needs-to-get-better-in-the-playoffs/",
-      "team": "bills",
-      "title": "What needs to get better in the playoffs",
-      "summary": "The team is on the verge of locking up the #1 seed for the first time in Josh Allen era.  That is a huge accomplishment. \n\n\n\n\t \n\n\n\n\tHaving said that, the Bills need to improve on the below to get to the big game (and win it). \n\n\n\n\t \n\n\n\n\t\n\t\tWRs need to step up.  Right now Allen is making magic with support from Moore and Shakir.  The rest of the cupboard has been bare. \n\t\n\t\n\t\tTEs need to step up.  Consideirng that we play a lot of 13 personnel, we need these guys to catch the football. \n\t\n\t\n\t\tOL - Needs to hold up and give Josh time. \n\t\n\n\n\n\t \n\n\n\n\t\n\t\tPass rush from the front seven.  This is currently non-existent and opposing QBs are able to sit and pick the secondary apart.  Oliver and Chubb need to step up\n\t\n\t\n\t\tGet off the field on 3rd and longs.  We are still allowing opponents to connect on 3rd and long.  We need to stop this. \n\t\n\t\n\t\tTurnovers from secondary.  This has been non-existent. \n\t\n\n\n\n\t \n\n\n\n\tIf the Bills can improve on each of these areas, we are lijely to lift that trophy in February.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-27T00:51:00.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268020-what-needs-to-get-better-in-the-playoffs/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268017-toughest-matchup-for-the-playoffs/",
@@ -812,17 +768,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-26T17:41:06.000Z",
       "link": "https://www.buffalohockeybeat.com/sabres-injury-updates-jiri-kulich-noah-ostlund-mattias-samuelsson-and-upl-day-to-day/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268012-the-dj-moore-knee-watch/",
-      "team": "bills",
-      "title": "The DJ Moore knee watch",
-      "summary": "You can't convince me he didn’t damage his knee last night. Tyrell Shavers tore his ACL and continued playing in last years Jags playoff game.\n\n\n\n\t \n\n\n\n\tI hope it’s not bad but I’m not expecting good news.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-26T17:34:11.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268012-the-dj-moore-knee-watch/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268011-how-high-of-a-priority-should-wr-be-for-beane-this-offseason/",
@@ -1153,6 +1098,50 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-25T14:30:33.000Z",
       "link": "https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266810-the-way-too-early-playoff-seedings-7-spots-clinched/",
+      "team": "bills",
+      "title": "The way too early Playoff seedings (7 spots clinched)",
+      "summary": "The way to early playoff picture.\n\n\n\n\t \n\n\n\n\tAfter week 4\n\n\n\n\t \n\n\n\n\tAFC\n\n\n\n\t1 - Chiefs n/c\n\n\n\n\t2 - Jaguars +1\n\n\n\n\t3 - Bills -1\n\n\n\n\t4 - Browns +4\n\n\n\n\t5 - Ravens +1\n\n\n\n\t6 - Raiders -1\n\n\n\n\t7 - Patriots +4\n\n\n\n\t8 - Broncos -1\n\n\n\n\t9 - Steelers -5\n\n\n\n\t10 - Colts +2\n\n\n\n\t11 - Bengals -2\n\n\n\n\t12 - Jets -2\n\n\n\n\t13 - Dolphins +1\n\n\n\n\t14 - Chargers +1\n\n\n\n\t15 - Titans -2\n\n\n\n\t16 - Texans n/c\n\n\n\n\t \n\n\n\n\tNFC\n\n\n\n\t1 - Vikings n/c\n\n\n\n\t2 - 49ers n/c\n\n\n\n\t3 - Giants +5\n\n\n\n\t4 - Panthers n/c\n\n\n\n\t5 - Bears +1\n\n\n\n\t6 - Seahawks +1\n\n\n\n\t7 - Rams +2\n\n\n\n\t8 - Falcons +5\n\n\n\n\t9 - Lions -4\n\n\n\n\t10 - Packers +4\n\n\n\n\t11 - Eagles -8\n\n\n\n\t12 - Cowboys -2\n\n\n\n\t13 - Commanders -2\n\n\n\n\t14 - Saints -2\n\n\n\n\t15 - Cardinals n/c\n\n\n\n\t16 - Buccaneers n/c",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-10-06T11:42:39.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/266810-the-way-too-early-playoff-seedings-7-spots-clinched/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266668-nfl-officiating-inconsistency/",
+      "team": "bills",
+      "title": "NFL officiating inconsistency",
+      "summary": "abovevyou have 2 QB sacks. One is ruled a fumble and one is not. Both go against the Saints",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-09-28T12:26:15.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/266668-nfl-officiating-inconsistency/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266464-tbdyahoo-pick-em-and-survivor-updates-survivor-winner-declared/",
+      "team": "bills",
+      "title": "TBD/Yahoo Pick 'Em and Survivor updates (Survivor winner declared)",
+      "summary": "Week 1 results\n\n\n\n\t \n\n\n\n\tPick'em\n\n\n\n\tNot much to report, being its only week one. 74 entries, 11 of those had 12 picks correct, with the overall leader Boater. Teams that hurt people this week were Rams, Chargers, Packers, and Cowboys. \n\n\n\n\t \n\n\n\n\tSurvivor\n\n\n\n\tIt was a bloodbath this week, out of 82 entries, 30 knocked out, 27 of those from the Chargers game alone, two had no pick made in time, one picked the Titans. 52 players remain.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-09-15T11:27:25.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/266464-tbdyahoo-pick-em-and-survivor-updates-survivor-winner-declared/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/262361-bills-victory-acid-video/",
+      "team": "bills",
+      "title": "Bills Victory Acid Video",
+      "summary": "Grape Davis returns.\n\n\n\n\tIntroducing: Crow Brady, Fax Hariston and Wax Hariston \n\n\n\n\t \n\n\n\n\tI lol'd quite a bit at this one.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2025-11-04T00:14:28.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/262361-bills-victory-acid-video/"
     }
   ]
 }
