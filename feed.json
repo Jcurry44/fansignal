@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:34:26.176Z",
+  "generatedAt": "2026-12-29T07:41:54.013Z",
   "sources": [
     {
       "id": "bills-official",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 0,
+      "itemCount": 1,
       "error": null
     },
     {
@@ -151,9 +151,9 @@
     },
     {
       "team": "sabres",
-      "state": "live",
-      "headline": "0 - 0",
-      "detail": "vs DET · P1"
+      "state": "final",
+      "headline": "Final · L 2-6",
+      "detail": "vs DET"
     },
     {
       "team": "bandits",
@@ -176,15 +176,114 @@
   ],
   "stories": [
     {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-look-sloppy-against-red-wings-as-win-streak-ends-josh-norris-to-miss-at-least-one-month/",
+      "team": "sabres",
+      "title": "Sabres look sloppy against Red Wings as win streak ends; Josh Norris to miss at least one month",
+      "summary": "BUFFALO – There are no bad NHL teams, Lindy Ruff said following the Sabres’ 6-2 loss to the Detroit Red Wings, repeating a phrase coaches keep in their back pocket for, say, a four-goal setback to an opponent 12 points below you in the standings.\nOf course, in the modern NHL, parity rules, and the difference between, say, the Sabres, who carried a seven-game win streak into Tuesday’s game, and the Red Wings, who rank ... Read the full article \nThe post Sabres look sloppy against Red Wings as win streak ends; Josh Norris to miss at least one month first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T04:51:26.000Z",
+      "link": "https://www.buffalohockeybeat.com/sabres-look-sloppy-against-red-wings-as-win-streak-ends-josh-norris-to-miss-at-least-one-month/"
+    },
+    {
       "id": "espn-bills::50725352",
       "team": "bills",
-      "title": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "title": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
+      "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
       "source": "ESPN",
       "sourceType": "league",
       "sourceCount": 1,
-      "publishedAt": "2026-12-28T23:20:12Z",
+      "publishedAt": "2026-12-29T04:31:58Z",
       "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+      "id": "espn-sabres::50905830",
+      "team": "sabres",
+      "title": "Forward Jake Guentzel exits Lightning's 6-2 loss to Hurricanes with injury",
+      "summary": "Tampa Bay veteran forward Jake Guentzel, the Lightning's leading scorer, left Monday night's 6-2 loss to the Carolina Hurricanes because of an injury, apparently after he was struck in the head by a puck while on the bench during the first period.",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T04:02:14Z",
+      "link": "https://www.espn.com/nhl/story/_/id/50905830/tampa-bay-lightning-forward-jake-guentzel-exits-injury"
+    },
+    {
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/article/sabres-josh-norris-out-at-least-a-month/",
+      "team": "sabres",
+      "title": "Sabres’ Josh Norris out at least a month",
+      "summary": "",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T03:26:12.000Z",
+      "link": "https://www.sportsnet.ca/nhl/article/sabres-josh-norris-out-at-least-a-month/"
+    },
+    {
+      "id": "espn-sabres::50906007",
+      "team": "sabres",
+      "title": "Aho's 20th goal, Kochetkov's 20th win help Hurricanes to 6-2 victory over Lightning",
+      "summary": "— Defensemen K’Andre Miller and Jalen Chatfield each had a goal and an assist and the Carolina Hurricanes beat the Tampa Bay Lightning 6-2 on Monday night.",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T03:01:33Z",
+      "link": "http://www.espn.com/nhl/recap?gameId=401893016"
+    },
+    {
+      "id": "espn-sabres::50905945",
+      "team": "sabres",
+      "title": "Tampa Bay Lightning vs. Carolina Hurricanes: Game Highlights",
+      "summary": "Tampa Bay Lightning vs. Carolina Hurricanes: Game Highlights",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T02:50:33Z",
+      "link": "https://www.espn.com/video/clip/_/id/50905945/game-highlights"
+    },
+    {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-notes-injuries-give-tyson-kozak-others-extra-ice-time-jason-zucker-close-to-playing/",
+      "team": "sabres",
+      "title": "Sabres notes: Injuries give Tyson Kozak, others extra ice time; Jason Zucker close to playing",
+      "summary": "BUFFALO – In each of the last two games entering Monday’s contest, Sabres forward Tyson Kozak skated more than 15 minutes, the first time in his three-year career he eclipsed that mark in back-to-back outings.\nThe speedy Kozak, who turns 24 on Tuesday, has earned coach Lindy Ruff’s trust over the last season and a half, and in the past two months, he has solidified himself on the fourth line.\n“I feel like I’ve been ... Read the full article \nThe post Sabres notes: Injuries give Tyson Kozak, others extra ice time; Jason Zucker close to playing first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T02:18:16.000Z",
+      "link": "https://www.buffalohockeybeat.com/sabres-notes-injuries-give-tyson-kozak-others-extra-ice-time-jason-zucker-close-to-playing/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268053-what-was-your-favorite-catch-or-touchdown-catch-in-bills-history/",
+      "team": "bills",
+      "title": "What was your favorite catch or touchdown catch in Bills history?",
+      "summary": "I was thinking about this today.  Stevie Johnson had some sweet catches in his day but outside the Carolina game Week 2 of 2013 I can't recall any real clutch ones.\n\n\n\n\t \n\n\n\n\t \n\n\n\n\tAndre Reed I can vaguely remember some nifty catches for Touchdowns.  The Comeback game comes to mind and 1996 to open the season for a game winning TD against the Giants.  \n\n\n\n\t \n\n\n\n\t \n\n\n\n\tBut yeah I think for me it's got to be the DJ Moore TD on Christmas Day.  Being he came back in the game for the game winning TD after that fumble and injury in the 3rd quarter it just enhances the magnitude of it to me.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T01:28:43.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268053-what-was-your-favorite-catch-or-touchdown-catch-in-bills-history/"
+    },
+    {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-discussion/148888/detroit-lions-vs-new-york-giants-week-16-mnf-fan-discussion",
+      "team": "bills",
+      "title": "Detroit Lions vs. New York Giants, Week 16 ‘MNF’ fan discussion",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T00:54:34.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-discussion/148888/detroit-lions-vs-new-york-giants-week-16-mnf-fan-discussion"
+    },
+    {
+      "id": "espn-bills::50875482",
+      "team": "bills",
+      "title": "Cold weather, bold fashion: Jahmyr Gibbs, Detroit Lions lead NFL Week 16 arrivals",
+      "summary": "NFL players set the tone in Week 16 by arriving in style.",
+      "source": "ESPN · Cameron Wolfe",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-29T00:22:52Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-news/148878/buffalo-bills-to-again-face-dolphins-backup-quarterback",
@@ -451,6 +550,17 @@
       "link": "https://www.twobillsdrive.com/community/topic/268039-haiku-time-to-squish-the-fish-and-secure-the-1-seed/"
     },
     {
+      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-josh-norris-expected-to-miss-some-time-with-leg-injury/",
+      "team": "sabres",
+      "title": "Sabres’ Josh Norris expected to ‘miss some time’ with leg injury",
+      "summary": "BUFFALO – With just under four minutes remaining in Saturday’s 5-1 win over the New Jersey Devils, Sabres center Josh Norris got a step on a defender and zoomed in on goalie Connor Hellebuyck.\nAfter his shot missed the net, New Jersey defenseman Jonas Siegenthaler laid a hard hit on Norris as he cycled the puck down the left wall.\nNorris immediately went down and struggled to get up. As he gingerly skated to the ... Read the full article \nThe post Sabres’ Josh Norris expected to ‘miss some time’ with leg injury first appeared on Buffalo Hockey Beat.",
+      "source": "Buffalo Hockey Beat",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T05:15:44.000Z",
+      "link": "https://www.buffalohockeybeat.com/sabres-josh-norris-expected-to-miss-some-time-with-leg-injury/"
+    },
+    {
       "id": "espn-bills::40994229",
       "team": "bills",
       "title": "What are the longest field goals in NFL history?",
@@ -460,17 +570,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-28T05:05:37Z",
       "link": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history"
-    },
-    {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148816/bills-playoff-picture-what-are-the-afc-playoff-standings-after-week-16",
-      "team": "bills",
-      "title": "Bills playoff picture: What are the AFC playoff standings after Week 16?",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-28T04:37:04.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148816/bills-playoff-picture-what-are-the-afc-playoff-standings-after-week-16"
     },
     {
       "id": "bandits-official::https://bandits.com/couldnt-ask-for-a-better-team-win-scoring-depth-stout-defense-drive-bandits-to-first-victory/",
@@ -583,17 +682,6 @@
       "link": "https://www.starsandstripesfc.com/usmnt-americans-abroad/47560/usmnt-midweek-viewing-guide-richards-vs-adams"
     },
     {
-      "id": "espn-bills::50875482",
-      "team": "bills",
-      "title": "Cold weather, bold fashion: Grant Delpit, Cleveland Browns lead NFL Week 16 arrivals",
-      "summary": "NFL players set the tone in Week 16 by arriving in style.",
-      "source": "ESPN · Cameron Wolfe",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-28T01:24:28Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268036-snf-thread-jaguars-cowboys-the-bills-lamp-is-lit/",
       "team": "bills",
       "title": "SNF thread - Jaguars @ Cowboys (The Bills lamp is lit)",
@@ -603,28 +691,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-28T00:38:47.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/268036-snf-thread-jaguars-cowboys-the-bills-lamp-is-lit/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268034-bills-players-with-incentives-going-into-the-rest-of-the-games/",
-      "team": "bills",
-      "title": "Bills Players with incentives going into the rest of the games",
-      "summary": "Greg from cover 1 put this together. \n\n\n\n\t \n\n\n\n\t\n\n\n\n\tFull text for those that don't want to click...\n\n\n\n\t \n\n\n\n\tBuffalo Bills players with incentives in play the last 2 games (last one is the best one )\n\n\n\n\t \n\n\n\n\tGregory Rousseau - already hit $1M in incentives for 12 sacks\n\n\n\n\t \n\n\n\n\tKhalil Shakir - currently at 963 yds & 5 TDs; has already hit $150K for 900 yards and $150K for 5 TDs; can get $150K more for 1K yds, 1100 yds, 1200 yds; also $150K for 6 TDs, 8 TDs; also $150K for 90 catches (unlikely as he's now at 67) - 137 yds & 1 TD worth $450K to Khalil\n\n\n\n\t \n\n\n\n\tAlec Anderson - 91.1% of offensive snaps; $500K for staying above 90% of offensive snaps\n\n\n\n\t \n\n\n\n\tAmani Hooker - 5 INTs, already hit $250K for 4 INT, another $250K in play for 6th INT\n\n\n\n\t \n\n\n\n\tTy Johnson - 331 receiving yds; Already hit $125K for 300 receiving yds; another $125K if he can get 169 more to make it to 500 receiving yds\n\n\n\n\t \n\n\n\n\tTyler Bass - 93.8% FG 132 pts - $500K for staying above 90% FG% and $500K for 135 pts\n\n\n\n\t \n\n\n\n\tSpencer Brown - $500K for a Pro Bowl\n\n\n\n\t \n\n\n\n\tBradley Chubb - Currently 66% playing time - needs 72% playing time (and bills make playoffs) - Very unlikely, but technically possible\n\n\n\n\t \n\n\n\n\tJosh Allen - $500K for a Superbowl Win\n\n\n\n\t \n\n\n\n\tShoutout to the awesome guys at http://OverTheCap.com for their support in researching this, especially\n\n\n\n\t@TexansCap\n\n\n\n\t \n\n\n\n\t \n\n\n\n\tHopefully Josh gets his remaining incentive!",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-27T22:55:04.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268034-bills-players-with-incentives-going-into-the-rest-of-the-games/"
-    },
-    {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-josh-norris-expected-to-miss-some-time-with-leg-injury/",
-      "team": "sabres",
-      "title": "Sabres’ Josh Norris expected to ‘miss some time’ with leg injury",
-      "summary": "BUFFALO – With just under four minutes remaining in Saturday’s 5-1 win over the New Jersey Devils, Sabres center Josh Norris got a step on a defender and zoomed in on goalie Connor Hellebuyck.\nAfter his shot missed the net, New Jersey defenseman Jonas Siegenthaler laid a hard hit on Norris as he cycled the puck down the left wall.\nNorris immediately went down and struggled to get up. As he gingerly skated to the ... Read the full article \nThe post Sabres’ Josh Norris expected to ‘miss some time’ with leg injury first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-27T21:15:44.000Z",
-      "link": "https://www.buffalohockeybeat.com/sabres-josh-norris-expected-to-miss-some-time-with-leg-injury/"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win/",
@@ -649,6 +715,17 @@
       "link": "https://www.twobillsdrive.com/community/topic/268033-who-do-you-predict-isare-legends-of-the-game-for-the-divisional-round/"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268029-anyone-thinking-about-going-to-the-dolphins-game-now/",
+      "team": "bills",
+      "title": "Anyone thinking about going to the Dolphins game now?",
+      "summary": "With the potential of clinching the one seed at Miami, if the Jags don’t lose their next two games, anyone thinking about heading down to Miami next Sunday?",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-27T15:47:12.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268029-anyone-thinking-about-going-to-the-dolphins-game-now/"
+    },
+    {
       "id": "espn-sabres::50886371",
       "team": "sabres",
       "title": "NHL Tonight: The feast of seven showdowns? What to watch in each matchup",
@@ -658,17 +735,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-27T12:18:32Z",
       "link": "https://www.espn.com/nhl/story/_/id/50886371/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268027-rex-ryan-is-weird-and-i-have-proof/",
-      "team": "bills",
-      "title": "Rex Ryan is weird and I have proof",
-      "summary": "",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-27T09:38:45.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268027-rex-ryan-is-weird-and-i-have-proof/"
     },
     {
       "id": "espn-sabres::50890097",
@@ -704,26 +770,15 @@
       "link": "https://www.twobillsdrive.com/community/topic/268026-the-bills-beat-the-broncos-because-of-you-superstitionkarma-reasons/"
     },
     {
-      "id": "espn-sabres::50888485",
-      "team": "sabres",
-      "title": "Hall hits 500-assist milestone during Hurricanes' 5-goal third period in 8-2 win over Penguins",
-      "summary": "— Logan Stankoven and Jordan Martinook scored 20 seconds apart in a five-goal third period to help the Carolina Hurricanes seal an 8-2 win over Pittsburgh on Saturday night, extending the Penguins’ road misery in the series.",
-      "source": "ESPN",
-      "sourceType": "league",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268020-what-needs-to-get-better-in-the-playoffs/",
+      "team": "bills",
+      "title": "What needs to get better in the playoffs",
+      "summary": "The team is on the verge of locking up the #1 seed for the first time in Josh Allen era.  That is a huge accomplishment. \n\n\n\n\t \n\n\n\n\tHaving said that, the Bills need to improve on the below to get to the big game (and win it). \n\n\n\n\t \n\n\n\n\t\n\t\tWRs need to step up.  Right now Allen is making magic with support from Moore and Shakir.  The rest of the cupboard has been bare. \n\t\n\t\n\t\tTEs need to step up.  Consideirng that we play a lot of 13 personnel, we need these guys to catch the football. \n\t\n\t\n\t\tOL - Needs to hold up and give Josh time. \n\t\n\n\n\n\t \n\n\n\n\t\n\t\tPass rush from the front seven.  This is currently non-existent and opposing QBs are able to sit and pick the secondary apart.  Oliver and Chubb need to step up\n\t\n\t\n\t\tGet off the field on 3rd and longs.  We are still allowing opponents to connect on 3rd and long.  We need to stop this. \n\t\n\t\n\t\tTurnovers from secondary.  This has been non-existent. \n\t\n\n\n\n\t \n\n\n\n\tIf the Bills can improve on each of these areas, we are lijely to lift that trophy in February.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-27T03:00:36Z",
-      "link": "http://www.espn.com/nhl/recap?gameId=401892999"
-    },
-    {
-      "id": "espn-sabres::50888421",
-      "team": "sabres",
-      "title": "Pittsburgh Penguins vs. Carolina Hurricanes: Game Highlights",
-      "summary": "Pittsburgh Penguins vs. Carolina Hurricanes: Game Highlights",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-27T02:45:21Z",
-      "link": "https://www.espn.com/video/clip/_/id/50888421/game-highlights"
+      "publishedAt": "2026-12-27T00:51:00.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268020-what-needs-to-get-better-in-the-playoffs/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268017-toughest-matchup-for-the-playoffs/",
@@ -790,17 +845,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-26T15:53:52.000Z",
       "link": "https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-vs-broncos-week-16"
-    },
-    {
-      "id": "espn-sabres::50878656",
-      "team": "sabres",
-      "title": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
-      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-      "source": "ESPN · ESPN staff",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-26T12:22:01Z",
-      "link": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268005-was-bryant-down-by-contact-before-the-fumble/",
@@ -1001,17 +1045,6 @@
       "link": "https://www.cbssports.com/soccer/news/manchester-united-considering-saudi-pro-league-january-transfer-window-relegation-battle/"
     },
     {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/after-trade-braden-schneider-boosting-sabres-blue-line/",
-      "team": "sabres",
-      "title": "After trade, Braden Schneider boosting Sabres’ blue line",
-      "summary": "PITTSBURGH – Newcomer Branden Schneider has settled in pretty nicely with the Buffalo Sabres, don’t you think?\nTo wit: since they acquired him Dec. 10, the Sabres have rattled off five consecutive wins and own the Eastern Conference’s second wild card spot entering tonight’s game against the Penguins at PPG Paints Arena.\nThe right-shot defenseman has played a crucial role in their recent success, skating 21 minutes, 27 seconds per outing – two minutes more ... Read the full article \nThe post After trade, Braden Schneider boosting Sabres’ blue line first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-22T05:48:33.000Z",
-      "link": "https://www.buffalohockeybeat.com/after-trade-braden-schneider-boosting-sabres-blue-line/"
-    },
-    {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/roberto-martinezs-possession-based-approach-can-suit-usmnt-if-given-time/",
       "team": "usmnt",
       "title": "Roberto Martinez's possession-based approach can suit USMNT if given time",
@@ -1032,17 +1065,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-21T15:47:58.000Z",
       "link": "https://www.starsandstripesfc.com/usmnt-americans-abroad/47511/usmnt-midweek-viewing-guide-christmas-week"
-    },
-    {
-      "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/zach-benson-dominant-against-kings-leads-sabres-to-fifth-consecutive-win-jiri-kulich-leaves-game-injured/",
-      "team": "sabres",
-      "title": "Zach Benson ‘dominant’ against Kings, leads Sabres to fifth consecutive win; Jiri Kulich leaves game injured",
-      "summary": "BUFFALO – Let’s start with the slick play that made plenty of jaws drop, the between-the-legs, no-look pass Sabres winger Zach Benson sent to linemate Josh Doan early in Sunday’s 5-2 win over the Los Angeles Kings.\nWhen the puck bounced off the end boards into the right circle almost four minutes into the game, Benson did not hesitate, deftly backhanding it to Doan – “He sees me there,” he said – who quickly converted ... Read the full article \nThe post Zach Benson ‘dominant’ against Kings, leads Sabres to fifth consecutive win; Jiri Kulich leaves game injured first appeared on Buffalo Hockey Beat.",
-      "source": "Buffalo Hockey Beat",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-21T05:00:07.000Z",
-      "link": "https://www.buffalohockeybeat.com/zach-benson-dominant-against-kings-leads-sabres-to-fifth-consecutive-win-jiri-kulich-leaves-game-injured/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267885-josh-allen-might-not-win-mvp-this-yearbut-he-is-the-best-football-player-on-the-planetperiod/",
@@ -1131,17 +1153,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-25T14:30:33.000Z",
       "link": "https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/255180-the-video-and-commercial-thread/",
-      "team": "bills",
-      "title": "The video and commercial thread",
-      "summary": "Because not every ad, hype clip or video gag needs its very own thread.\n\n\n\n\tNow we have a place to put them. 👍",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2024-07-23T18:37:18.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/255180-the-video-and-commercial-thread/"
     }
   ]
 }
