@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:40:38.961Z",
+  "generatedAt": "2027-01-01T16:05:47.613Z",
   "sources": [
     {
       "id": "bills-official",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 0,
+      "itemCount": 1,
       "error": null
     },
     {
@@ -176,6 +176,105 @@
   ],
   "stories": [
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268096-new-years-quiz/",
+      "team": "bills",
+      "title": "New Year's Quiz!",
+      "summary": "Which of these teams has won the most Super Bowls:\n\n\n\n\t \n\n\n\n\ta)     Dallas Cowboys\n\n\n\n\tb)    New England Patriots\n\n\n\n\tc)    Green Bay Packers\n\n\n\n\td)    San Francisco 49ers\n\n\n\n\t \n\n\n\n\t \n\n\n\n\tWhich of these teams has lost the most Super Bowls?\n\n\n\n\t \n\n\n\n\ta)     Dallas Cowboys\n\n\n\n\tb)    New England Patriots\n\n\n\n\tc)     Buffalo Bills\n\n\n\n\td)    Minnesota Vikings",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T15:55:09.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268096-new-years-quiz/"
+    },
+    {
+      "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47620/usmnt-weekend-viewing-guide-no-time-for-slow-starts",
+      "team": "usmnt",
+      "title": "USMNT weekend viewing guide: No time for slow starts",
+      "summary": "",
+      "source": "Stars and Stripes FC",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T15:44:27.000Z",
+      "link": "https://www.starsandstripesfc.com/usmnt-news/47620/usmnt-weekend-viewing-guide-no-time-for-slow-starts"
+    },
+    {
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/video/nebraskas-colandrea-redeems-himself-with-game-winning-td-pass-vs-florida/",
+      "team": "sabres",
+      "title": "Nebraska’s Colandrea redeems himself with game-winning TD pass vs. Florida",
+      "summary": "In this edition of Central 60, Benson Boone brings the flips to the Winter Classic, Endicott’s Cam Keliher delivers buzzer-beating winner in college basketball, and Nebraska’s Anthony Colandrea goes from a blunder to hero with a game-winning TD pass.",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T14:04:04.000Z",
+      "link": "https://www.sportsnet.ca/video/nebraskas-colandrea-redeems-himself-with-game-winning-td-pass-vs-florida/"
+    },
+    {
+      "id": "espn-bills::50922282",
+      "team": "bills",
+      "title": "NFL Week 17 preview: Picks, predictions, schedule, betting odds, key stats",
+      "summary": "Get ready for Lions-Bears, Giants-Cowboys, Seahawks-Panthers and more. We have picks, predictions and more for 15 remaining games this week.",
+      "source": "ESPN · NFL Nation, Pamela Maldonado and Seth Walder",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T13:15:16Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50922282/week-17-picks-predictions-schedule-stats-odds-2026"
+    },
+    {
+      "id": "bills-official::https://www.buffalobills.com/news/buffalo-bills-at-miami-dolphins-where-to-watch-stream-and-listen-week-17",
+      "team": "bills",
+      "title": "Buffalo Bills at Miami Dolphins | Where to watch, stream and listen | Week 17",
+      "summary": "TV Channel, Streaming and Radio for Bills at Dolphins",
+      "source": "Bills.com",
+      "sourceType": "team",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T13:00:07.000Z",
+      "link": "https://www.buffalobills.com/news/buffalo-bills-at-miami-dolphins-where-to-watch-stream-and-listen-week-17"
+    },
+    {
+      "id": "espn-sabres::50931920",
+      "team": "sabres",
+      "title": "NHL Power Rankings: The top January game for all 32 teams",
+      "summary": "Here are the games to circle on your calendar for the coming month. Plus, an updated 1-32 list.",
+      "source": "ESPN · ESPN Staff",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T12:00:19Z",
+      "link": "https://www.espn.com/nhl/story/_/id/50931920/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections"
+    },
+    {
+      "id": "espn-sabres::50930824",
+      "team": "sabres",
+      "title": "NHL Tonight: What to watch in the first five games of 2027",
+      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "source": "ESPN · ESPN staff",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T11:55:43Z",
+      "link": "https://www.espn.com/nhl/story/_/id/50930824/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
+      "id": "espn-bills::49794361",
+      "team": "bills",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick in Week 17",
+      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 in Week 17. Who is trending toward a top-10 pick?",
+      "source": "ESPN · ESPN staff",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T11:32:22Z",
+      "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
+      "id": "espn-bills::50924441",
+      "team": "bills",
+      "title": "Joe Brady for Coach of the Year? Josh Allen and the Bills certainly think so",
+      "summary": "At 13-2 heading into Week 17, Brady in his first year already is tied for the most wins by a head coach in Buffalo.",
+      "source": "ESPN · Nick Suss",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T11:00:12Z",
+      "link": "https://www.espn.com/nfl/story/_/id/50924441/bills-joe-brady-coach-year-josh-allen"
+    },
+    {
       "id": "espn-bills::50725352",
       "team": "bills",
       "title": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
@@ -187,15 +286,15 @@
       "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
     },
     {
-      "id": "espn-bills::50914016",
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148986/bills-playoff-picture-bengals-clinch-afc-north-division-winners-seeding",
       "team": "bills",
-      "title": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
-      "source": "ESPN · Anthony Gharib",
-      "sourceType": "league",
+      "title": "Bills playoff picture: Bengals clinch AFC North setting up intense Wild Card round",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2027-01-01T02:33:15Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms"
+      "publishedAt": "2027-01-01T04:42:44.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148986/bills-playoff-picture-bengals-clinch-afc-north-division-winners-seeding"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268094-december-31-2017-9-years-since-buffalo-ended-their-playoff-drought/",
@@ -253,15 +352,15 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-discussion/149033/buffalo-bills-new-years-resolutions"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/148921/buffalo-bills-week-17-rooting-interests-who-to-root-for-and-why",
-      "team": "bills",
-      "title": "Buffalo Bills Week 17 rooting interests: Who to root for and why",
+      "id": "stars-and-stripes::https://www.starsandstripesfc.com/uswnt-news/47611/predicting-what-the-uswnt-will-do-in-2027",
+      "team": "usmnt",
+      "title": "Predicting what the USWNT will do in 2027",
       "summary": "",
-      "source": "Buffalo Rumblings",
+      "source": "Stars and Stripes FC",
       "sourceType": "blog",
       "sourceCount": 1,
-      "publishedAt": "2026-12-31T22:17:08.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/148921/buffalo-bills-week-17-rooting-interests-who-to-root-for-and-why"
+      "publishedAt": "2026-12-31T22:22:39.000Z",
+      "link": "https://www.starsandstripesfc.com/uswnt-news/47611/predicting-what-the-uswnt-will-do-in-2027"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-injuries/149027/buffalo-bills-injury-report-dalton-kincaid-downgraded-ahead-of-miami",
@@ -330,6 +429,17 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-discussion/149020/cincinnati-bengals-vs-baltimore-ravens-week-17-tnf-nfl-fan-discussion"
     },
     {
+      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/148982/what-can-buffalo-bills-expect-from-miami-dolphins",
+      "team": "bills",
+      "title": "What can Buffalo Bills expect from Miami Dolphins?",
+      "summary": "",
+      "source": "Buffalo Rumblings",
+      "sourceType": "blog",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T20:41:13.000Z",
+      "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/148982/what-can-buffalo-bills-expect-from-miami-dolphins"
+    },
+    {
       "id": "espn-sabres::50928947",
       "team": "sabres",
       "title": "Nikita Kucherov matchmaker: 8 possible trades for the reigning NHL MVP",
@@ -383,17 +493,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-31T18:56:31.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-analysis/149007/should-buffalo-bills-take-a-flier-on-james-pearce"
-    },
-    {
-      "id": "espn-bills::50930926",
-      "team": "bills",
-      "title": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
-      "summary": "— If everything goes according to Josh Allen's plan, the Buffalo Bills will emerge from this weekend with the No. 1 seed in the AFC playoffs.",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T18:29:45Z",
-      "link": "http://www.espn.com/nfl/preview?gameId=401873161"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47606/christian-pulisic-named-ac-milan-emirates-mvp-for-december",
@@ -462,28 +561,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/268085-josh-allen-is-the-most-clutch-qb-since-at-least-1999/"
     },
     {
-      "id": "espn-bills::50929775",
-      "team": "bills",
-      "title": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
-      "summary": "Why Gerald McCoy believes Chiefs are Bills 'biggest threat'",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T16:15:28Z",
-      "link": "https://www.espn.com/video/clip/_/id/50929775/why-gerald-mccoy-believes-chiefs-bills-biggest-threat"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268084-how-long-before-we-start-to-see-the-boise-state-run-punt-option-as-a-standard-offensive-play/",
-      "team": "bills",
-      "title": "How long before we start to see the Boise State \"Run Punt Option\" as a standard offensive play?",
-      "summary": "I mean, with how much offense and maintaining possession has become the driving force in NFL games, this would seem like the next frontier right?\n\n\n\n\t \n\n\n\n\tTurning a 100% punt under current situations into potential first downs on a much more frequent basis than normal? And by much more frequent, even once every week or every two weeks would be a drastic uptick and have potential to change game outcomes...\n\n\n\n\t \n\n\n\n\tIMO, the first team to develop this will take the league by storm similar to the Wildcat because nobody will have worked on stopping it while they will have worked on perfecting it.\n\n\n\n\t \n\n\n\n\tThe interesting part is that the punter still decides whether to run or punt...as in the play is designed to be aggressive but still be smart.\n\n\n\n\t \n\n\n\n\tIf the first down is there, take it, if not, threaten the LOS which forces them to keep defenders near the LOS to defend it and then punt it while running towards the LOS.\n\n\n\n\t \n\n\n\n\tPunts would likely get less distance, but you'd likely have no blockers set up and you would be trading some field position for first downs.\n\n\n\n\t \n\n\n\n\tThoughts?",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T13:39:19.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268084-how-long-before-we-start-to-see-the-boise-state-run-punt-option-as-a-standard-offensive-play/"
-    },
-    {
       "id": "espn-sabres::50921215",
       "team": "sabres",
       "title": "NHL Tonight: What to watch in the final eight games of 2026",
@@ -504,28 +581,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-31T05:28:40.000Z",
       "link": "https://www.buffalohockeybeat.com/sabres-notes-tage-thompson-ties-shot-record-jack-quinn-injured/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268082-is-dion-dawkins-a-hofer/",
-      "team": "bills",
-      "title": "Is Dion Dawkins a HOFer?",
-      "summary": "Saw this on the ESPN Pro Bowl article and felt like it warranted it’s own thread:\n\n\n\n\t \n\n\n\n\tDawkins is only the seventh offensive tackle this century to make six consecutive Pro Bowls. Four of the other six are Hall of Famers Walter Jones, Jonathan Ogden, Orlando Pace and Joe Thomas, and the other two are Tyron Smith and Trent Williams, who'll have valid Hall of Fame credentials of their own.\n\n\n\n\t \n\n\n\n\tI think it is close. If the Bills win a Super Bowl, he may. A WPMOY award would help his case as well. He’s always a finalist.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T03:46:31.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268082-is-dion-dawkins-a-hofer/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268081-dion-dawkins-says-he-didnt-realize-1-seed-stays-at-home-for-playoffs/",
-      "team": "bills",
-      "title": "Dion Dawkins says he didn't realize #1 seed stays at home for playoffs",
-      "summary": "On the ABC Pro Bowl selection show (live now), Dion Dawkins literally said he just learned today that if you get the #1 seed, all your playoff games are at home until the Super Bowl.\n\n\n\n\t \n\n\n\n\tMy question is: How is this possible? \n\n\n\n\t \n\n\n\n\tDawkins has been on the team for all of these years, for all of the 1-seed chases we've been on, and he never knew what it actually was? \n\n\n\n\t \n\n\n\n\tMaybe this explains why it seemed like the team in the past didn't realize what was at stake and let things slip away. This is really unbelievable.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T03:27:23.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268081-dion-dawkins-says-he-didnt-realize-1-seed-stays-at-home-for-playoffs/"
     },
     {
       "id": "bills-official::https://www.buffalobills.com/news/six-buffalo-bills-players-named-to-the-2027-pro-bowl-roster",
@@ -561,15 +616,15 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-history/148897/buffalo-bills-playoff-history-the-pursuit-of-the-afcs-no-1-seed"
     },
     {
-      "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-history/148670/buffalo-bills-running-back-james-cook-sets-career-high-in-rushing-first-downs",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268076-week-17-bills-v-fish-predict-the-score/",
       "team": "bills",
-      "title": "Buffalo Bills running back James Cook sets career high in rushing first downs",
-      "summary": "",
-      "source": "Buffalo Rumblings",
-      "sourceType": "blog",
+      "title": "Week 17, Bills v. Fish, PREDICT THE SCORE!",
+      "summary": "The Bills make the roadie down to Pro Robbie...errr...Hard Rock stadium in Miami to take on the Fish.  The Fish are just playing out the string, but they fought hard last week against the Chargers to almost choke away next year's #1 pick in the draft.\n\n\n\n\t \n\n\n\n\tThis one depends on what happens on Saturday with the Jagoffs.  If they beat the Commanders, then the Bills will take no prisoners.  If they lose to the Commanders, the Bills objectives change slightly.  James Cook will go after the rushing title, and Josh will go after his 40 TDs (Josh only needs one).  After Josh gets his TD, he'll give way to Kyle Allen and the 2nd stringers.  Either way, I still see a big Bills win.\n\t \n\n\n\n\tBeews - 31\n\n\n\n\tFish - 9\n\n\n\n\t \n\n\n\n\tHappy New Year to you and yours!\n\n\n\n\t \n\n\n\n\tPrevious winners:\n\n\n\n\t \n\n\n\n\tWeek 1 - @colin\n\n\n\n\tWeek 2 - @Freddie's Dead, @HappyDays, @Big Turk\n\n\n\n\tWeek 3 - @Robert Paulson\n\n\n\n\tWeek 4 - @RiotAct\n\n\n\n\tWeek 5 - @Sojourner\n\n\n\n\tWeek 6 - @Reks Ryan, @SydneyBillsFan\n\n\n\n\tWeek 7 - BYE\n\n\n\n\tWeek 8 - @Ridgewaycynic2013, @Ray Stonada\n\n\n\n\tWeek 9 - @BontitaBills\n\n\n\n\tWeek 10 - @agilen, @BigdaddyinOrlando, @eball\n\n\n\n\tWeek 11 - @Dr.Sack\n\n\n\n\tWeek 12 - @27yankees\n\n\n\n\tWeek 13 - @Virgil\n\n\n\n\tWeek 14 - @Freddie's Dead, @gjv\n\n\n\n\tWeek 15 - @Goin Breakdown\n\n\n\n\tWeek 16 - @Wizard\n\n\n\n\t \n\n\n\n\tSeason standings:\n\n\n\n\t \n\n\n\n\t@Freddie's Dead - 9 \n\t@gjv - 5 \n\t@BontitaBills - 5 \n\t@Ridgewaycynic2013 - 5 \n\t@RiotAct - 5 \n\t@agilen - 4 \n\t@Big Turk - 4\n\n\n\n\t@Goin Breakdown - 4\n\t@HappyDays - 4 \n\t@Reks Ryan - 4 \n\t@Sojourner - 4 \n\t@SunDSolar - 4 \n\t@SydneyBillsFan - 4 \n\t@Virgil - 4\n\n\n\n\t@Wizard - 4 \n\t@27yankees - 4 \n\t@colin - 3 \n\t@eball - 3 \n\t@frostbitmic - 3 \n\t@BigdaddyinOrlando - 3 \n\t@CSBill - 3 \n\t@Dr.Sack - 3 \n\t@Ray Stonada - 3 \n\t@Robert Paulson - 3 \n\t@behind a post WMS69 - 2 \n\n\n\n\t@oldmanfan - 2\n\t@sfbillsfan - 2 \n\t@stuvian - 2\n\n\n\n\t@ticketssince61 - 2  \n\t@Brianmoorman4jesus  - 2  \n\t@BuffaloBillies - 2  \n\t@BuffaloBillyG - 2  \n\t@BuffaloMatt - 2  \n\t@Chicharito - 2  \n\t@CircleTheWagons99 - 2  \n\n\n\n\t@Don Otreply - 2\n\t@DrBob806 - 2  \n\t@Gregg - 2  \n\t@Nephilim17 - 2  \n\t@Puckman5 - 2  \n\t@RobbRiddick - 2  \n\t@f0neguy - 1  \n\t@gonzo1105 - 1  \n\t@zow2 - 1  \n\t@Behindenemylines - 1  \n\t@Captain Quint - 1  \n\t@HOUSE - 1  \n\t@LyndonvilleBill - 1  \n\t@MarkyMannn - 1  \n\n\n\n\t@Ned Flanders - 1\n\t@Nuncha - 1  \n\t@QLBillsFan - 1\n\n\n\n\t@Rad Likes The Bills - 1",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-30T23:18:48.000Z",
-      "link": "https://www.buffalorumblings.com/buffalo-bills-history/148670/buffalo-bills-running-back-james-cook-sets-career-high-in-rushing-first-downs"
+      "publishedAt": "2026-12-30T22:36:28.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268076-week-17-bills-v-fish-predict-the-score/"
     },
     {
       "id": "bills-official::https://www.buffalobills.com/news/afc-playoff-picture-how-the-bills-can-clinch-the-afc-s-no-1-seed-in-week-17",
@@ -605,17 +660,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/268070-evaluate-brandon-beanes-performance/"
     },
     {
-      "id": "espn-sabres::50910878",
-      "team": "sabres",
-      "title": "NHL Tonight: Divisional showdowns top Wednesday's five-game schedule",
-      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-      "source": "ESPN · ESPN staff",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-30T14:21:23Z",
-      "link": "https://www.espn.com/nhl/story/_/id/50910878/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268068-why-have-we-struggled-against-vrabels-patriots/",
       "team": "bills",
       "title": "Why have we struggled against Vrabel's Patriots",
@@ -636,17 +680,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-30T12:12:05.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/268067-the-javon-solomon-and-company-thread/"
-    },
-    {
-      "id": "espn-sabres::50918537",
-      "team": "sabres",
-      "title": "Hurricanes take win streak into matchup with the Red Wings",
-      "summary": "Carolina Hurricanes (30-6-3, in the Metropolitan Division) vs. Detroit Red Wings (15-20-5, in the Atlantic Division)",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-30T09:11:48Z",
-      "link": "http://www.espn.com/nhl/preview?gameId=401893036"
     },
     {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/athletes-in-focus/47552/ssfc-spotlight-andrei-chirila-primed-for-breakthrough-2027",
@@ -924,17 +957,6 @@
       "link": "https://www.buffalohockeybeat.com/sabres-josh-norris-expected-to-miss-some-time-with-leg-injury/"
     },
     {
-      "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-americans-abroad/47560/usmnt-midweek-viewing-guide-richards-vs-adams",
-      "team": "usmnt",
-      "title": "USMNT midweek viewing guide: Richards vs. Adams",
-      "summary": "",
-      "source": "Stars and Stripes FC",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-28T03:01:11.000Z",
-      "link": "https://www.starsandstripesfc.com/usmnt-americans-abroad/47560/usmnt-midweek-viewing-guide-richards-vs-adams"
-    },
-    {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win/",
       "team": "usmnt",
       "title": "Are Manchester United back? Red Devils climb out of relegation zone with Nottingham Forest win",
@@ -1023,17 +1045,6 @@
       "link": "https://www.twobillsdrive.com/community/topic/268005-was-bryant-down-by-contact-before-the-fumble/"
     },
     {
-      "id": "bills-official::https://www.buffalobills.com/news/gave-him-a-shot-inside-the-two-plays-that-sealed-buffalo-s-christmas-day-victory",
-      "team": "bills",
-      "title": "'Gave him a shot' | Inside the two plays that sealed Buffalo's Christmas Day victory",
-      "summary": "Buffalo comes through on offense and defense with the game on the line",
-      "source": "Bills.com",
-      "sourceType": "team",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-26T04:38:37.000Z",
-      "link": "https://www.buffalobills.com/news/gave-him-a-shot-inside-the-two-plays-that-sealed-buffalo-s-christmas-day-victory"
-    },
-    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267979-122526-bills-at-broncos-post-game-thread/",
       "team": "bills",
       "title": "12/25/26 Bills at Broncos Post Game Thread",
@@ -1054,17 +1065,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-24T05:31:23.000Z",
       "link": "https://www.buffalohockeybeat.com/before-sabres-josh-doan-broke-out-of-slump-coach-lindy-ruff-showed-belief-in-winger/"
-    },
-    {
-      "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47562/roberto-martinez-is-the-next-usmnt-head-coach",
-      "team": "usmnt",
-      "title": "Roberto Martinez is the next USMNT head coach",
-      "summary": "",
-      "source": "Stars and Stripes FC",
-      "sourceType": "blog",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-24T00:33:29.000Z",
-      "link": "https://www.starsandstripesfc.com/usmnt-news/47562/roberto-martinez-is-the-next-usmnt-head-coach"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire/",
@@ -1142,6 +1142,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-21T16:13:53.000Z",
       "link": "https://www.cbssports.com/soccer/news/roberto-martinezs-possession-based-approach-can-suit-usmnt-if-given-time/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267611-what-do-you-think-for-mvp/",
+      "team": "bills",
+      "title": "What do you think for MVP?",
+      "summary": "Purdy right now probably deserves it, I’d say Gibbs and Smith-Njigba a close second\n\n\n\n\t \n\n\n\n\tBut part of me feels like we just watched the best game of the year with Mahomes and Allen.  I think they’re both still very much in play\n\n\n\n\t \n\n\n\n\tMahomes has played his best football in years, but he’s got those L’s\n\n\n\n\t \n\n\n\n\tJosh is playing subpar by his standards, but all they do is win\n\n\n\n\t \n\n\n\n\tI’m not sure how much this factors into the voters minds…but these two guys, there’s not two others guys that mean more to their football team I think. Both squads I think look at a guy like that and believe in the waning moments of a game that he is going to bring you down the field and win\n\n\n\n\t \n\n\n\n\tObviously he needs a big game against New England, and you probably have to remove the last game against the Jets from his MVP campaign, does he have enough real estate to make up that ground?",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-01T17:57:01.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267611-what-do-you-think-for-mvp/"
     },
     {
       "id": "cbs-nhl::https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/",
