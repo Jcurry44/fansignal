@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:59:58.244Z",
+  "generatedAt": "2027-01-02T16:51:57.535Z",
   "sources": [
     {
       "id": "bills-official",
@@ -117,7 +117,7 @@
       "id": "cbs-soccer-usmnt",
       "label": "CBS Sports",
       "team": "usmnt",
-      "itemCount": 7,
+      "itemCount": 6,
       "error": null
     },
     {
@@ -175,6 +175,39 @@
     }
   ],
   "stories": [
+    {
+      "id": "espn-bills::50725352",
+      "team": "bills",
+      "title": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+      "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T15:39:38Z",
+      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+      "id": "espn-sabres::50939462",
+      "team": "sabres",
+      "title": "NHL Tonight: Keys to all 14 games on Saturday's massive slate",
+      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "source": "ESPN · ESPN staff",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T11:27:27Z",
+      "link": "https://www.espn.com/nhl/story/_/id/50939462/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268103-better-late-than-never-music-city-miracle-technology-proves-it-was-a-forward-lateral/",
+      "team": "bills",
+      "title": "Better late than never! Music City Miracle - technology proves it WAS a forward lateral!",
+      "summary": "Finally, after 27 years, we are vindicated! Too bad they won't go back and change the result now 😂",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T11:22:45.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268103-better-late-than-never-music-city-miracle-technology-proves-it-was-a-forward-lateral/"
+    },
     {
       "id": "espn-sabres::50943698",
       "team": "sabres",
@@ -462,17 +495,6 @@
       "link": "https://www.starsandstripesfc.com/usmnt-news/47620/usmnt-weekend-viewing-guide-no-time-for-slow-starts"
     },
     {
-      "id": "espn-bills::50922282",
-      "team": "bills",
-      "title": "NFL Week 17 preview: Picks, predictions, schedule, betting odds, key stats",
-      "summary": "Get ready for Lions-Bears, Giants-Cowboys, Seahawks-Panthers and more. We have picks, predictions and more for 15 remaining games this week.",
-      "source": "ESPN · NFL Nation, Pamela Maldonado and Seth Walder",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T13:15:16Z",
-      "link": "https://www.espn.com/nfl/story/_/id/50922282/week-17-picks-predictions-schedule-stats-odds-2026"
-    },
-    {
       "id": "bills-official::https://www.buffalobills.com/news/buffalo-bills-at-miami-dolphins-where-to-watch-stream-and-listen-week-17",
       "team": "bills",
       "title": "Buffalo Bills at Miami Dolphins | Where to watch, stream and listen | Week 17",
@@ -537,17 +559,6 @@
       "sourceCount": 1,
       "publishedAt": "2027-01-01T04:42:44.000Z",
       "link": "https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148986/bills-playoff-picture-bengals-clinch-afc-north-division-winners-seeding"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268093-happy-new-year-everyone-2027-in-3-12-hours/",
-      "team": "bills",
-      "title": "Happy new year everyone 2027 in 3 1/2 hours",
-      "summary": "Happy holidays travels to all.\n\n\n\n\t \n\n\n\n\tMay all your 2027 wishes come true.\n\n\n\n\t \n\n\n\n\tAnd great health for all family and friends.\n\n\n\n\t \n\n\n\n\tAnd you know great stuff for our beloved bills.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T01:34:43.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268093-happy-new-year-everyone-2027-in-3-12-hours/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268092-week-17-2026-other-games-discussion-thread-no-bills-talk-please/",
@@ -616,17 +627,6 @@
       "link": "https://www.starsandstripesfc.com/usmnt/47610/bold-usmnt-predictions-for-2027"
     },
     {
-      "id": "espn-sabres::50932386",
-      "team": "sabres",
-      "title": "Carolina Hurricanes vs. Detroit Red Wings: Game Highlights",
-      "summary": "Carolina Hurricanes vs. Detroit Red Wings: Game Highlights",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T21:51:40Z",
-      "link": "https://www.espn.com/video/clip/_/id/50932386/game-highlights"
-    },
-    {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/149022/buffalo-bills-depth-players-id-like-to-see-more-of-in-teams-final-two-2026-regular-season-games",
       "team": "bills",
       "title": "Buffalo Bills depth players I’d like to see more of in team’s final two 2026 regular-season games",
@@ -691,6 +691,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-31T18:09:23.000Z",
       "link": "https://www.starsandstripesfc.com/usmnt-news/47606/christian-pulisic-named-ac-milan-emirates-mvp-for-december"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268087-james-pearce-to-be-released%E2%80%A6-get-on-the-horn/",
+      "team": "bills",
+      "title": "James Pearce to be released….. get on the horn?",
+      "summary": "we have precedent, the Seahawks signed Terrion Arnold only a little after being released from the Lions. Does he have pass rushing juice? Is he on his best behavior in Buffalo and out of Atlanta?",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-31T17:28:40.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268087-james-pearce-to-be-released%E2%80%A6-get-on-the-horn/"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/january-transfer-window-preview-antonio-nusa-folarin-balogun-arsenal-manchester-united/",
@@ -770,15 +781,15 @@
       "link": "https://www.buffalobills.com/news/bills-broncos-sets-streaming-record-records-largest-christmas-audience-in-nfl-history"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268076-week-17-bills-v-fish-predict-the-score/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268075-bills-pro-bowlers-per-tim-graham/",
       "team": "bills",
-      "title": "Week 17, Bills v. Fish, PREDICT THE SCORE!",
-      "summary": "The Bills make the roadie down to Pro Robbie...errr...Hard Rock stadium in Miami to take on the Fish.  The Fish are just playing out the string, but they fought hard last week against the Chargers to almost choke away next year's #1 pick in the draft.\n\n\n\n\t \n\n\n\n\tThis one depends on what happens on Saturday with the Jagoffs.  If they beat the Commanders, then the Bills will take no prisoners.  If they lose to the Commanders, the Bills objectives change slightly.  James Cook will go after the rushing title, and Josh will go after his 40 TDs (Josh only needs one).  After Josh gets his TD, he'll give way to Kyle Allen and the 2nd stringers.  Either way, I still see a big Bills win.\n\t \n\n\n\n\tBeews - 31\n\n\n\n\tFish - 9\n\n\n\n\t \n\n\n\n\tHappy New Year to you and yours!\n\n\n\n\t \n\n\n\n\tPrevious winners:\n\n\n\n\t \n\n\n\n\tWeek 1 - @colin\n\n\n\n\tWeek 2 - @Freddie's Dead, @HappyDays, @Big Turk\n\n\n\n\tWeek 3 - @Robert Paulson\n\n\n\n\tWeek 4 - @RiotAct\n\n\n\n\tWeek 5 - @Sojourner\n\n\n\n\tWeek 6 - @Reks Ryan, @SydneyBillsFan\n\n\n\n\tWeek 7 - BYE\n\n\n\n\tWeek 8 - @Ridgewaycynic2013, @Ray Stonada\n\n\n\n\tWeek 9 - @BontitaBills\n\n\n\n\tWeek 10 - @agilen, @BigdaddyinOrlando, @eball\n\n\n\n\tWeek 11 - @Dr.Sack\n\n\n\n\tWeek 12 - @27yankees\n\n\n\n\tWeek 13 - @Virgil\n\n\n\n\tWeek 14 - @Freddie's Dead, @gjv\n\n\n\n\tWeek 15 - @Goin Breakdown\n\n\n\n\tWeek 16 - @Wizard\n\n\n\n\t \n\n\n\n\tSeason standings:\n\n\n\n\t \n\n\n\n\t@Freddie's Dead - 9 \n\t@gjv - 5 \n\t@BontitaBills - 5 \n\t@Ridgewaycynic2013 - 5 \n\t@RiotAct - 5 \n\t@agilen - 4 \n\t@Big Turk - 4\n\n\n\n\t@Goin Breakdown - 4\n\t@HappyDays - 4 \n\t@Reks Ryan - 4 \n\t@Sojourner - 4 \n\t@SunDSolar - 4 \n\t@SydneyBillsFan - 4 \n\t@Virgil - 4\n\n\n\n\t@Wizard - 4 \n\t@27yankees - 4 \n\t@colin - 3 \n\t@eball - 3 \n\t@frostbitmic - 3 \n\t@BigdaddyinOrlando - 3 \n\t@CSBill - 3 \n\t@Dr.Sack - 3 \n\t@Ray Stonada - 3 \n\t@Robert Paulson - 3 \n\t@behind a post WMS69 - 2 \n\n\n\n\t@oldmanfan - 2\n\t@sfbillsfan - 2 \n\t@stuvian - 2\n\n\n\n\t@ticketssince61 - 2  \n\t@Brianmoorman4jesus  - 2  \n\t@BuffaloBillies - 2  \n\t@BuffaloBillyG - 2  \n\t@BuffaloMatt - 2  \n\t@Chicharito - 2  \n\t@CircleTheWagons99 - 2  \n\n\n\n\t@Don Otreply - 2\n\t@DrBob806 - 2  \n\t@Gregg - 2  \n\t@Nephilim17 - 2  \n\t@Puckman5 - 2  \n\t@RobbRiddick - 2  \n\t@f0neguy - 1  \n\t@gonzo1105 - 1  \n\t@zow2 - 1  \n\t@Behindenemylines - 1  \n\t@Captain Quint - 1  \n\t@HOUSE - 1  \n\t@LyndonvilleBill - 1  \n\t@MarkyMannn - 1  \n\n\n\n\t@Ned Flanders - 1\n\t@Nuncha - 1  \n\t@QLBillsFan - 1\n\n\n\n\t@Rad Likes The Bills - 1",
+      "title": "Bills pro bowlers per tim graham",
+      "summary": "Josh Allen\n\n\n\n\tJames Cook\n\n\n\n\tDion Dawkins\n\n\n\n\tO'Cyrus Torrence\n\n\n\n\tGreg Rousseau\n\n\n\n\tAmani Hooker",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2026-12-30T22:36:28.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268076-week-17-bills-v-fish-predict-the-score/"
+      "publishedAt": "2026-12-30T21:07:21.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268075-bills-pro-bowlers-per-tim-graham/"
     },
     {
       "id": "bills-official::https://www.buffalobills.com/news/afc-playoff-picture-how-the-bills-can-clinch-the-afc-s-no-1-seed-in-week-17",
@@ -946,6 +957,17 @@
       "link": "https://www.buffalohockeybeat.com/sabres-jason-zucker-jiri-kulich-could-return-from-injuries-against-red-wings/"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268043-the-difference-is-brady/",
+      "team": "bills",
+      "title": "The Difference is Brady",
+      "summary": "Finally, this team is on the verge of the number one seed.\n\n\n\n\t \n\n\n\n\tCompared to last year, is our offense more talented? Nope. DJ Moore better than Brandin Cooks, but our O line declined a bit. Is our defense? Nope, and they had to adjust to a new scheme. Special teams? Nope, but they're playing way better. \n\n\n\n\t \n\n\n\n\tThe difference is Brady. His time and end-of-game management is clear and excellent. We are winning games at the gun consistently. The players are empowered to go out and make plays, play without fear. They're playing their best in crunch time. When a player makes a mistake, like Dortch, they are trusted to go right back out there. And we haven't had a single injury in practice. \n\n\n\n\t \n\n\n\n\tSome of our most respected posters were predicting 11-6 this year, on talent. We're gonna be 15-2 or 14-3. That's on Brady.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T12:25:27.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268043-the-difference-is-brady/"
+    },
+    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268040-game-week-thread-bills-at-dolphins/",
       "team": "bills",
       "title": "Game week thread - Bills at Dolphins",
@@ -955,17 +977,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-28T07:59:38.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/268040-game-week-thread-bills-at-dolphins/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268039-haiku-time-to-squish-the-fish-and-secure-the-1-seed/",
-      "team": "bills",
-      "title": "Haiku time to squish the fish and secure the #1 seed",
-      "summary": "Dallas choked again\n\n\n\n\tNow it's time for Allen to\n\n\n\n\tClinch in Miami\n\n\n\n\t \n\n\n\n\tPalm trees sway gently\n\n\n\n\tThe mafia takes over\n\n\n\n\tDolphins swim no more\n\n\n\n\t \n\n\n\n\tMiami beware\n\n\n\n\tThe Bills are coming for blood\n\n\n\n\tThe playoffs are here\n\n\n\n\t \n\n\n\n\tThe Dolphins wave white flags\n\tThey are shopping for picks now\n\tBills claim the top seed",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-28T06:11:38.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268039-haiku-time-to-squish-the-fish-and-secure-the-1-seed/"
     },
     {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-josh-norris-expected-to-miss-some-time-with-leg-injury/",
@@ -1043,17 +1054,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-24T05:31:23.000Z",
       "link": "https://www.buffalohockeybeat.com/before-sabres-josh-doan-broke-out-of-slump-coach-lindy-ruff-showed-belief-in-winger/"
-    },
-    {
-      "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire/",
-      "team": "usmnt",
-      "title": "USMNT go for flash over substance with Roberto Martinez hire",
-      "summary": "Martinez is expected to take the job after Mauricio Pochettino's departure in November for Manchester United",
-      "source": "CBS Sports",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-23T17:28:33.000Z",
-      "link": "https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire/"
     },
     {
       "id": "cbs-soccer-usmnt::https://www.cbssports.com/soccer/news/usmnt-roberto-martinez-head-coach-replace-mauricio-pochettino/",
@@ -1142,17 +1142,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-25T14:30:33.000Z",
       "link": "https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267497-aaron-rodgers-benched-and-released/",
-      "team": "bills",
-      "title": "Aaron Rodgers Benched and Released",
-      "summary": "…might be done forever.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-11-25T04:27:23.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/267497-aaron-rodgers-benched-and-released/"
     },
     {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/266930-what-are-the-tbd-thoughts-on-keon-coleman/",
