@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:16:24.311Z",
+  "generatedAt": "2027-01-02T02:50:03.200Z",
   "sources": [
     {
       "id": "bills-official",
@@ -68,7 +68,7 @@
       "id": "sportsnet-nhl",
       "label": "Sportsnet",
       "team": "sabres",
-      "itemCount": 0,
+      "itemCount": 2,
       "error": null
     },
     {
@@ -175,6 +175,94 @@
     }
   ],
   "stories": [
+    {
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/nhl-highlights-wild-5-penguins-2/",
+      "team": "sabres",
+      "title": "NHL Highlights: Wild 5, Penguins 2",
+      "summary": "Quinn Hughes scored two goals and added an assist as the Minnesota Wild defeated the Pittsburgh Penguins 5-2.",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T01:57:18.000Z",
+      "link": "https://www.sportsnet.ca/nhl/video/nhl-highlights-wild-5-penguins-2/"
+    },
+    {
+      "id": "sportsnet-nhl::https://www.sportsnet.ca/nhl/video/wilds-hughes-showcases-elite-edges-before-beating-murashov/",
+      "team": "sabres",
+      "title": "Wild’s Hughes showcases elite edges before beating Murashov",
+      "summary": "Watch as Minnesota Wild defenceman Quinn Hughes stops up and scores on a point shot to take the lead in the second period against the Pittsburgh Penguins.",
+      "source": "Sportsnet",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T00:59:54.000Z",
+      "link": "https://www.sportsnet.ca/nhl/video/wilds-hughes-showcases-elite-edges-before-beating-murashov/"
+    },
+    {
+      "id": "espn-sabres::50941633",
+      "team": "sabres",
+      "title": "Medal-round predictions, top players for the 2027 World Junior Championship",
+      "summary": "As the knockout round begins, here are the keys to each quarterfinal and picks for who makes the podium.",
+      "source": "ESPN · Rachel Kryshak",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T00:49:52Z",
+      "link": "https://www.espn.com/nhl/story/_/id/50941633/2027-iihf-world-junior-championship-top-teams-players-medals-predictions-picks"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268100-jack-campbell-has-full-movement-of-all-extremities/",
+      "team": "bills",
+      "title": "Jack Campbell has full movement of all extremities",
+      "summary": "",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-02T00:11:41.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268100-jack-campbell-has-full-movement-of-all-extremities/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268099-nil-starting-to-really-throw-monkey-wrenches-in-team-draft-plans/",
+      "team": "bills",
+      "title": "NIL starting to really throw monkey wrenches in team draft plans",
+      "summary": "With Jeremiah Smith potentially getting offered $20 million in NIL by Ohio State to return for another year, the NFL now faces an interesting dilemma:\n\n\n\n\t \n\n\n\n\tColleges are starting to offer top talent more money than they will make on their rookie deals in the NFL, even if they become the #1 overall pick.\n\n\n\n\t \n\n\n\n\tThis creates a problem with NFL teams potentially losing out on talent more often as kids choose to stay in school instead of be drafted by a team they don't want or choose to stay another year for more money and cause draft board chaos.\n\n\n\n\t \n\n\n\n\tThe question is, does the NFL do anything to address this? Honestly it's an almost unprecedented situation and has potentially significant ramifications now and in the future as this continues to happen more and more frequently once the first domino falls.\n\n\n\n\t \n\n\n\n\thttps://sports.yahoo.com/college-football/articles/ohio-state-buckeyes-reportedly-preparing-133300229.html",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T23:58:36.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268099-nil-starting-to-really-throw-monkey-wrenches-in-team-draft-plans/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268098-nfl-greatest-games-of-2026-bills-have-3/",
+      "team": "bills",
+      "title": "NFL Greatest games of 2026 ...Bills have 3",
+      "summary": "The NFL Network is broadcasting the greatest games of 2026 tonight.  These are abbreviated one hour versions.  At 8 pm Bills at Broncos;  at 9pm Bills at Green Bay; at 10 pm Bills at Rams.   So enjoy and Happy New Year!",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T23:30:52.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268098-nfl-greatest-games-of-2026-bills-have-3/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268097-d-j-ruled-out-sunday/",
+      "team": "bills",
+      "title": "D J ruled out Sunday",
+      "summary": "https://www.espn.com/nfl/story/_/id/50939377/bills-pass-game-doubt-no-1-seed-reach",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T22:37:58.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268097-d-j-ruled-out-sunday/"
+    },
+    {
+      "id": "espn-bills::50940602",
+      "team": "bills",
+      "title": "Khalil Shakir poised to clinch first 1,000-yard season",
+      "summary": "Nick Suss previews Khalil Shakir's expanded role vs. the Dolphins with other Bills weapons out.",
+      "source": "ESPN",
+      "sourceType": "league",
+      "sourceCount": 1,
+      "publishedAt": "2027-01-01T22:04:42Z",
+      "link": "https://www.espn.com/video/clip/_/id/50940602/khalil-shakir-poised-clinch-first-1000-yard-season"
+    },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-analysis/149037/5-miami-dolphins-to-watch-vs-the-buffalo-bills",
       "team": "bills",
@@ -341,17 +429,6 @@
       "link": "https://www.buffalobills.com/news/bills-at-dolphins-preview-key-things-to-know-about-week-17-matchup"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268096-new-years-quiz/",
-      "team": "bills",
-      "title": "New Year's Quiz!",
-      "summary": "Which of these teams has won the most Super Bowls:\n\n\n\n\t \n\n\n\n\ta)     Dallas Cowboys\n\n\n\n\tb)    New England Patriots\n\n\n\n\tc)    Green Bay Packers\n\n\n\n\td)    San Francisco 49ers\n\n\n\n\t \n\n\n\n\t \n\n\n\n\tWhich of these teams has lost the most Super Bowls?\n\n\n\n\t \n\n\n\n\ta)     Dallas Cowboys\n\n\n\n\tb)    New England Patriots\n\n\n\n\tc)     Buffalo Bills\n\n\n\n\td)    Minnesota Vikings",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T15:55:09.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268096-new-years-quiz/"
-    },
-    {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47620/usmnt-weekend-viewing-guide-no-time-for-slow-starts",
       "team": "usmnt",
       "title": "USMNT weekend viewing guide: No time for slow starts",
@@ -429,17 +506,6 @@
       "link": "https://www.espn.com/nfl/story/_/id/50924441/bills-joe-brady-coach-year-josh-allen"
     },
     {
-      "id": "espn-bills::50725352",
-      "team": "bills",
-      "title": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
-      "source": "ESPN",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T04:53:18Z",
-      "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148986/bills-playoff-picture-bengals-clinch-afc-north-division-winners-seeding",
       "team": "bills",
       "title": "Bills playoff picture: Bengals clinch AFC North setting up intense Wild Card round",
@@ -451,26 +517,15 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148986/bills-playoff-picture-bengals-clinch-afc-north-division-winners-seeding"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268094-december-31-2017-9-years-since-buffalo-ended-their-playoff-drought/",
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268093-happy-new-year-everyone-2027-in-3-12-hours/",
       "team": "bills",
-      "title": "December 31, 2017: 9 years since Buffalo ended their playoff drought",
-      "summary": "9 years ago, on this day, Buffalo finally ended their playoff drought. Now we, most likely, hold the #1 seed and, hopefully, will celebrate like this when we finally win it all. We've come a long way, folks.",
+      "title": "Happy new year everyone 2027 in 3 1/2 hours",
+      "summary": "Happy holidays travels to all.\n\n\n\n\t \n\n\n\n\tMay all your 2027 wishes come true.\n\n\n\n\t \n\n\n\n\tAnd great health for all family and friends.\n\n\n\n\t \n\n\n\n\tAnd you know great stuff for our beloved bills.",
       "source": "TwoBillsDrive",
       "sourceType": "forum",
       "sourceCount": 1,
-      "publishedAt": "2027-01-01T01:54:33.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268094-december-31-2017-9-years-since-buffalo-ended-their-playoff-drought/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268092-week-17-2026-other-games-discussion-thread-no-bills-talk-please/",
-      "team": "bills",
-      "title": "Week 17 2026: Other Games discussion thread (no Bills talk, please)",
-      "summary": "Happy New Year! Well, it is here anyway.\n\n\n\n\t \n\n\n\n\tRavens at Bengals has just begun. A Ravens win to dent the Bengals confidence would be interesting.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2027-01-01T01:17:12.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268092-week-17-2026-other-games-discussion-thread-no-bills-talk-please/"
+      "publishedAt": "2027-01-01T01:34:43.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268093-happy-new-year-everyone-2027-in-3-12-hours/"
     },
     {
       "id": "buffalo-rumblings::https://www.buffalorumblings.com/buffalo-bills-discussion/149033/buffalo-bills-new-years-resolutions",
@@ -594,17 +649,6 @@
       "link": "https://www.buffalorumblings.com/buffalo-bills-news/149016/buffalo-bills-safety-gets-contract-bonus-for-being-named-to-pro-bowl"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268090-jim-kelly-denies-rumors-bills-used-to-party-the-night-before-the-super-bowl/",
-      "team": "bills",
-      "title": "Jim Kelly denies rumors Bills used to party the night before the Super Bowl",
-      "summary": "Interesting subject because if you're from WNY or a Bills fan you are familiar with all the stories about how hard the Bills used to party Super Bowl week including the night before the games. Pretty much folklore at this point \n\n\n\n\t \n\n\n\n\tI'm still not 100% sure I believe Jim here though 🤔",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T19:02:54.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268090-jim-kelly-denies-rumors-bills-used-to-party-the-night-before-the-super-bowl/"
-    },
-    {
       "id": "stars-and-stripes::https://www.starsandstripesfc.com/usmnt-news/47606/christian-pulisic-named-ac-milan-emirates-mvp-for-december",
       "team": "usmnt",
       "title": "Christian Pulisic named AC Milan Emirates MVP for December",
@@ -660,39 +704,6 @@
       "link": "https://www.buffalobills.com/news/bills-players-discuss-closing-in-1-seed-pro-bowl-selections-and-competitive-stamina"
     },
     {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268085-josh-allen-is-the-most-clutch-qb-since-at-least-1999/",
-      "team": "bills",
-      "title": "Josh Allen is the most \"clutch\" QB since at least 1999",
-      "summary": "This is pretty wild.\n\n\n\n\t \n\n\n\n\tAllen has been #1 in 4th quarter EPA 4 times in his career. The previous most was Brady with 3. Allen's has been 4 times in 6 years.\n\n\n\n\t \n\n\n\n\tThis is an amazing watch. Chills.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T16:26:52.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268085-josh-allen-is-the-most-clutch-qb-since-at-least-1999/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268084-how-long-before-we-start-to-see-the-boise-state-run-punt-option-as-a-standard-offensive-play/",
-      "team": "bills",
-      "title": "How long before we start to see the Boise State \"Run Punt Option\" as a standard offensive play?",
-      "summary": "I mean, with how much offense and maintaining possession has become the driving force in NFL games, this would seem like the next frontier right?\n\n\n\n\t \n\n\n\n\tTurning a 100% punt under current situations into potential first downs on a much more frequent basis than normal? And by much more frequent, even once every week or every two weeks would be a drastic uptick and have potential to change game outcomes...\n\n\n\n\t \n\n\n\n\tIMO, the first team to develop this will take the league by storm similar to the Wildcat because nobody will have worked on stopping it while they will have worked on perfecting it.\n\n\n\n\t \n\n\n\n\tThe interesting part is that the punter still decides whether to run or punt...as in the play is designed to be aggressive but still be smart.\n\n\n\n\t \n\n\n\n\tIf the first down is there, take it, if not, threaten the LOS which forces them to keep defenders near the LOS to defend it and then punt it while running towards the LOS.\n\n\n\n\t \n\n\n\n\tPunts would likely get less distance, but you'd likely have no blockers set up and you would be trading some field position for first downs.\n\n\n\n\t \n\n\n\n\tThoughts?",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T13:39:19.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268084-how-long-before-we-start-to-see-the-boise-state-run-punt-option-as-a-standard-offensive-play/"
-    },
-    {
-      "id": "espn-sabres::50921215",
-      "team": "sabres",
-      "title": "NHL Tonight: What to watch in the final eight games of 2026",
-      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-      "source": "ESPN · ESPN staff",
-      "sourceType": "league",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T11:16:26Z",
-      "link": "https://www.espn.com/nhl/story/_/id/50921215/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-notes-tage-thompson-ties-shot-record-jack-quinn-injured/",
       "team": "sabres",
       "title": "Sabres notes: Tage Thompson ties shot record; Jack Quinn injured",
@@ -702,17 +713,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-31T05:28:40.000Z",
       "link": "https://www.buffalohockeybeat.com/sabres-notes-tage-thompson-ties-shot-record-jack-quinn-injured/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268082-is-dion-dawkins-a-hofer/",
-      "team": "bills",
-      "title": "Is Dion Dawkins a HOFer?",
-      "summary": "Saw this on the ESPN Pro Bowl article and felt like it warranted it’s own thread:\n\n\n\n\t \n\n\n\n\tDawkins is only the seventh offensive tackle this century to make six consecutive Pro Bowls. Four of the other six are Hall of Famers Walter Jones, Jonathan Ogden, Orlando Pace and Joe Thomas, and the other two are Tyron Smith and Trent Williams, who'll have valid Hall of Fame credentials of their own.\n\n\n\n\t \n\n\n\n\tI think it is close. If the Bills win a Super Bowl, he may. A WPMOY award would help his case as well. He’s always a finalist.",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-31T03:46:31.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268082-is-dion-dawkins-a-hofer/"
     },
     {
       "id": "bills-official::https://www.buffalobills.com/news/six-buffalo-bills-players-named-to-the-2027-pro-bowl-roster",
@@ -746,17 +746,6 @@
       "sourceCount": 1,
       "publishedAt": "2026-12-30T22:36:28.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/268076-week-17-bills-v-fish-predict-the-score/"
-    },
-    {
-      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268075-bills-pro-bowlers-per-tim-graham/",
-      "team": "bills",
-      "title": "Bills pro bowlers per tim graham",
-      "summary": "Josh Allen\n\n\n\n\tJames Cook\n\n\n\n\tDion Dawkins\n\n\n\n\tO'Cyrus Torrence\n\n\n\n\tGreg Rousseau\n\n\n\n\tAmani Hooker",
-      "source": "TwoBillsDrive",
-      "sourceType": "forum",
-      "sourceCount": 1,
-      "publishedAt": "2026-12-30T21:07:21.000Z",
-      "link": "https://www.twobillsdrive.com/community/topic/268075-bills-pro-bowlers-per-tim-graham/"
     },
     {
       "id": "bills-official::https://www.buffalobills.com/news/afc-playoff-picture-how-the-bills-can-clinch-the-afc-s-no-1-seed-in-week-17",
@@ -946,6 +935,17 @@
       "link": "https://www.twobillsdrive.com/community/topic/268040-game-week-thread-bills-at-dolphins/"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/268039-haiku-time-to-squish-the-fish-and-secure-the-1-seed/",
+      "team": "bills",
+      "title": "Haiku time to squish the fish and secure the #1 seed",
+      "summary": "Dallas choked again\n\n\n\n\tNow it's time for Allen to\n\n\n\n\tClinch in Miami\n\n\n\n\t \n\n\n\n\tPalm trees sway gently\n\n\n\n\tThe mafia takes over\n\n\n\n\tDolphins swim no more\n\n\n\n\t \n\n\n\n\tMiami beware\n\n\n\n\tThe Bills are coming for blood\n\n\n\n\tThe playoffs are here\n\n\n\n\t \n\n\n\n\tThe Dolphins wave white flags\n\tThey are shopping for picks now\n\tBills claim the top seed",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-12-28T06:11:38.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/268039-haiku-time-to-squish-the-fish-and-secure-the-1-seed/"
+    },
+    {
       "id": "buffalo-hockey-beat::https://www.buffalohockeybeat.com/sabres-josh-norris-expected-to-miss-some-time-with-leg-injury/",
       "team": "sabres",
       "title": "Sabres’ Josh Norris expected to ‘miss some time’ with leg injury",
@@ -1133,6 +1133,17 @@
       "link": "https://www.cbssports.com/nhl/news/nhl-power-rankings-minnesota-wild-quinn-hughes-chicago-blackhawks/"
     },
     {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267497-aaron-rodgers-benched-and-released/",
+      "team": "bills",
+      "title": "Aaron Rodgers Benched and Released",
+      "summary": "…might be done forever.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2026-11-25T04:27:23.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/267497-aaron-rodgers-benched-and-released/"
+    },
+    {
       "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/267231-igb-starting-to-separate-and-making-a-name-for-himself/",
       "team": "bills",
       "title": "IGB starting to separate and making a name for himself.",
@@ -1142,6 +1153,17 @@
       "sourceCount": 1,
       "publishedAt": "2026-11-06T08:28:20.000Z",
       "link": "https://www.twobillsdrive.com/community/topic/267231-igb-starting-to-separate-and-making-a-name-for-himself/"
+    },
+    {
+      "id": "twobillsdrive::https://www.twobillsdrive.com/community/topic/262361-bills-victory-acid-video/",
+      "team": "bills",
+      "title": "Bills Victory Acid Video",
+      "summary": "Grape Davis returns.\n\n\n\n\tIntroducing: Crow Brady, Fax Hariston and Wax Hariston \n\n\n\n\t \n\n\n\n\tI lol'd quite a bit at this one.",
+      "source": "TwoBillsDrive",
+      "sourceType": "forum",
+      "sourceCount": 1,
+      "publishedAt": "2025-11-04T00:14:28.000Z",
+      "link": "https://www.twobillsdrive.com/community/topic/262361-bills-victory-acid-video/"
     }
   ]
 }
